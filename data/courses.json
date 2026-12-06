@@ -1,0 +1,56 @@
+{
+"gst":{"courses":[
+{"code":"GST111","title":"Communication Skills in English"},
+{"code":"GST113","title":"Nigerian Peoples and Culture"},
+{"code":"GST212","title":"Philosophy, Logic and Human Existence"},
+{"code":"GST312","title":"Peace and Conflict Resolution"},
+{"code":"ENT211","title":"Entrepreneurship and Innovation"},
+{"code":"ENT311","title":"Venture Creation"}]},
+"faculties":[
+{"id":"arts","name":"Faculty of Arts",
+"common":{"name":"Faculty courses (FAC)","courses":[
+{"code":"FAC201","title":"Digital Humanities: Application of Computer to the Arts"},
+{"code":"FAC202","title":"The Arts and Other Disciplines"},
+{"code":"FAC301","title":"Research Methods in the Arts"},
+{"code":"FAC302","title":"Theories in the Humanities"}]},
+"departments":[{"id":"theatre","name":"Theatre Arts","levels":[
+{"level":100,"courses":[
+{"code":"THA101","title":"Theatre Arts Workshop I"},
+{"code":"THA102","title":"History of the Theatre I"},
+{"code":"THA103","title":"Introduction to Design and Theatre Technology"},
+{"code":"THA104","title":"History of Drama and Theatre from Beginning to Medieval Period"},
+{"code":"THA105","title":"African Performing Arts"},
+{"code":"THA106","title":"Basic Communication Procedures"},
+{"code":"UNIMAID-THA113","title":"Introduction to Music in Peace Building"},
+{"code":"UNIMAID-THA114","title":"Fundamentals of Dance"},
+{"code":"UNIMAID-THA115","title":"Human Anatomy & Physiology for the Performing Arts"}]},
+{"level":200,"courses":[
+{"code":"THA201","title":"African Drama and Theatre in the Colonial Era"},
+{"code":"THA202","title":"Introduction to Media Arts"},
+{"code":"THA203","title":"Introduction to Dramatic Literature and Criticism"},
+{"code":"THA204","title":"Introduction to Directing"},
+{"code":"THA205","title":"Basic Speech Arts, Music and Acting Techniques"},
+{"code":"THA206","title":"History of Drama and Theatre: The Modern Period"},
+{"code":"THA207","title":"Fundamentals of Playwriting"},
+{"code":"THA208","title":"Children's Theatre Education"},
+{"code":"THA209","title":"Practical Participation/Production Workshop"},
+{"code":"THA210","title":"Community Theatre"},
+{"code":"UNIMAID-THA215","title":"Costume Design"},
+{"code":"UNIMAID-THA216","title":"Contemporary Music Styles"},
+{"code":"UNIMAID-THA217","title":"Video Production"},
+{"code":"UNIMAID-THA218","title":"Scenography, Lighting and Sound Effects"}]},
+{"level":300,"courses":[
+{"code":"THA301","title":"Media History"},
+{"code":"THA302","title":"Research Methods and Materials for the Humanities"},
+{"code":"THA303","title":"Educational Drama and Theatre"},
+{"code":"THA304","title":"Basic Choreography and Kinaesthetics"},
+{"code":"THA305","title":"SIWES"},
+{"code":"THA306","title":"Theatre Entrepreneurship"},
+{"code":"UNIMAID-THA356","title":"Digital Musical Production"},
+{"code":"UNIMAID-THA357","title":"Design & Theatre Technology"},
+{"code":"UNIMAID-THA358","title":"Film & TV Directing"}]}]}]},
+{"id":"law","name":"Faculty of Law","departments":[]},
+{"id":"education","name":"Faculty of Education","departments":[]},
+{"id":"science","name":"Faculty of Science","departments":[]},
+{"id":"social","name":"Faculty of Social Sciences","departments":[]}
+]}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Past Questions</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;color:#16263a;min-height:100vh;background:radial-gradient(circle at 12% 8%,#c6dcff 0,transparent 42%),radial-gradient(circle at 92% 28%,#e0d2ff 0,transparent 40%),radial-gradient(circle at 25% 96%,#c4efff 0,transparent 46%),#eef3fb;background-attachment:fixed}
+#top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.7)}
+#top b{font-size:18px;flex:1}
+#back{width:42px;height:42px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);color:#1a73e8;font-size:26px;cursor:pointer}
+.hidden{display:none}
+.wrap{max-width:430px;margin:0 auto;padding:14px}
+.card{display:block;width:100%;box-sizing:border-box;text-align:left;background:rgba(255,255,255,.65);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8);border-radius:22px;padding:16px;margin:10px 0;box-shadow:0 8px 24px rgba(31,64,120,.10);color:#16263a;font:inherit;font-size:17px;font-weight:600;cursor:pointer}
+.card small{display:block;font-weight:400;color:#667;font-size:13px;margin-top:3px}
+.hero{background:linear-gradient(135deg,#1a73e8,#7c5cff);color:#fff}
+.hero small{color:#e6ecff}
+.btn{width:100%;padding:14px;margin:6px 0;border:0;border-radius:16px;font:inherit;font-size:16px;font-weight:600;color:#fff;background:linear-gradient(135deg,#1a73e8,#5aa2ff);box-shadow:0 6px 16px rgba(26,115,232,.28);cursor:pointer}
+.opt{display:block;width:100%;box-sizing:border-box;text-align:left;margin:8px 0;padding:14px;border-radius:16px;border:2px solid rgba(26,115,232,.18);background:rgba(255,255,255,.8);font:inherit;font-size:16px;color:#16263a;cursor:pointer}
+.opt.sel{border-color:#1a73e8;background:#e8f0fe}.opt.ok{border-color:#2e9e5b;background:#e3f6ea}.opt.no{border-color:#d93025;background:#fdeaea}
+.bar{height:8px;border-radius:5px;background:rgba(26,115,232,.15);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#1a73e8,#5aa2ff)}
+h2{margin:8px 0}.muted{color:#667;font-size:14px}.big{font-size:46px;font-weight:800;text-align:center;margin:6px 0}
+</style></head>
+<body>
+<div id="top"><button id="back" class="hidden">&#8249;</button><b id="title">Past Questions</b><span id="timer" class="muted"></span></div>
+<div class="wrap" id="app"></div>
+<script>
+var DATA=null,stack=[],tm=null;
+var $=function(i){return document.getElementById(i);};
+function h(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function key(c){return c.toLowerCase().replace(/[^a-z0-9]/g,"");}
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
+function stopTimer(){if(tm){clearInterval(tm);tm=null;}$("timer").textContent="";}
+function go(view,title){stack.push({view:view,title:title});draw();}
+function draw(){stopTimer();var s=stack[stack.length-1];$("title").textContent=s.title;$("back").classList.toggle("hidden",stack.length<2);var a=$("app");a.innerHTML="";s.view(a);window.scrollTo(0,0);}
+$("back").onclick=function(){if(stack.length>1){stack.pop();draw();}};
+function card(a,t,sub,fn,cls){var b=h("button","card"+(cls?" "+cls:""),t);if(sub)b.appendChild(h("small",null,sub));b.onclick=fn;a.appendChild(b);}
+
+function home(a){
+ a.appendChild(h("p","muted","Pick where you want to practise. No sign-up needed."));
+ card(a,"General Studies (GST & ENT)",DATA.gst.courses.length+" courses for every student",function(){go(function(x){list(x,DATA.gst.courses);},"GST & ENT");},"hero");
+ DATA.faculties.forEach(function(f){var n=f.departments.length;
+  card(a,f.name,n?n+" department"+(n>1?"s":""):"Coming soon",function(){go(function(x){faculty(x,f);},f.name);});});}
+function faculty(a,f){
+ if(f.common)card(a,f.common.name,f.common.courses.length+" courses shared by the faculty",function(){go(function(x){list(x,f.common.courses);},f.common.name);},"hero");
+ if(!f.departments.length)a.appendChild(h("p","muted","Departments for this faculty are coming soon."));
+ f.departments.forEach(function(d){card(a,d.name,d.levels.length+" levels",function(){go(function(x){dept(x,d);},d.name);});});}
+function dept(a,d){d.levels.forEach(function(l){card(a,l.level+" Level",l.courses.length+" courses",function(){go(function(x){list(x,l.courses);},d.name+" "+l.level+"L");});});}
+function list(a,cs){cs.forEach(function(c){card(a,c.code,c.title,function(){go(function(x){coursePage(x,c);},c.code);});});}
+
+function coursePage(a,c){
+ a.appendChild(h("h2",null,c.title));a.appendChild(h("p","muted",c.code));
+ var p=store("best_"+key(c.code)+"_practice"),e=store("best_"+key(c.code)+"_exam");
+ var b1=h("button","btn","Practice test (20 questions)");b1.onclick=function(){start(c,"practice");};
+ var b2=h("button","btn","Exam mode (timed)");b2.onclick=function(){start(c,"exam");};
+ a.appendChild(b1);a.appendChild(b2);
+ if(p!=null||e!=null)a.appendChild(h("p","muted","Best scores: practice "+(p==null?"-":p+"%")+" | exam "+(e==null?"-":e+"%")));
+ a.appendChild(h("p","muted","Reading materials: coming soon."));}
+
+async function start(c,mode){
+ var a=$("app");a.innerHTML="";a.appendChild(h("p","muted","Loading questions..."));
+ var bank=null;
+ try{var r=await fetch("data/q/"+key(c.code)+".json");if(r.ok)bank=await r.json();}catch(e){}
+ if(!bank||!bank.length){a.innerHTML="";a.appendChild(h("h2",null,"Coming soon"));a.appendChild(h("p","muted","Questions for "+c.code+" have not been added yet. Check back soon."));return;}
+ var n=Math.min(mode==="exam"?50:20,bank.length),k="seen_"+key(c.code),seen=store(k)||[];
+ var idx=bank.map(function(_,i){return i;});
+ var fresh=shuffle(idx.filter(function(i){return seen.indexOf(i)<0;})),old=shuffle(idx.filter(function(i){return seen.indexOf(i)>=0;}));
+ var pick=fresh.concat(old).slice(0,n);
+ store(k,fresh.length>=n?seen.concat(pick):pick);
+ var qs=pick.map(function(i){var q=bank[i];return{q:q.q,e:q.e||"",o:shuffle(q.o.map(function(t,j){return{t:t,ok:j===q.a};}))};});
+ quiz(c,mode,qs);}
+
+function quiz(c,mode,qs){
+ var i=0,ans=[],a=$("app"),left=qs.length*60;
+ function done(){stopTimer();result(c,mode,qs,ans);}
+ if(mode==="exam"){tm=setInterval(function(){left--;$("timer").textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0");if(left<=0)done();},1000);}
+ function show(){
+  a.innerHTML="";var q=qs[i];
+  a.appendChild(h("p","muted","Question "+(i+1)+" of "+qs.length));
+  var bar=h("div","bar"),f=document.createElement("i");f.style.width=(i/qs.length*100)+"%";bar.appendChild(f);a.appendChild(bar);
+  a.appendChild(h("h2",null,q.q));
+  var box=h("div");a.appendChild(box);
+  q.o.forEach(function(o,j){var b=h("button","opt",o.t);
+   b.onclick=function(){
+    if(mode==="practice"){if(ans[i]!=null)return;ans[i]=j;
+     [].forEach.call(box.children,function(x,k){if(q.o[k].ok)x.classList.add("ok");else if(k===j)x.classList.add("no");});
+     if(q.e)box.appendChild(h("p","muted",q.e));
+    }else{ans[i]=j;[].forEach.call(box.children,function(x,k){x.classList.toggle("sel",k===j);});}};
+   box.appendChild(b);});
+  var nxt=h("button","btn",i===qs.length-1?"Finish":"Next");
+  nxt.onclick=function(){if(i===qs.length-1)done();else{i++;show();}};a.appendChild(nxt);}
+ show();}
+
+function result(c,mode,qs,ans){
+ var a=$("app");a.innerHTML="";var s=0;
+ qs.forEach(function(q,i){if(ans[i]!=null&&q.o[ans[i]].ok)s++;});
+ var p=Math.round(s/qs.length*100),k="best_"+key(c.code)+"_"+mode,b=store(k);if(b==null||p>b)store(k,p);
+ a.appendChild(h("div","big",s+" / "+qs.length));
+ a.appendChild(h("p","muted",p+"% - "+(p>=70?"Great work!":p>=50?"Good effort. Keep practising.":"Keep practising, you will improve.")));
+ var again=h("button","btn","Try again with new questions");again.onclick=function(){start(c,mode);};a.appendChild(again);
+ var miss=qs.map(function(q,i){return i;}).filter(function(i){return !(ans[i]!=null&&qs[i].o[ans[i]].ok);});
+ if(miss.length){a.appendChild(h("h2",null,"Review"));
+  miss.forEach(function(i){var q=qs[i],d=h("div","card");d.appendChild(h("div",null,q.q));
+   d.appendChild(h("small",null,"Your answer: "+(ans[i]!=null?q.o[ans[i]].t:"(none)")));
+   d.appendChild(h("small",null,"Correct: "+q.o.filter(function(o){return o.ok;})[0].t));
+   if(q.e)d.appendChild(h("small",null,q.e));a.appendChild(d);});}}
+
+fetch("data/courses.json").then(function(r){return r.json();}).then(function(d){DATA=d;stack=[{view:home,title:"Past Questions"}];draw();})
+.catch(function(){$("app").textContent="Could not load. Check your internet and reload.";});
+</script>
+</body></html>

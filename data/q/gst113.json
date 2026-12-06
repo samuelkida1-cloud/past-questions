@@ -1,0 +1,22 @@
+[
+{"q":"In which year did Nigeria gain independence from British rule?","o":["1957","1960","1963","1966"],"a":1,"e":"Nigeria became independent on 1 October 1960."},
+{"q":"The Northern and Southern Protectorates were amalgamated in which year?","o":["1900","1906","1914","1922"],"a":2,"e":"The amalgamation took place in 1914."},
+{"q":"Which colonial administrator is associated with the 1914 amalgamation?","o":["Lord Lugard","Hugh Clifford","Arthur Richards","John Macpherson"],"a":0,"e":"Lord Frederick Lugard led the amalgamation."},
+{"q":"The three largest ethnic groups in Nigeria are:","o":["Hausa-Fulani, Yoruba and Igbo","Igbo, Ijaw and Tiv","Kanuri, Edo and Efik","Yoruba, Nupe and Itsekiri"],"a":0},
+{"q":"The Durbar festival is mainly associated with which people?","o":["Igbo","Hausa-Fulani","Ijaw","Efik"],"a":1,"e":"Durbar is a horse-riding celebration in the northern emirates."},
+{"q":"The Osun-Osogbo festival is celebrated by which people?","o":["Yoruba","Tiv","Kanuri","Urhobo"],"a":0},
+{"q":"The Iri-ji (New Yam) festival is a major festival of the:","o":["Hausa","Igbo","Kanuri","Efik"],"a":1},
+{"q":"The traditional ruler in Hausa-Fulani emirates is called the:","o":["Oba","Emir","Obi","Ovie"],"a":1},
+{"q":"In Yoruba and Benin traditional society, the king is called the:","o":["Emir","Etsu","Oba","Shehu"],"a":2},
+{"q":"The traditional ruler of the Kanuri people of Borno is the:","o":["Shehu","Alaafin","Obi","Ooni"],"a":0,"e":"The Shehu of Borno is the Kanuri paramount ruler."},
+{"q":"The Kanuri people are found mainly in which part of Nigeria?","o":["The north-east (Borno and Yobe)","The south-east","The south-west","The Niger Delta"],"a":0},
+{"q":"The official language of Nigeria is:","o":["Hausa","English","Yoruba","Igbo"],"a":1},
+{"q":"Which city became Nigeria's capital in 1991, replacing Lagos?","o":["Kaduna","Ibadan","Abuja","Port Harcourt"],"a":2},
+{"q":"How many states does Nigeria have, not counting the Federal Capital Territory?","o":["30","36","37","32"],"a":1},
+{"q":"Who was Nigeria's first Prime Minister?","o":["Nnamdi Azikiwe","Abubakar Tafawa Balewa","Obafemi Awolowo","Ahmadu Bello"],"a":1},
+{"q":"Who was Nigeria's first President after it became a republic in 1963?","o":["Tafawa Balewa","Ahmadu Bello","Nnamdi Azikiwe","Obafemi Awolowo"],"a":2},
+{"q":"The British system of ruling through existing traditional rulers is called:","o":["Direct rule","Indirect rule","Assimilation","Apartheid"],"a":1},
+{"q":"The rivers Niger and Benue meet at:","o":["Lokoja","Onitsha","Jebba","Makurdi"],"a":0},
+{"q":"Nigeria's Independence Day is celebrated on:","o":["1 January","1 October","12 June","29 May"],"a":1},
+{"q":"Culture is best described as:","o":["The total way of life of a people","Only the way people dress","Only music and dance","The laws of a country"],"a":0}
+]

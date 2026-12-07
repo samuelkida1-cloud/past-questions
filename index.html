@@ -108,4 +108,42 @@ function result(c,mode,qs,ans){
 fetch("data/courses.json").then(function(r){return r.json();}).then(function(d){DATA=d;stack=[{view:home,title:"Past Questions"}];draw();})
 .catch(function(){$("app").textContent="Could not load. Check your internet and reload.";});
 </script>
+ <script>
+function quiz(c,mode,qs){
+ var i=0,ans=[],a=$("app"),left=qs.length*60;
+ function done(){stopTimer();result(c,mode,qs,ans);}
+ if(mode==="exam"){tm=setInterval(function(){left--;$("timer").textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0");if(left<=0)done();},1000);}
+ function show(){
+  a.innerHTML="";var q=qs[i];
+  a.appendChild(h("p","muted","Question "+(i+1)+" of "+qs.length));
+  var bar=h("div","bar"),f=document.createElement("i");f.style.width=(i/qs.length*100)+"%";bar.appendChild(f);a.appendChild(bar);
+  a.appendChild(h("h2",null,q.q));
+  var box=h("div");a.appendChild(box);
+  q.o.forEach(function(o,j){var b=h("button","opt"+(ans[i]===j?" sel":""),o.t);
+   b.onclick=function(){ans[i]=j;[].forEach.call(box.children,function(x,k){x.classList.toggle("sel",k===j);});};box.appendChild(b);});
+  var last=i===qs.length-1,nxt=h("button","btn",last?"Finish":"Next");
+  nxt.onclick=function(){
+   if(!last){i++;show();return;}
+   var un=0;for(var k=0;k<qs.length;k++)if(ans[k]==null)un++;
+   if(un&&!confirm("You have "+un+" unanswered question"+(un>1?"s":"")+". Finish anyway?"))return;
+   done();};
+  a.appendChild(nxt);
+  if(i>0){var pv=h("button","btn","Previous");pv.style.background="rgba(44,74,99,.15)";pv.style.color="#2c4a63";pv.style.boxShadow="none";pv.onclick=function(){i--;show();};a.appendChild(pv);}}
+ show();}
+
+function result(c,mode,qs,ans){
+ var a=$("app");a.innerHTML="";var s=0;
+ qs.forEach(function(q,i){if(ans[i]!=null&&q.o[ans[i]].ok)s++;});
+ var p=Math.round(s/qs.length*100),k="best_"+key(c.code)+"_"+mode,b=store(k);if(b==null||p>b)store(k,p);
+ a.appendChild(h("div","big",s+" / "+qs.length));
+ a.appendChild(h("p","muted",p+"% - "+(p>=70?"Great work!":p>=50?"Good effort. Keep practising.":"Keep practising, you will improve.")));
+ var again=h("button","btn","Try again with new questions");again.onclick=function(){start(c,mode);};a.appendChild(again);
+ a.appendChild(h("h2",null,"Review your answers"));
+ qs.forEach(function(q,i){var ok=ans[i]!=null&&q.o[ans[i]].ok,d=h("div","card");
+  d.style.borderLeft="6px solid "+(ok?"#2e9e5b":"#d93025");
+  d.appendChild(h("div",null,(i+1)+". "+q.q));
+  d.appendChild(h("small",null,(ok?"\u2713 Correct: ":"\u2717 Your answer: ")+(ans[i]!=null?q.o[ans[i]].t:"(none)")));
+  if(!ok)d.appendChild(h("small",null,"Correct answer: "+q.o.filter(function(o){return o.ok;})[0].t));
+  if(q.e)d.appendChild(h("small",null,q.e));a.appendChild(d);});}
+ </script>
 </body></html>

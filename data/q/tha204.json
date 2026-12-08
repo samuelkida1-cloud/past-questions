@@ -1,0 +1,503 @@
+[
+  {
+    "q": "According to the NUC CCMAS curriculum for THA 204, which of the following best captures the core focus of the course?",
+    "o": [
+      "The history of world theatre from ancient Greece to the modern period",
+      "The basic mechanics of directing for the stage, emphasizing composition, picturization, movement, rhythm and pantomimic dramatization",
+      "Advanced screen directing techniques for film and television production",
+      "The design and construction of stage sets and lighting rigs"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In the context of stage directing, what does the principle of 'composition' primarily involve?",
+    "o": [
+      "Selecting the play script and securing performance rights",
+      "Arranging actors on stage to create a visually balanced and meaningful stage picture",
+      "Managing the production budget and rehearsal schedule",
+      "Writing the director's concept statement for the programme booklet"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following correctly describes 'picturization' as a directorial principle?",
+    "o": [
+      "The process of photographing the production for archival purposes",
+      "The director's creation of stage images that tell the story visually, akin to composing a series of pictures",
+      "The design of the poster and promotional materials for the play",
+      "The technical process of focusing stage lights on the actors"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The principle of 'rhythm' in directing refers to:",
+    "o": [
+      "The musical accompaniment used during scene transitions",
+      "The tempo, pace and patterned flow of action and dialogue in a production",
+      "The physical blocking pattern that actors follow on stage",
+      "The scheduled timing of rehearsals leading to opening night"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What is 'pantomimic dramatization' as emphasized in THA 204?",
+    "o": [
+      "The use of spoken dialogue to convey dramatic conflict",
+      "The expression of action and emotion through bodily movement and gesture without reliance on words",
+      "The design of mime costumes and whiteface makeup",
+      "A form of dance-drama performed only in Nigerian traditional festivals"
+    ],
+    "a": 1
+  },
+  {
+    "q": "According to the course content, which of the following is a key responsibility of the play director?",
+    "o": [
+      "Writing the original play script for the production",
+      "Constructing the physical set and props for the stage",
+      "Guiding the production from play selection through rehearsals to the final staging",
+      "Selling tickets and managing front-of-house operations"
+    ],
+    "a": 2
+  },
+  {
+    "q": "In the directing process, what does 'blocking' refer to?",
+    "o": [
+      "Preventing actors from upstaging each other during performances",
+      "The planned movement and positioning of actors on stage during a scene",
+      "The construction of physical barriers on stage for safety",
+      "The director's refusal to accept suggestions from the production team"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes a director's 'production concept'?",
+    "o": [
+      "The budget allocated for set construction and costumes",
+      "An overarching interpretive vision or metaphor that unifies all production choices",
+      "The list of technical cues for lighting and sound operators",
+      "The contract agreement between the director and the producer"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Konstantin Stanislavski is historically significant in directing primarily because of his:",
+    "o": [
+      "Development of the 'poor theatre' concept emphasizing bare stages",
+      "Systematic approach to actor training and rehearsal methods focusing on psychological truth",
+      "Invention of the epic theatre style with direct audience address",
+      "Pioneering work in Nigerian indigenous theatre practice"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following distinguishes the role of the director from that of the playwright in a stage production?",
+    "o": [
+      "The director writes the script while the playwright interprets it for the stage",
+      "The playwright creates the dramatic text; the director interprets that text and orchestrates its staging",
+      "The director has no interpretive role and simply follows the playwright's stage directions literally",
+      "The playwright is responsible for casting while the director manages the box office"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'fourth wall' convention in realistic directing implies that:",
+    "o": [
+      "Actors must physically build a wall on the upstage area",
+      "The actors behave as though an invisible wall separates them from the audience, who observe the action",
+      "The director places a visible barrier between the stage and the auditorium",
+      "The play is performed with the audience seated on four sides of the stage"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which directorial approach is most associated with Bertolt Brecht?",
+    "o": [
+      "Naturalistic staging that immerses the audience in emotional identification",
+      "Epic theatre techniques that alienate the audience and provoke critical reflection",
+      "Theatre of cruelty using violent sensory assault",
+      "Poor theatre stripping away all non-essential elements"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'alienation effect' (Verfremdungseffekt) in directing aims to:",
+    "o": [
+      "Make the audience forget they are watching a play",
+      "Prevent the audience from emotionally identifying with characters so they may critically assess the action",
+      "Isolate actors from one another during rehearsal",
+      "Remove all music and sound from the production"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'stage business' refers to:",
+    "o": [
+      "The financial transactions involved in mounting a production",
+      "Small bits of physical action or movement used to fill moments and reveal character",
+      "The commercial sponsorship of a theatrical production",
+      "The administrative duties of the stage manager"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best defines 'upstaging' in directing practice?",
+    "o": [
+      "Moving a scene to the upper floor of the theatre building",
+      "When an actor draws attention away from another actor or moves too far upstage, forcing others to turn their backs to the audience",
+      "The director's decision to cut a scene from the script",
+      "The technical crew's task of raising the stage curtains"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's 'prompt book' during rehearsal typically contains:",
+    "o": [
+      "The cast's biographical details for the programme",
+      "The script annotated with blocking, cues, and production notes",
+      "The financial accounts of the production",
+      "The reviews of previous productions of the same play"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'table work' in the rehearsal process refers to:",
+    "o": [
+      "Building the physical set on a table model",
+      "The early phase where director and actors analyse the script, characters and themes before staging",
+      "The final technical rehearsal before opening night",
+      "The construction of props on a workbench"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is the correct sequence in a typical rehearsal process?",
+    "o": [
+      "Technical rehearsal, dress rehearsal, table work, blocking rehearsals",
+      "Table work, blocking rehearsals, polishing rehearsals, technical and dress rehearsals",
+      "Dress rehearsal, table work, technical rehearsal, blocking rehearsals",
+      "Blocking rehearsals, dress rehearsal, table work, technical rehearsal"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'casting' refers to:",
+    "o": [
+      "Building the physical structure of the stage",
+      "The process of selecting actors to perform the roles in a production",
+      "The moulding of props from plaster or clay",
+      "The director's decision on the play's running order"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What is 'typecasting' in the context of directing?",
+    "o": [
+      "Casting actors based on their physical appearance alone",
+      "Repeatedly casting an actor in the same kind of role because of their established persona",
+      "Casting the same actor in multiple roles within one play",
+      "Casting actors who are not members of a theatre guild"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The concept of 'spine' in Stanislavski's system, as used by a director, refers to:",
+    "o": [
+      "The physical posture required of the lead actor",
+      "The central through-line of action that unifies a character's objectives in the play",
+      "The structural support of the stage set",
+      "The director's stance during rehearsal"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's use of 'levels' on stage involves:",
+    "o": [
+      "Varying the volume of actors' voices",
+      "Placing actors at different heights and depths to create visual variety and emphasis",
+      "Grading the actors' performance quality during rehearsal",
+      "Setting the admission prices for different seating sections"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes 'focus' as a directorial principle?",
+    "o": [
+      "The director's attention to administrative detail",
+      "Directing the audience's attention to a particular actor, action or stage area at a given moment",
+      "Adjusting the stage lights to a single spotlight",
+      "The actor's concentration on their lines"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'wings' of a proscenium stage refer to:",
+    "o": [
+      "The decorative elements on the front curtain",
+      "The offstage areas to the sides of the stage hidden from the audience",
+      "The dressing rooms behind the stage",
+      "The lighting rigs suspended above the stage"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In stage directing, 'crossing' means:",
+    "o": [
+      "An actor moving from one side of the stage to another",
+      "The director rejecting an actor's interpretation",
+      "Combining two scenes into one",
+      "The blending of lighting colours on stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following was a major contribution of Gordon Craig to directing and theatre?",
+    "o": [
+      "The development of the Method acting approach",
+      "The concept of the director as a unifying artist and the use of symbolic, non-realistic stage design",
+      "The invention of the proscenium arch stage",
+      "The establishment of the first theatre company in Nigeria"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Vsevolod Meyerhold is best known in directing for:",
+    "o": [
+      "Naturalistic psychological realism",
+      "Biomechanics and constructivist staging emphasizing physical movement and the actor's body",
+      "The use of elaborate realistic box sets",
+      "The development of the fourth wall convention"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'poor theatre' concept in directing, developed by Jerzy Grotowski, emphasizes:",
+    "o": [
+      "Productions with minimal funding and volunteer actors",
+      "Stripping theatre to the actor-audience relationship, removing non-essential spectacle",
+      "Plays about poverty and social deprivation",
+      "The use of cheap materials for set construction"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Antonin Artaud's 'Theatre of Cruelty' in directing sought to:",
+    "o": [
+      "Physically harm actors to produce genuine emotion",
+      "Assault the senses of the audience through spectacle, sound and gesture to release primal emotions",
+      "Present plays about violent crime realistically",
+      "Use cruel and abusive language throughout the production"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'tempo-rhythm' in Stanislavski's terms relates to:",
+    "o": [
+      "The speed of scene changes between acts",
+      "The inner and outer pace of action and feeling in a scene that drives performance energy",
+      "The musical score written for the production",
+      "The timing of curtain calls"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A 'run-through' in the rehearsal process is:",
+    "o": [
+      "A rehearsal where the play is performed from beginning to end without major stops",
+      "A quick check of the technical equipment before a show",
+      "An audition for understudies",
+      "The director's final walk across the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The role of the 'stage manager' in relation to the director is to:",
+    "o": [
+      "Replace the director when they are absent during performance",
+      "Coordinate rehearsals, backstage operations and technical cues to support the director's vision",
+      "Design the costumes and makeup for the production",
+      "Write the director's programme notes"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, the term 'cheating out' describes:",
+    "o": [
+      "An actor secretly leaving the stage before the scene ends",
+      "An actor angling their body or face toward the audience to remain visible and audible",
+      "The director allowing extra rehearsal time for a scene",
+      "Using a substitute prop without the director's knowledge"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes a 'ground plan' in stage directing?",
+    "o": [
+      "A diagram showing the layout of the set, entrances and furniture positions on the stage floor",
+      "The schedule of the entire rehearsal period",
+      "The financial plan for the production",
+      "The outline of the play's plot structure"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The principle of 'balance' in stage composition means:",
+    "o": [
+      "Ensuring every actor gets an equal number of lines",
+      "Distributing visual weight across the stage so the picture feels harmonious and intentional",
+      "Balancing the budget between set and costumes",
+      "Giving equal rehearsal time to all scenes"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In a stage production, the 'director's concept' must primarily serve:",
+    "o": [
+      "The director's personal fame and reputation",
+      "The interpretation and communication of the playwright's text to the audience",
+      "The commercial interests of the producer alone",
+      "The preferences of the technical crew"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a key element of 'pantomimic dramatization' when directing?",
+    "o": [
+      "Emphasizing lengthy monologues",
+      "Using gesture, mime and bodily expression to convey meaning and action",
+      "Replacing all dialogue with song",
+      "Removing movement from the actors entirely"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What does the director's note 'build the scene' typically instruct actors to do?",
+    "o": [
+      "Construct additional scenery on stage",
+      "Increase the emotional intensity, pace and stakes progressively as the scene develops",
+      "Add more furniture to the set",
+      "Raise their voices above the music"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'business' between two actors is often created to:",
+    "o": [
+      "Fill awkward silences and make the action appear natural and motivated",
+      "Increase the number of props on stage",
+      "Delay the scene for technical reasons",
+      "Reduce the actors' need to learn lines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'archetype' in directing and dramatic analysis refers to:",
+    "o": [
+      "The oldest known play in a particular culture",
+      "A recurring universal character type or pattern, such as the trickster or the wise elder",
+      "The architectural design of ancient theatres",
+      "The director's original concept for a production"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In interpreting a play, the director's analysis of 'given circumstances' includes:",
+    "o": [
+      "The director's personal preferences for staging",
+      "The environmental, historical and situational conditions in which the play's action takes place",
+      "The rehearsal schedule and budget constraints",
+      "The number of actors available for casting"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best distinguishes 'plot' from 'story' for directorial analysis?",
+    "o": [
+      "Plot is the chronological sequence of events; story is the causal arrangement of those events",
+      "Story is the chronological sequence of events; plot is the causally and dramatically arranged structure of those events",
+      "Plot and story are identical terms with no distinction",
+      "Plot refers only to the set design while story refers to the script"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's use of 'subtext' involves:",
+    "o": [
+      "The text printed below the main dialogue in the script",
+      "The unspoken thoughts and feelings beneath the lines that inform an actor's delivery",
+      "The director's footnotes in the programme",
+      "The subtitles displayed for a foreign-language play"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, the concept of 'objective' (as in Stanislavski's system) refers to:",
+    "o": [
+      "The director's overall goal for the production",
+      "A character's specific want or aim that drives their action in a scene",
+      "The objective camera angle used in filming",
+      "The unbiased assessment of an actor's audition"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'beats' in script analysis for directing refers to:",
+    "o": [
+      "The rhythmic sounds used in the soundscape",
+      "The smallest units of action or change in a scene, marked by shifts in objectives or circumstances",
+      "The musical interludes between scenes",
+      "The director's counting of actors' steps"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the director's role in the 'design meeting'?",
+    "o": [
+      "Constructing the set alongside the carpenters",
+      "Communicating the production concept and collaborating with designers on set, costume, light and sound",
+      "Auditioning the actors for the production",
+      "Finalising the play's marketing plan"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In Nigerian university theatre practice, a student director is expected to demonstrate:",
+    "o": [
+      "Only theoretical knowledge of directing without practical application",
+      "Competence in play analysis, casting, blocking, rehearsal management and performance presentation",
+      "Exclusive reliance on imported directing methodologies",
+      "The ability to write the play and direct it simultaneously as a requirement"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'proscenium arch' in theatre architecture is significant to the director because it:",
+    "o": [
+      "Provides a natural acoustic enhancement for actors",
+      "Frames the stage like a picture, shaping the director's composition and audience sightlines",
+      "Allows the audience to sit on all four sides of the stage",
+      "Is required for all outdoor performances"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is an example of a 'thrust stage' configuration relevant to a director's blocking choices?",
+    "o": [
+      "A stage surrounded by the audience on three sides",
+      "A raised platform with the audience on one side only",
+      "A completely circular stage surrounded by the audience on all sides",
+      "A stage with no audience seating"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In arena (theatre-in-the-round) staging, the director's main challenge is:",
+    "o": [
+      "Ensuring actors are always seen by all sides of the audience despite constant movement and facing",
+      "Providing enough curtains for scene changes",
+      "Maintaining a single, fixed frontal composition",
+      "Hiding the actors from the audience"
+    ],
+    "a": 0
+  },
+  {
+   

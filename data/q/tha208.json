@@ -1,0 +1,1052 @@
+[
+  {
+    "q": "According to the NUC CCMAS curriculum for THA 208, what is the primary focus of Children's Theatre Education?",
+    "o": [
+      "Training students to become professional child actors for film and television",
+      "Exploring the dramatic imagination of young people through movement, mime and eurhythmics",
+      "Studying the history of children's literature in Nigeria",
+      "Designing costumes and sets for school plays"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In THA 208, practical tasks are assigned and evaluated in which of the following settings?",
+    "o": [
+      "Only within the university lecture hall",
+      "In selected schools in the community and at the Saturday playhouse project",
+      "Exclusively at the National Theatre Lagos",
+      "Only during final examinations"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'eurhythmics' in the context of children's theatre education refers to:",
+    "o": [
+      "The study of electronic music for children",
+      "Harmonious and expressive bodily movement, often in response to rhythm or music",
+      "A method of teaching children to read musical notation",
+      "The design of rhythmic stage lighting"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Creative dramatics differs from formal children's theatre primarily because creative dramatics is:",
+    "o": [
+      "Performed only by professional adult actors",
+      "Participant-centred and informal, with improvised dialogue and action",
+      "Always based on a published script with set lines",
+      "Focused exclusively on public performance for paying audiences"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes 'pantomime' as a technique in children's theatre education?",
+    "o": [
+      "A form of verbal storytelling using elaborate vocabulary",
+      "Conveying ideas through coordinated bodily movement without words",
+      "A musical performance involving singing and dancing",
+      "The writing of scripts for children's plays"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In children's theatre education, 'story dramatization' involves:",
+    "o": [
+      "Reading a story silently to children",
+      "Creating an improvised play based on a story, with spontaneous dialogue and action",
+      "Memorizing a published play script word for word",
+      "Illustrating a story with drawings only"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'Saturday playhouse project' mentioned in the THA 208 curriculum description is best understood as:",
+    "o": [
+      "A commercial theatre production for adult audiences",
+      "A practical laboratory for students to apply children's theatre techniques with young people",
+      "A television programme for children",
+      "A competition between university theatre departments"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a key value of creative drama for children?",
+    "o": [
+      "Development of social awareness through cooperative work with others",
+      "Replacement of all academic subjects in the school curriculum",
+      "Preparation for professional acting careers only",
+      "Elimination of the need for imaginative play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, 'participation theatre' refers to:",
+    "o": [
+      "A form where children are passive audience members only",
+      "A performance form that actively involves the child audience in the action",
+      "Theatre performed exclusively by children without adult guidance",
+      "A theatre where only parents are allowed to attend"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The National Troupe of Nigeria's 'Children's Creative Station Workshop' (CCSW) is significant in children's theatre education because it:",
+    "o": [
+      "Trains children in theatre as a communication tool, building self-confidence and self-expression",
+      "Replaces school education entirely",
+      "Focuses only on competitive examinations",
+      "Is restricted to university students"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between children's theatre and creative dramatics?",
+    "o": [
+      "They are identical practices with no distinction",
+      "Children's theatre is primarily for child audiences (formal); creative dramatics is primarily for child participants (informal)",
+      "Creative dramatics is performed only for adults",
+      "Children's theatre requires no rehearsal while creative dramatics requires extensive rehearsal"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In leading creative drama activities, the adult's role is best described as:",
+    "o": [
+      "A strict director who dictates every movement",
+      "A guide who stimulates and facilitates children's imaginative expression",
+      "A passive observer with no involvement",
+      "A scriptwriter who provides all dialogue"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Movement in children's theatre productions typically needs to be:",
+    "o": [
+      "More extensive and varied than in adult drama to sustain young audiences' attention",
+      "Static and minimal to avoid distracting the audience",
+      "Identical to adult dramatic movement patterns",
+      "Eliminated entirely in favour of dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "When directing for child audiences, the director should particularly ensure:",
+    "o": [
+      "Visual and auditory focus is provided to direct attention to important actions and lines",
+      "The play runs for over three hours without an interval",
+      "All dialogue is delivered in a monotone voice",
+      "Scenery is as elaborate and complex as possible"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The principle of 'tension and release' in children's theatre is important because:",
+    "o": [
+      "Children have short attention spans, so sequences of tension should be balanced with release to maintain engagement",
+      "Children prefer plays with no conflict whatsoever",
+      "Tension should be maintained continuously for maximum effect",
+      "Release moments are unnecessary in children's theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Music in children's theatre productions is often used to:",
+    "o": [
+      "Replace all dialogue in the performance",
+      "Underline emotional content and create bridges between scenes",
+      "Distract children from the action on stage",
+      "Lengthen the performance unnecessarily"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In children's theatre education, 'given circumstances' for a pantomime exercise might include:",
+    "o": [
+      "The playwright's biography and publication date",
+      "An imagined situation such as 'you are walking through deep snow'",
+      "The ticket prices for the performance",
+      "The lighting plot for the production"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'improvisation' in children's creative drama means:",
+    "o": [
+      "Memorizing lines from a script",
+      "Spontaneous invention of dialogue and action without a fixed script",
+      "Performing the same set movements repeatedly",
+      "Watching a performance without participating"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a distinguishing feature of process drama in educational settings?",
+    "o": [
+      "It is open-ended and evolves based on participants' input during the session",
+      "It always follows a rigid script with no deviation",
+      "It excludes all forms of improvisation",
+      "It is performed only for paying audiences"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The benefits of pantomime for children include:",
+    "o": [
+      "Sharpening perception, stimulating imagination and developing concentration",
+      "Improving only their writing skills",
+      "Eliminating the need for verbal communication entirely",
+      "Preparing them exclusively for silent film careers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In story dramatization, the teacher or leader should first:",
+    "o": [
+      "Select and thoroughly familiarize themselves with the story before presenting it",
+      "Hand out scripts for the children to memorize",
+      "Build an elaborate set before introducing the story",
+      "Test the children on their knowledge of the story's author"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the concept of 'the dramatic imagination' of young people?",
+    "o": [
+      "Children's innate capacity to imagine, pretend and engage in make-believe",
+      "The professional acting skills of child performers",
+      "The ability of children to write complex play scripts",
+      "The memory capacity of children for theatrical lines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, 'audience participation' is valuable because it:",
+    "o": [
+      "Keeps children engaged and makes the theatrical experience more immediate and meaningful",
+      "Replaces the need for actors on stage",
+      "Eliminates the need for a plot or story",
+      "Should only occur at the very end of the performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'walket-puppets' mentioned in the context of Educative Theatre for Nigerian schools are an example of:",
+    "o": [
+      "A form of audience participation and visual engagement in children's theatre",
+      "A type of stage lighting equipment",
+      "A method for teaching mathematics",
+      "A formal examination technique"
+    ],
+    "a": 0
+  },
+  {
+    "q": "When evaluating children's creative drama, the focus should primarily be on:",
+    "o": [
+      "The creative imagination, characterisation and cooperation demonstrated",
+      "The commercial profitability of the performance",
+      "The exact reproduction of a published script",
+      "The technical perfection of lighting and sound"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of folklore in Nigerian children's theatre education?",
+    "o": [
+      "Folklore is irrelevant to modern children's theatre",
+      "Folklore provides rich material for story dramatization and cultural education",
+      "Folklore should be avoided in educational settings",
+      "Folklore is only suitable for adult audiences"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In creating a play from a story with children, the recommended sequence includes:",
+    "o": [
+      "Selecting and presenting the story, organizing the material, playing the story, evaluating, and replaying",
+      "Building the set first, then selecting the story",
+      "Memorizing the script before discussing the story",
+      "Performing for an audience before any preparation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'eurythmics' in children's theatre education is most closely associated with:",
+    "o": [
+      "The use of electronic music in performance",
+      "Rhythmic bodily movement and harmonious physical expression",
+      "The study of theatrical history",
+      "The construction of stage sets"
+    ],
+    "a": 1
+  },
+  {
+    "q": "When working with children in drama, a 'safe and supportive environment' is essential because:",
+    "o": [
+      "Children need to feel secure to take creative risks and express themselves freely",
+      "It eliminates the need for any rules or structure",
+      "It guarantees every child will become a professional actor",
+      "It removes the need for adult supervision"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of a practical task appropriate for THA 208 students?",
+    "o": [
+      "Leading a creative drama session with primary school children using movement and mime",
+      "Writing a dissertation on the history of Greek tragedy",
+      "Designing a lighting plot for a professional theatre",
+      "Building a full-scale proscenium arch"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, the 'dramatic play' of early childhood is characterised by:",
+    "o": [
+      "A clear beginning, middle and end with a fully developed plot",
+      "Imaginative make-believe with little attempt at formal plot or structure",
+      "Memorized dialogue delivered to a paying audience",
+      "Strict adherence to a playwright's script"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The concept of 'theatre-in-education' (TIE) involves:",
+    "o": [
+      "Professional theatre companies touring schools with participatory performances linked to curriculum",
+      "Children performing exclusively in commercial theatres",
+      "The elimination of drama from school curricula",
+      "Theatre performed only during university examinations"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of imagination in children's theatre education?",
+    "o": [
+      "Imagination is central, as children are encouraged to create and explore imagined worlds",
+      "Imagination should be suppressed in favour of strict realism",
+      "Imagination is only relevant for adult actors",
+      "Imagination has no place in educational drama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, 'audience awareness' for young participants means:",
+    "o": [
+      "Developing an understanding of how to communicate and engage with an audience",
+      "Counting the number of people in the auditorium",
+      "Selling tickets at the box office",
+      "Ignoring the audience entirely during performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The practice of 'replaying' a story dramatization in creative drama serves to:",
+    "o": [
+      "Allow children to refine and deepen their understanding and performance of the story",
+      "Waste time when a new activity could begin",
+      "Ensure the exact same performance is repeated without variation",
+      "Punish children who did not participate well"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key principle when selecting stories for dramatization with children?",
+    "o": [
+      "The story should contain conflict and interesting, believable characters",
+      "The story should have no conflict to avoid upsetting children",
+      "The story should require numerous complex scene changes",
+      "The story should be as long and complicated as possible"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In THA 208, the exploration of 'communication awareness' through drama helps children to:",
+    "o": [
+      "Develop skills in expressing ideas and understanding others through verbal and non-verbal means",
+      "Avoid all forms of communication",
+      "Replace speech entirely with mime",
+      "Communicate only through written text"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The use of costumes and props in creative dramatics is typically:",
+    "o": [
+      "Minimal and suggestive, used mainly to stimulate imagination",
+      "Extremely elaborate and expensive",
+      "Prohibited entirely",
+      "More important than the children's participation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the 'informal' nature of creative drama?",
+    "o": [
+      "There is no fixed script, lines are improvised, and the focus is on the participants' experience",
+      "There are no rules or guidance at all",
+      "The performance must be presented in a formal theatre building",
+      "Only professional actors may participate"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, 'visual focus' refers to:",
+    "o": [
+      "Directing the child audience's attention to the important character, action or object on stage",
+      "The brightness of the stage lighting only",
+      "The colour of the costumes",
+      "The size of the theatre building"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The educational value of children participating as audience members in theatre includes:",
+    "o": [
+      "Developing appreciation for theatre and learning to observe and respond to performance",
+      "Becoming passive consumers of entertainment only",
+      "Eliminating the need for creative participation",
+      "Replacing all other learning activities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a recommended practice when guiding children in creative drama?",
+    "o": [
+      "Providing positive criticism and encouragement to build confidence",
+      "Criticizing harshly to prepare them for professional criticism",
+      "Ignoring their ideas entirely",
+      "Insisting on word-for-word memorization"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of children's theatre, 'characterisation' involves:",
+    "o": [
+      "Creating and portraying a character through physical expression, voice and imagination",
+      "Writing a character's biography in a script",
+      "Designing the character's costume only",
+      "Casting the tallest child for every role"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'motivation' in creative drama refers to:",
+    "o": [
+      "The stimulus or prompt that inspires children to engage in dramatic activity",
+      "The financial reward for participating",
+      "The competitive element between children",
+      "The teacher's personal ambition"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'play' in children's theatre education?",
+    "o": [
+      "Play is the natural mode through which children learn and express themselves dramatically",
+      "Play should be eliminated to focus on serious learning",
+      "Play is only relevant for very young children",
+      "Play has no educational value"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, the director or leader should ensure that the pace of the performance is:",
+    "o": [
+      "Lively but not so fast that children miss the dialogue and meaning",
+      "Extremely slow to allow for maximum comprehension",
+      "Always fast-paced regardless of content",
+      "Irrelevant to the audience's engagement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'creative dramatics' approach emphasises:",
+    "o": [
+      "The process of creative exploration rather than the perfection of a final product",
+      "The production of flawless professional performances",
+      "Strict adherence to published scripts",
+      "Competition between children for the best performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a practical outcome expected of students who complete THA 208?",
+    "o": [
+      "The ability to design and lead creative drama activities for children in school and community settings",
+      "The ability to write professional film screenplays",
+      "The ability to manage a commercial theatre box office",
+      "The ability to construct stage lighting rigs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre education, 'communication awareness' involves helping children to:",
+    "o": [
+      "Understand how their body language, voice and actions communicate meaning to others",
+      "Become aware of telephone and internet communication only",
+      "Avoid communicating with others",
+      "Communicate only in writing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'dramatic play' in early childhood is best understood as:",
+    "o": [
+      "The spontaneous make-believe play in which children try on roles and explore experiences",
+      "A formal theatrical production for paying audiences",
+      "A written script performed by professional actors",
+      "A competitive examination in drama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between children's theatre and the Nigerian cultural context?",
+    "o": [
+      "Nigerian folklore and cultural traditions provide rich material for children's theatre and should be integrated into practice",
+      "Nigerian culture is irrelevant to children's theatre education",
+      "Children's theatre must avoid all indigenous content",
+      "Only Western stories are suitable for Nigerian children"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In leading children's drama activities, the principle of 'inclusion' means:",
+    "o": [
+      "Ensuring all children, regardless of ability or background, can participate meaningfully",
+      "Excluding children who are shy or inexperienced",
+      "Selecting only the most talented children for performance",
+      "Limiting participation to a chosen few"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'creative imagination' in children's drama refers to:",
+    "o": [
+      "The child's ability to generate original ideas, images and solutions in dramatic activity",
+      "The memorization of existing stories",
+      "The reproduction of adult actors' performances",
+      "The ability to read scripts quickly"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key difference between a formal children's theatre production and creative dramatics?",
+    "o": [
+      "Formal theatre aspires to polished performance for an audience; creative dramatics values the participatory process",
+      "Formal theatre involves no preparation; creative dramatics requires extensive rehearsal",
+      "Creative dramatics is only for adults; formal theatre is only for children",
+      "There is no difference between the two"
+    ],
+    "a": 0
+  },
+  {
+    "q": "When children engage in improvisation, they are:",
+    "o": [
+      "Creating dialogue and action spontaneously in response to a prompt or situation",
+      "Reciting memorized lines from a script",
+      "Watching a performance without participating",
+      "Writing a critical analysis of a play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'Saturday playhouse project' in the THA 208 curriculum is designed to:",
+    "o": [
+      "Provide ongoing practical experience for students with children in a consistent setting",
+      "Replace all other coursework",
+      "Serve as a commercial profit-making venture",
+      "Train children for professional acting careers exclusively"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of children's theatre, 'age-appropriate content' means:",
+    "o": [
+      "Material that is suitable for the developmental stage and understanding of the child audience",
+      "Content that is suitable only for adults",
+      "Any content regardless of the child's age",
+      "Content that is identical for all age groups"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a benefit of children's theatre education for the community?",
+    "o": [
+      "It can serve as a bridge between formal rote-memory learning and more modern, engaging educational concepts",
+      "It isolates the school from the community",
+      "It discourages parental involvement",
+      "It replaces all other forms of community activity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In guiding children in drama, the adult should avoid:",
+    "o": [
+      "Over-directing and imposing their own ideas to the exclusion of children's creativity",
+      "Providing any structure or guidance at all",
+      "Encouraging children to express themselves",
+      "Creating a supportive atmosphere"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'aesthetic growth' through creative drama refers to:",
+    "o": [
+      "Development of appreciation for beauty, form and artistic expression through exposure to literary and dramatic forms",
+      "The physical growth of the child",
+      "The financial growth of the theatre programme",
+      "The increase in the number of performances"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'listening' in children's theatre education?",
+    "o": [
+      "Listening attentively is essential for cooperation, responding to cues and understanding others in dramatic activity",
+      "Listening is irrelevant to dramatic performance",
+      "Only the audience needs to listen",
+      "Listening should be replaced by speaking"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, the director or leader's evaluation of a session should primarily focus on:",
+    "o": [
+      "The children's creative imagination, characterisation and cooperation",
+      "The exact reproduction of a script",
+      "The commercial success of the performance",
+      "The technical sophistication of the staging"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The use of 'rhythm' in children's theatre activities helps to:",
+    "o": [
+      "Stimulate physical movement, develop coordination and create a sense of ensemble",
+      "Eliminate the need for any verbal communication",
+      "Make children sit still for long periods",
+      "Replace all other dramatic elements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'educational drama'?",
+    "o": [
+      "The use of drama techniques and processes for educational and developmental purposes",
+      "Drama performed only in educational institutions for assessment",
+      "A documentary about education",
+      "Drama that has no educational value"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In creative drama, 'teacher-in-role' refers to:",
+    "o": [
+      "The teacher taking on a role within the drama to guide and deepen the children's engagement",
+      "The teacher leaving the room during the drama",
+      "The teacher writing the script for the children",
+      "The teacher assessing the children formally"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a recommended strategy for building a story with children in creative drama?",
+    "o": [
+      "Involving the children in planning characters, scenes, plot and dialogue",
+      "Providing the children with a finished script to memorize",
+      "Telling the children exactly what to do without any input",
+      "Avoiding any discussion of the story"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'release of emotional tension' in creative drama means that children can:",
+    "o": [
+      "Express feelings safely through dramatic characterization",
+      "Suppress all emotions during the session",
+      "Become aggressive without any boundaries",
+      "Avoid any emotional content entirely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of THA 208, 'interaction at various levels' refers to:",
+    "o": [
+      "Children interacting with peers, adults, materials and ideas through dramatic activity",
+      "Only verbal interaction between the teacher and students",
+      "Interaction restricted to the digital realm",
+      "Interaction that excludes any physical movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of a well-led children's drama session?",
+    "o": [
+      "A balance of structure and spontaneity, with children feeling both guided and free to create",
+      "Rigid adherence to a minute-by-minute schedule with no flexibility",
+      "Complete absence of any planning or structure",
+      "A focus solely on the final performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'dramatic imagination' as used in THA 208 most closely refers to:",
+    "o": [
+      "The capacity to conceive of and engage with imagined characters, situations and worlds",
+      "The ability to memorize dramatic texts",
+      "The skill of designing theatrical sets",
+      "The knowledge of theatre history"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, 'audience etiquette' for young audiences might include teaching children:",
+    "o": [
+      "How to respectfully engage with a live performance, including when to be quiet and when to participate",
+      "That they may behave however they wish during a performance",
+      "That they should never respond to the actors",
+      "That they must leave the theatre if they become excited"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The practice of evaluating creative drama with children should be:",
+    "o": [
+      "Positive and constructive, focusing on strengths and areas for growth",
+      "Harsh and critical to prepare them for professional standards",
+      "Ignored entirely, as evaluation has no place in creative drama",
+      "Based solely on the final performance quality"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'pantomime' as a starting point for creative dramatics with young children?",
+    "o": [
+      "It relieves the pressure of dialogue and allows children to express themselves through movement",
+      "It requires extensive verbal skills that young children lack",
+      "It should only be introduced after years of training",
+      "It is unsuitable for children under twelve"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre education, the concept of 'cooperation' is developed through:",
+    "o": [
+      "Children working together in ensemble activities and dramatic creation",
+      "Competitive contests with only one winner",
+      "Individual work with no interaction",
+      "Teacher-dominated instruction with no group work"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'living through' in process drama refers to:",
+    "o": [
+      "Participants experiencing the dramatic situation as if it were happening in the present moment",
+      "Watching a recording of a past performance",
+      "Reading about a dramatic situation in a book",
+      "Analyzing a play after it has ended"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key consideration when selecting a story for children's dramatization in a Nigerian context?",
+    "o": [
+      "Relevance to the children's cultural background and experiences",
+      "The story must be from a European source",
+      "The story must have no connection to the children's lives",
+      "The story must be as obscure as possible"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In leading children's drama, the adult's use of questioning should aim to:",
+    "o": [
+      "Stimulate children's thinking and imagination rather than test them",
+      "Frighten children into correct answers",
+      "Provide all the answers directly",
+      "Discourage any response from the children"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'dramatic structure' in children's theatre should be:",
+    "o": [
+      "Clear and accessible, with a comprehensible plot and characters children can follow",
+      "As complex and experimental as possible",
+      "Absent entirely, with no plot or characters",
+      "Identical to adult avant-garde theatre forms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the outcome of effective children's theatre education?",
+    "o": [
+      "Children who are more confident, creative, socially aware and capable of self-expression",
+      "Children who have memorized a large number of scripts",
+      "Children who can operate professional lighting equipment",
+      "Children who have won acting competitions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of THA 208, 'practical tasks are assigned and evaluated both in selected schools in the community and at the Saturday playhouse project' implies that students:",
+    "o": [
+      "Gain real-world experience facilitating drama with children in authentic settings",
+      "Only study theory without any practical application",
+      "Are evaluated solely on written examinations",
+      "Never interact with actual children during their training"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'dramatic play' differs from 'creative drama' primarily because dramatic play is:",
+    "o": [
+      "More spontaneous and less structured, often occurring naturally in early childhood",
+      "Always performed for an audience",
+      "Scripted and rehearsed",
+      "Only for older children"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a recommended guideline for adults leading children in drama?",
+    "o": [
+      "Create a safe, supportive environment where children feel free to take creative risks",
+      "Criticize mistakes harshly to teach accuracy",
+      "Ignore all safety considerations",
+      "Discourage children from expressing their own ideas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, the concept of 'transformation' refers to:",
+    "o": [
+      "The magical or imaginative change of objects, actors or situations within the drama",
+      "The renovation of the theatre building",
+      "The change of the play's title",
+      "The intermission between acts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The use of 'ritual' in some approaches to children's drama helps to:",
+    "o": [
+      "Create a sense of structure, community and shared experience",
+      "Eliminate all creativity from the session",
+      "Replace all dramatic content",
+      "Make the session more confusing for children"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'play' in the development of children's dramatic imagination?",
+    "o": [
+      "Play is the foundation upon which dramatic imagination and creativity are built",
+      "Play hinders the development of dramatic skills",
+      "Play should be replaced by formal instruction as early as possible",
+      "Play is irrelevant to theatre education"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, 'focus' for the child audience should be:",
+    "o": [
+      "Clear and strong, drawing attention to important moments without unnecessary distraction",
+      "Diffuse and scattered so children can choose what to watch",
+      "Absent entirely, with no focal points",
+      "On the technical crew rather than the actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'ensemble' in children's drama means:",
+    "o": [
+      "Children working together as a unified group, supporting each other in the dramatic activity",
+      "Each child performing independently without interaction",
+      "Only the lead child performing while others watch",
+      "The teacher performing alone for the children"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key question a leader should ask when planning a creative drama session for children?",
+    "o": [
+      "What are the children's interests, needs and developmental levels?",
+      "How can I make this session as complicated as possible?",
+      "How can I eliminate all spontaneity from the session?",
+      "How can I avoid any interaction with the children?"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre education, the term 'communication' encompasses:",
+    "o": [
+      "Verbal and non-verbal expression, listening, and the exchange of ideas through drama",
+      "Only written communication",
+      "Only spoken words",
+      "The use of electronic devices"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The practice of 'storytelling' in children's drama is valuable because:",
+    "o": [
+      "It engages children's imagination and provides material for dramatization",
+      "It replaces the need for any dramatic activity",
+      "It is only suitable for adults",
+      "It should be avoided in educational settings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'creative' in creative drama?",
+    "o": [
+      "The emphasis on original expression and imagination rather than reproduction of existing works",
+      "The focus on copying established playwrights",
+      "The requirement for professional-level production values",
+      "The use of expensive costumes and sets"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, the leader should model:",
+    "o": [
+      "Enthusiasm, creativity and respect for the children's ideas and contributions",
+      "Indifference and boredom",
+      "Harsh criticism and perfectionism",
+      "Rigid authoritarian control"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'aesthetic' in the context of children's theatre education refers to:",
+    "o": [
+      "The appreciation of beauty, form and artistic qualities in drama and literature",
+      "The cost of production",
+      "The number of audience members",
+      "The technical complexity of the staging"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the ultimate goal of THA 208 Children's Theatre Education?",
+    "o": [
+      "To equip students with the skills to facilitate meaningful dramatic experiences that nurture children's imagination and development",
+      "To train children to become professional actors",
+      "To produce commercial theatre for children",
+      "To replace all other subjects in the school curriculum with drama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of children's theatre, 'participation' differs from 'performance' because participation:",
+    "o": [
+      "Involves the audience actively engaging in the dramatic experience rather than passively watching",
+      "Requires formal rehearsals and memorization",
+      "Is only for professional actors",
+      "Excludes any audience involvement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'scaffolding' in educational drama means:",
+    "o": [
+      "Providing appropriate support and structure that is gradually removed as children gain competence",
+      "Building physical sets for the performance",
+      "Testing children on their knowledge",
+      "Ignoring children's developmental needs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a sign that a creative drama session has been effective?",
+    "o": [
+      "Children are engaged, expressing themselves creatively and working cooperatively with others",
+      "Children are silent and still for the entire session",
+      "Children have perfectly memorized a script",
+      "Children are afraid to make any mistakes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, the concept of 'wonder' is important because:",
+    "o": [
+      "It engages children's sense of curiosity and imagination, making the theatrical experience magical",
+      "It should be suppressed in favour of strict realism",
+      "It is only relevant for adult audiences",
+      "It has no place in educational drama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The practice of 'story theatre' involves:",
+    "o": [
+      "Dramatizing stories using narration, characterisation and simple staging",
+      "Performing only published plays with full sets",
+      "Reading stories silently",
+      "Watching films of stories"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'educative theatre' in the Nigerian context?",
+    "o": [
+      "A drama/theatre event for children that combines entertainment with educational content and audience participation",
+      "Theatre performed only for university students",
+      "A form of commercial entertainment with no educational value",
+      "Theatre that excludes children from participation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In THA 208, students learn to explore children's dramatic imagination through:",
+    "o": [
+      "Movement, mime and eurhythmics",
+      "Only written examinations",
+      "Lectures without any practical component",
+      "Watching videos of adult theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'kinesthetic awareness' in children's drama refers to:",
+    "o": [
+      "The child's consciousness of their body, movement and spatial relationships in dramatic activity",
+      "The child's ability to read and write",
+      "The child's mathematical skills",
+      "The child's knowledge of theatre history"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a principle of good practice when leading children in drama?",
+    "o": [
+      "Respect children's ideas and contributions, building the drama collaboratively",
+      "Impose the adult's vision without any input from children",
+      "Discourage any deviation from the plan",
+      "Ignore the children's emotional responses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In children's theatre, 'theatrical devices' such as puppets, masks and music are used to:",
+    "o": [
+      "Enhance the imaginative experience and engage children's multiple senses",
+      "Replace the actors entirely",
+      "Complicate the production unnecessarily",
+      "Distract children from the story"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'reflection' in process drama involves:",
+    "o": [
+      "Participants thinking about and discussing their experience within or after the drama",
+      "The actors looking at themselves in a mirror",
+      "The audience taking photographs",
+      "The director reviewing the script"
+    ],
+    "a": 0
+  }
+]

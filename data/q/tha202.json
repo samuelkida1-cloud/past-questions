@@ -1,0 +1,102 @@
+[
+  {
+    "q": "What does 'Media Arts' primarily refer to within the discipline of Theatre and Performing Arts?",
+    "o": [
+      "The creation, production, and dissemination of artistic and informational content through technological platforms such as film, television, radio, print, and digital media",
+      "Strictly live stage acting without any microphones, cameras, or artificial lighting",
+      "The construction of wooden stage furniture and hand-painted backdrops only",
+      "The study of ancient oral poetry without technological mediation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which invention marked the major turning point in mass communication during the print era?",
+    "o": [
+      "The movable-type printing press",
+      "The cathode-ray tube",
+      "The condenser microphone",
+      "The celluloid motion picture projector"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which mass medium transmits sound over distances using electromagnetic waves without visual images?",
+    "o": [
+      "Radio",
+      "Cinema",
+      "Print journalism",
+      "Silent photography"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What combination of elements distinguishes television from radio broadcasting?",
+    "o": [
+      "Simultaneous transmission of moving images and synchronized sound",
+      "Exclusive reliance on printed text scrolls",
+      "Transmission solely through underground telegraph cables",
+      "Absence of live broadcasting capability"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In radio broadcasting, what do the acronyms AM and FM stand for?",
+    "o": [
+      "Amplitude Modulation and Frequency Modulation",
+      "Audio Medium and Frequency Medium",
+      "Acoustic Mode and Field Modulation",
+      "Amplified Message and Forward Media"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who is credited with demonstrating the first working mechanical television system in 1926?",
+    "o": [
+      "John Logie Baird",
+      "Guglielmo Marconi",
+      "Johannes Gutenberg",
+      "Louis Lumière"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What are the three sequential stages of film, television, and media production?",
+    "o": [
+      "Pre-production, Production, and Post-production",
+      "Rehearsal, Curtain Call, and Archiving",
+      "Casting, Distribution, and Censorship",
+      "Storyboarding, Box Office, and Licensing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which activities take place during the pre-production stage of a media project?",
+    "o": [
+      "Scriptwriting, budgeting, casting, location scouting, and storyboarding",
+      "Color grading, sound mixing, and final video rendering",
+      "Theatrical ticket sales and television syndication",
+      "Principal photography and live studio switching"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which stage of media production involves assembling recorded footage, adding sound design, visual effects, and color correction?",
+    "o": [
+      "Post-production",
+      "Pre-production",
+      "Development pitching",
+      "Location scouting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Before the rise of mass electronic media, which traditional African figure served as an oral medium for preserving community history, genealogy, and social commentary?",
+    "o": [
+      "The Griot (oral bard/storyteller)",
+      "The cinematographer",
+      "The broadcast engineer",
+      "The print typesetter"
+    ],
+    "a": 0
+  }
+]

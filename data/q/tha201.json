@@ -100,3 +100,912 @@
     "a": 1
   }
 ]
+  {
+    "q": "Which colonial-era school near Dakar became a major center for early French-language African drama in Francophone West Africa?",
+    "o": [
+      "William Ponty Normal School",
+      "Achimota College",
+      "King's College Lagos",
+      "Makerere University"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did French colonial theatre policy at William Ponty School often frame indigenous customs in student performances?",
+    "o": [
+      "As superior to European civic law",
+      "As traditional folklore and customs to be examined alongside assimilationist values",
+      "Strictly as silent religious rituals",
+      " exclusively through classical Greek tragedies"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What role did the British Council play in colonial West African drama during the mid-20th century?",
+    "o": [
+      "Sponsoring English literary drama, school productions, and visiting British troupes",
+      "Funding anti-colonial guerrilla theatre in rural forests",
+      "Banning all stage performances in urban centers",
+      "Replacing all local languages with Portuguese"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which dramatist created 'Oba Koso' ('The King Did Not Hang'), drawing deeply on Oyo history, Yoruba oral poetry, and talking drums?",
+    "o": [
+      "Duro Ladipo",
+      "Ola Rotimi",
+      "Femi Osofisan",
+      "Tawfiq al-Hakim"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial West Africa, how did concert party troupes sustain themselves financially compared to official colonial literary clubs?",
+    "o": [
+      "Through direct British treasury grants",
+      "By touring as travelling theatres supported by ticket sales and popular audiences",
+      "Through university endowment funds",
+      "By charging colonial governors annual retainers"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which theatrical convention did early West African concert parties sometimes borrow from Western variety entertainment, creating complex cultural debates?",
+    "o": [
+      "Minstrelsy and blackface makeup",
+      "Kabuki trapdoors",
+      "Commedia dell'arte masks",
+      "Noh chorus chanting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial-era church and school performances, what was a 'cantata'?",
+    "o": [
+      "A religious musical drama blending sacred themes with song and local performance elements",
+      "A silent mime performed at market squares",
+      "A colonial court transcript read aloud",
+      "A traditional masquerade procession"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did early anti-colonial playwrights in Nigeria and elsewhere frequently use allegory, parable, or historical settings?",
+    "o": [
+      "To avoid direct colonial censorship while critiquing oppression and authority",
+      "Because historical plays required no actors",
+      "To discourage audience participation",
+      "Because colonial law forbade fictional characters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did indigenous performance traditions survive and adapt under colonial cultural policies?",
+    "o": [
+      "Through hybrid forms, adaptation in Christian/school spaces, and continued community practice",
+      "They completely disappeared before 1920",
+      "They were only performed inside European clubs",
+      "They were preserved solely in written novels"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which early Ghanaian dramatist wrote 'The Marriage of Anansewa' and worked to connect storytelling traditions with modern staging?",
+    "o": [
+      "Efua Sutherland",
+      "Ama Ata Aidoo",
+      "Kobina Sekyi",
+      "Joe de Graft"
+    ],
+    "a": 0
+  }
+]
+  {
+    "q": "Which 1946 play by Hubert Ogunde dramatized the Nigerian general strike of 1945 and led to his arrest and fine by colonial authorities?",
+    "o": [
+      "Strike and Hunger",
+      "Bread and Bullet",
+      "Tiger's Empire",
+      "Herbert Macaulay"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Hubert Ogunde play commemorated the 1949 Enugu colliery shooting of striking coal miners by colonial police?",
+    "o": [
+      "Bread and Bullet",
+      "Worse Than Crime",
+      "Yoruba Ronu",
+      "Song of a Goat"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which pre-colonial Yoruba court entertainment tradition evolved into a professional travelling theatre form before and during the colonial era?",
+    "o": [
+      "Alarinjo",
+      "Egungun Agba",
+      "Gelede",
+      "Bori"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial East Africa, how did the British administration often view indigenous ngoma (dance-drama) gatherings?",
+    "o": [
+      "With suspicion as potential sites of political mobilization and resistance",
+      "As mandatory state ceremonies for colonial officers",
+      "As identical to Elizabethan court masques",
+      "As purely commercial cinema"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Kenyan theatre movement during the Mau Mau emergency used indigenous songs, dances, and coded drama to mobilize anti-colonial solidarity?",
+    "o": [
+      "Gikuyu cultural and detention camp theatre",
+      "The Lagos Operatic Society",
+      "The Cape Town Little Theatre",
+      "The Onitsha Drama Guild"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the primary aim of the colonial 'Bantu Dramatic Society' founded in Johannesburg in 1932 by Herbert Dhlomo and others?",
+    "o": [
+      "To develop African plays combining indigenous history with modern dramatic structure",
+      "To translate Afrikaans poetry into Latin",
+      "To discourage black actors from appearing on stage",
+      "To stage only silent films"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who wrote 'The Girl Who Killed to Save: Nongqawuse the Liberator' (1935), the first published play in English by a black South African dramatist?",
+    "o": [
+      "Herbert I. E. Dhlomo",
+      "Athol Fugard",
+      "Es'kia Mphahlele",
+      "Zakes Mda"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did colonial mission-educated elites in late 19th-century Lagos initially organize theatrical life?",
+    "o": [
+      "Through Victorian-style variety concerts, musical recitals, and European drama clubs",
+      "Through state-funded television studios",
+      "Through radio soap operas",
+      "Through street-level masquerade guilds only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What triggered the 'cultural nationalism' movement in late 19th-century Lagos theatre?",
+    "o": [
+      "African intellectuals rejecting purely European concerts in favor of indigenous language, music, and history",
+      "A colonial ban on all musical instruments",
+      "The arrival of Hollywood cinema in 1880",
+      "The closure of all Christian churches in West Africa"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which early Nigerian church leader and composer pioneered the use of traditional Yoruba melodies and drums in Christian dramatic performances in the early 1900s?",
+    "o": [
+      "A. K. Ajisafe and J. J. Ransome-Kuti",
+      "Wole Soyinka",
+      "Femi Osofisan",
+      "Ola Rotimi"
+    ],
+    "a": 0
+  }
+]
+  {
+    "q": "In colonial Ghana (the Gold Coast), who is widely recognized as a pioneer of the Concert Party tradition in the 1920s?",
+    "o": [
+      "Teacher Yalley",
+      "Kobina Sekyi",
+      "Efua Sutherland",
+      "J. B. Danquah"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Ghanaian concert party comedian popularized the 'Bob' stage persona and expanded concert party tours across West Africa in the 1930s?",
+    "o": [
+      "Bob Johnson",
+      "Bob Marley",
+      "Moses Olaiya",
+      "Oyin Adejobi"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What language shift occurred in Ghanaian Concert Party performances during the 1930s and 1940s?",
+    "o": [
+      "A transition from English to Akan (Fante/Twi) and Pidgin to reach wider local audiences",
+      "A shift from Akan exclusively into French",
+      "A shift from Pidgin into classical Latin",
+      "A complete removal of spoken dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which 1944 play by Hubert Ogunde marked his professional debut and was commissioned by the Church of the Lord (Aladura) in Lagos?",
+    "o": [
+      "The Garden of Eden and the Throne of God",
+      "Strike and Hunger",
+      "Bread and Bullet",
+      "Yoruba Ronu"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did Hubert Ogunde's troupe break gender conventions in Nigerian colonial theatre in the mid-1940s?",
+    "o": [
+      "By employing professional salaried actresses on stage rather than relying on male impersonators",
+      "By banning all female characters from his scripts",
+      "By performing solely behind opaque curtains",
+      "By casting only European expatriate women"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'Mbari Club' established in Ibadan in 1961 at the transition from colonial to post-independence theatre?",
+    "o": [
+      "A cultural and artistic hub fostering indigenous drama, visual arts, and writers like Soyinka and Ladipo",
+      "A colonial military censorship board",
+      "A British-owned cinema chain",
+      "A missionary printing press for hymnbooks only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which University College Ibadan dramatic group staged adaptations of European plays alongside early Nigerian works in the 1950s?",
+    "o": [
+      "The Arts Theatre Production Group / Travelling Theatre",
+      "The William Ponty Players",
+      "The Bantu Dramatic Society",
+      "The Onitsha Market Players"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which early Nigerian play by Wole Soyinka, performed at the Royal Court Theatre in London in 1958, examined colonial racial dynamics and housing?",
+    "o": [
+      "The Invention",
+      "Death and the King's Horseman",
+      "The Beatification of Area Boy",
+      "King Baabu"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Francophone West Africa, what annual dramatic competition was organized at the William Ponty School in Senegal?",
+    "o": [
+      "End-of-year student plays researching and dramatizing local history and customs",
+      "Silent pantomime contests in French",
+      "Opera singing competitions in Italian",
+      "Radio broadcast debates on European economics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which 1933 William Ponty student play dramatized the pre-colonial history of the Dahomey kingdom?",
+    "o": [
+      "Sokamé / The Last Days of Behanzin",
+      "The Blinkards",
+      "This Is Our Chance",
+      "The Lion and the Jewel"
+    ],
+    "a": 0
+  }
+]
+  {
+    "q": "Which colonial policy in French West Africa directly shaped the content and language of early Francophone African drama?",
+    "o": [
+      "Assimilation",
+      "Indirect Rule",
+      "Apartheid",
+      "Lusotropicalism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did British 'Indirect Rule' influence theatrical development in Northern and Southern Nigeria during the colonial period?",
+    "o": [
+      "It created uneven missionary school footprints, leading to earlier mission-school drama in the south and distinct educational drama in the north",
+      "It banned all forms of storytelling across the entire territory",
+      "It required every village to build a Victorian proscenium theatre",
+      "It mandated that all traditional festivals be performed in German"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which institution in Northern Nigeria became an important center for early modern Hausa drama and literary writing during the colonial era?",
+    "o": [
+      "Katsina College (later Barewa College)",
+      "Fourah Bay College",
+      "Achimota School",
+      "Makerere College"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who authored 'Six Hausa Plays' (1930), an early colonial-era collection documenting and adapting Hausa dramatic dialogues for schools?",
+    "o": [
+      "R. M. East",
+      "Abubakar Tafawa Balewa",
+      "Wole Soyinka",
+      "Ngũgĩ wa Thiong'o"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Wasan Kwaikwayo' in the context of Hausa dramatic tradition during the colonial and post-colonial periods?",
+    "o": [
+      "Modern scripted or improvised dramatic performance distinct from traditional ritual or court praise",
+      "A colonial tax levied on musicians",
+      "A type of European stage lighting",
+      "A written constitution for theatre guilds"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which South African theatre workshop, co-founded in the late 1950s in Johannesburg, trained black performers and produced the jazz musical 'King Kong' (1959)?",
+    "o": [
+      "Union Artists (Dorkay House)",
+      "The Market Theatre",
+      "The Space Theatre",
+      "The Baxter Theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the primary dramatic conflict in early colonial-era African plays such as 'The Blinkards' and 'This Is Our Chance'?",
+    "o": [
+      "Cultural clash between Western colonial modernity and indigenous African values",
+      "Interplanetary space exploration",
+      "Medieval European succession wars",
+      "Industrial labor strikes in Victorian London"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did colonial censorship laws—such as the Stage Plays and Cinematograph Ordinances—affect African dramatists?",
+    "o": [
+      "Scripts often required prior police or administrative approval, prompting playwrights to use satire, music, and historical allegory",
+      "They provided unlimited government funding to anti-colonial plays",
+      "They abolished all licensing requirements for public gatherings",
+      "They applied only to silent films imported from Asia"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Ghanaian dramatist wrote 'Sons and Daughters' (1964), reflecting late-colonial generational conflict over choosing artistic careers versus colonial-era professions like law and medicine?",
+    "o": [
+      "Joe de Graft",
+      "Kobina Sekyi",
+      "Martin Owusu",
+      "Mohammed ben-Abdallah"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial East Africa, what role did Makerere University in Uganda play in the emergence of modern African drama?",
+    "o": [
+      "It hosted inter-hall drama competitions and travelling theatre initiatives that nurtured pioneering East African playwrights",
+      "It functioned exclusively as a colonial military garrison",
+      "It prohibited students from writing original plays",
+      "It only staged classical Chinese opera"
+    ],
+    "a": 0
+  }
+]
+  {
+    "q": "Which Tanzanian dramatist and politician wrote early Swahili plays in the 1950s addressing colonial social tensions and urban migration?",
+    "o": [
+      "Henry Kuria",
+      "Ebrahim Hussein",
+      "Penina Muhando",
+      "Godwin Kaduma"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Kenyan dramatist wrote 'Nakupenda Lakini...' (1957), one of the earliest published Swahili plays produced during the colonial era?",
+    "o": [
+      "Henry Kuria",
+      "Ngũgĩ wa Thiong'o",
+      "Francis Imbuga",
+      "Micere Githae Mugo"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial Northern Rhodesia (Zambia) and Southern Rhodesia (Zimbabwe), what theatrical movement emerged in urban mining compounds and townships?",
+    "o": [
+      "Beni ngoma and township variety concerts blending military brass rhythms with local satire",
+      "Classical Italian opera companies",
+      "State-sponsored Sanskrit drama",
+      "Silent Noh theatre guilds"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'Beni Ngoma' performance tradition that spread across colonial East and Central Africa?",
+    "o": [
+      "A competitive dance and musical form parodying and appropriating colonial military bands, uniforms, and hierarchy",
+      "A strictly sacred burial rite forbidden to outsiders",
+      "A European ballroom dance taught only in mission schools",
+      "A solo acoustic guitar recital"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did colonial radio broadcasting services (such as the Nigerian Broadcasting Service in the 1950s) contribute to African drama?",
+    "o": [
+      "By commissioning and airing short radio plays in English and indigenous languages for mass audiences",
+      "By banning all dramatic dialogue from the airwaves",
+      "By broadcasting solely in classical Greek",
+      "By replacing live stage theatre permanently by 1952"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which early Nigerian play by Wole Soyinka, first staged at the Royal Court Theatre in London in 1959, satirized colonial religious hypocrisy and prophetic charlatanism?",
+    "o": [
+      "The Trials of Brother Jero",
+      "Madmen and Specialists",
+      "From Zia, with Love",
+      "A Play of Giants"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which play by Wole Soyinka, performed in 1959, depicts the clash between traditional village authority (Baroka) and Westernized schoolteacher modernity (Lakunle)?",
+    "o": [
+      "The Lion and the Jewel",
+      "Kongi's Harvest",
+      "The Road",
+      "Opera Wonyosi"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What structural feature distinguished early Nigerian 'Folk Opera' (such as works by Ogunde, Ogunmola, and Ladipo) from purely literary European drama?",
+    "o": [
+      "Total theatre integration of indigenous drumming, dance, choral chanting, improvisation, and tonal language melody",
+      "Complete absence of music, rhythm, or movement",
+      "Strict adherence to silent pantomime",
+      "Exclusive reliance on written Latin verse"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did colonial authorities frequently ban Hubert Ogunde's troupe from performing in Northern Nigerian cities in the late 1940s and early 1950s?",
+    "o": [
+      "Because his politically charged plays like 'Strike and Hunger' and 'Bread and Bullet' were seen as inciting anti-colonial unrest",
+      "Because his troupe refused to charge admission fees",
+      "Because his plays were performed entirely in German",
+      "Because he only performed inside British military barracks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did the 'Empire Day' celebrations in British African colonies utilize dramatic performance?",
+    "o": [
+      "Schools staged pageants, recitations, and moral sketches designed to instill loyalty to the British Crown",
+      "Villages performed anti-colonial protest plays funded by the Governor",
+      "All schools were closed and theatrical activity was suspended for a month",
+      "Students were required to write plays critiquing British taxation"
+    ],
+    "a": 0
+  }
+]
+  {
+    "q": "Which Sierra Leonean cultural community in Freetown developed early Krio variety concerts and dramatic societies in the late 19th and early 20th centuries?",
+    "o": [
+      "The Saro and Krio educated elite",
+      "The Zulu royal court",
+      "The Tuareg nomad guilds",
+      "The Maasai age-set councils"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'Saro' returnees (liberated Africans from Sierra Leone) influence the early theatrical landscape of 19th-century Lagos and Abeokuta?",
+    "o": [
+      "They introduced Western concert halls, choral societies, and Victorian theatrical conventions that later sparked indigenous cultural responses",
+      "They banned all musical performances in Southern Nigeria",
+      "They introduced silent Japanese Kabuki theatre",
+      "They dismantled all traditional Yoruba masquerade festivals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial Northern Nigeria, what role did the 'Drama Section' of colonial teacher-training colleges (such as Katsina and Bauchi) serve?",
+    "o": [
+      "Training teachers to write and direct didactic Hausa plays on hygiene, civic duty, and moral education",
+      "Producing anti-British revolutionary musicals",
+      "Translating French existentialist plays into Kanuri",
+      "Staging exclusively silent pantomimes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Egyptian playwright pioneered modern Arabic literary drama during the British colonial/protectorate era in North Africa with works like 'The People of the Cave' (1933)?",
+    "o": [
+      "Tawfiq al-Hakim",
+      "Naguib Mahfouz",
+      "Kateb Yacine",
+      "Tayeb Salih"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Algerian playwright wrote 'The Corpse Encircled' ('Le Cadavre encerclé', 1954), using experimental tragedy to confront French colonial violence?",
+    "o": [
+      "Kateb Yacine",
+      "Aimé Césaire",
+      "Léopold Sédar Senghor",
+      "Birago Diop"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the function of the 'proscenium arch' stage introduced by colonial schools and town halls compared to traditional African performance spaces?",
+    "o": [
+      "It physically separated actors from the audience, replacing circular, participatory communal arenas",
+      "It required performances to take place only in open village markets",
+      "It eliminated all spoken dialogue in favor of dance",
+      "It forced spectators to sit behind the actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did colonial missionaries generally treat indigenous African ritual performances such as masquerades and initiation dances?",
+    "o": [
+      "They condemned them as 'pagan' or 'heathen' practices and discouraged converts from participating",
+      "They made masquerade initiation mandatory for church baptism",
+      "They funded annual masquerade competitions inside cathedrals",
+      "They exported all masquerade guilds to London"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which 1945 Hubert Ogunde play specifically attacked European colonial exploitation using the metaphor of a ruthless foreign empire?",
+    "o": [
+      "Tiger's Empire",
+      "The Garden of Eden",
+      "Oba Koso",
+      "The Blinkards"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes 'literary drama' from 'popular travelling theatre' during the late colonial era in West Africa?",
+    "o": [
+      "Literary drama relied on written scripts in colonial languages (English/French) for educated audiences, while travelling theatre used indigenous languages and improvisation for mass audiences",
+      "Literary drama never used human actors, while travelling theatre used only puppets",
+      "Travelling theatre was funded exclusively by the British Crown, while literary drama was illegal",
+      "Literary drama was performed only in rural villages, while travelling theatre existed only in London"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is the transition from pre-colonial festival theatre to colonial-era drama described by African theatre historians as 'syncretic'?",
+    "o": [
+      "Because African dramatists blended indigenous oral storytelling, music, and ritual forms with Western dramatic structures and stagecraft",
+      "Because all African languages were permanently replaced by Latin",
+      "Because European playwrights wrote every single play performed in Africa",
+      "Because colonial theatre rejected all forms of music, dance, and costume"
+    ],
+    "a": 0
+  }
+]
+  {
+    "q": "Which Nigerian playwright wrote 'Song of a Goat' (1961), a verse tragedy set in the Niger Delta that bridged late-colonial literary theatre and post-independence drama?",
+    "o": [
+      "John Pepper Clark (J. P. Clark-Bekederemo)",
+      "Hubert Ogunde",
+      "Kola Ogunmola",
+      "Moses Olaiya"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial West Africa, how did the 'Concert Party' trio format originally structure its performances?",
+    "o": [
+      "A comedian/joker, a gentleman/Westernized dandy, and a female impersonator performing sketches, music, and tap/highlife dance",
+      "Three classical opera singers accompanied by a full European symphony orchestra",
+      "Three silent acrobats performing without musical accompaniment",
+      "Three colonial judges reading legal verdicts in verse"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which musical genre became inseparably linked with Ghanaian and Nigerian Concert Party theatre during the colonial era?",
+    "o": [
+      "Highlife",
+      "Gregorian chant",
+      "Viennese waltz",
+      "Bluegrass"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did colonial educational drama at Achimota College in the Gold Coast (Ghana) differ from purely mission-run drama?",
+    "o": [
+      "It encouraged some incorporation of indigenous drumming, dance, and folklore alongside European classics like Shakespeare",
+      "It prohibited students from speaking any language other than Portuguese",
+      "It outlawed all stage performances on campus",
+      "It replaced drama entirely with military marching drills"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the primary criticism leveled by cultural nationalists against colonial school productions of Shakespeare and Molière in Africa?",
+    "o": [
+      "They alienated African students from their own indigenous performance traditions and historical experiences",
+      "They used too many indigenous talking drums",
+      "They were performed exclusively in local African languages",
+      "They promoted anti-colonial armed rebellion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which South African township musical of 1959 dramatized the rise and fall of heavyweight boxer Ezekiel 'King Kong' Dlamini under apartheid/colonial urban conditions?",
+    "o": [
+      "King Kong",
+      "Woza Albert!",
+      "Sizwe Banzi Is Dead",
+      "Sarafina!"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial Zimbabwe (Southern Rhodesia), how did mission stations like Waddilove and Mount Selinda use drama?",
+    "o": [
+      "To stage biblical parables and temperance plays aimed at moral instruction and conversion",
+      "To preserve pre-colonial Shona spirit possession ceremonies",
+      "To train professional anti-colonial political organizers",
+      "To produce commercial Hollywood silent films"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which early 20th-century Lagos newspaper frequently published reviews, debates, and letters advocating for indigenous African theatre over European concerts?",
+    "o": [
+      "The Lagos Weekly Record and The Nigerian Pioneer",
+      "The Times of London",
+      "Le Monde",
+      "The Cape Argus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What dramatic technique did Hubert Ogunde introduce in the 'opening glee' (Ijuba) of his travelling theatre performances?",
+    "o": [
+      "A musical prelude combining homage, prayer, topical commentary, and audience direct address before the main play began",
+      "A thirty-minute silent meditation with the curtain closed",
+      "A reading of British colonial tax regulations",
+      "An acrobatic circus act performed by European clowns"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did many colonial-era African plays feature characters who spoke exaggerated, bombastic English?",
+    "o": [
+      "To satirize colonial mimicry and the pretentiousness of the newly educated elite",
+      "Because African playwrights did not know any indigenous languages",
+      "Because colonial law required every sentence to contain at least twenty words",
+      "To imitate classical Greek tragic choruses"
+    ],
+    "a": 0
+  }
+]
+  {
+    "q": "Which Malian and Guinean cultural traditions were adapted into colonial-era Francophone school plays at William Ponty to showcase West African epic history?",
+    "o": [
+      "The Sundiata epic and griot (jali) oral historiography",
+      "The Arthurian legends of Camelot",
+      "The Norse sagas of Iceland",
+      "The samurai chronicles of feudal Japan"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'Koteba' performance tradition in colonial Mali (French Sudan), and how did it function socially?",
+    "o": [
+      "A traditional Bambara satirical comedy performed in village squares that adapted to critique colonial taxation, forced labor, and social hypocrisy",
+      "A silent European classical ballet performed in colonial governor palaces",
+      "A written French legal code memorized by schoolteachers",
+      "A strictly private royal coronation ceremony"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial Senegal and Mali, what was the role of the 'Griot' (Jali) in preserving dramatic and historical memory despite colonial disruption?",
+    "o": [
+      "Serving as oral historian, genealogist, musician, and dramatic storyteller who kept pre-colonial narratives alive",
+      "Acting as a colonial tax collector for the French treasury",
+      "Censoring indigenous songs in mission schools",
+      "Translating European novels into Latin"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which 1953 play by Cameroonian writer Guillaume Oyônô-Mbia (later expanded into 'Three Suitors: One Husband') satirized marriage customs, greed, and colonial-era bureaucracy?",
+    "o": [
+      "Trois prétendants... un mari (Three Suitors: One Husband)",
+      "The Blinkards",
+      "Strike and Hunger",
+      "Oba Koso"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did colonial urban migration (movement from rural villages to cities like Lagos, Accra, Nairobi, and Johannesburg) transform African theatre audiences?",
+    "o": [
+      "It created diverse, multi-ethnic working-class audiences seeking commercial evening entertainment, leading to ticketed halls and touring troupes",
+      "It eliminated all interest in live performance across African cities",
+      "It restricted theatre attendance exclusively to rural chiefs",
+      "It forced all urban theatres to perform in complete silence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which late-colonial Nigerian playwright wrote 'The Swamp Dwellers' (1958), exploring environmental hardship, religious exploitation, and rural-urban tension in the Niger Delta?",
+    "o": [
+      "Wole Soyinka",
+      "James Ene Henshaw",
+      "Hubert Ogunde",
+      "Duro Ladipo"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What role did women play in colonial-era Nigerian theatre before and after Hubert Ogunde's reforms in the 1940s?",
+    "o": [
+      "Female roles in early school and church plays were often played by boys or men until Ogunde recruited professional actresses for his commercial troupe",
+      "Women were the sole directors and producers of all colonial British Council plays",
+      "Women were legally barred from attending any theatre performance until 1970",
+      "Only European women were permitted to speak dialogue on African stages"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Ghanaian theatre company founded by Efua Sutherland in the late 1950s experimented with courtyard staging ('Anansegoro') modeled on traditional village storytelling circles?",
+    "o": [
+      "The Ghana Drama Studio (and Kusum Agoromba)",
+      "The Lagos Operatic Society",
+      "The Bantu Dramatic Society",
+      "The William Ponty Players"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does Efua Sutherland's term 'Anansegoro' refer to in modern Ghanaian dramatic theory?",
+    "o": [
+      "A dramatic form derived from traditional Akan spider-storytelling (Anansesem), incorporating narrators, musical interludes, and audience participation",
+      "A strict European five-act tragedy written in blank verse",
+      "A colonial military marching band routine",
+      "A silent pantomime performed behind a glass screen"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial South Africa, how did the 'Pass Laws' and curfews impact black theatrical performers and audiences?",
+    "o": [
+      "They restricted movement after dark, forcing township performers to stage shows during restricted hours or face police raids and arrests",
+      "They granted free railway passes to all African theatre troupes",
+      "They exempted actors from all colonial taxes and curfews",
+      "They required every theatre to remain open 24 hours a day"
+    ],
+    "a": 0
+  }
+    ]
+  {
+    "q": "Which Nigerian dramatist wrote 'The Jewels of the Shrine' (1956), a one-act colonial-era play highlighting traditional respect for elders versus youthful greed?",
+    "o": [
+      "James Ene Henshaw",
+      "Wole Soyinka",
+      "Ola Rotimi",
+      "Femi Osofisan"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did early Nigerian newspaper drama critics in the 1940s and 1950s contribute to the growth of professional theatre?",
+    "o": [
+      "By reviewing troupes like Ogunde's, debating artistic standards, and building public awareness of touring productions",
+      "By demanding the permanent closure of all African theatre companies",
+      "By publishing scripts exclusively in classical Greek",
+      "By banning theatre advertisements from all newspapers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Tanzanian dramatic form, blending traditional storytelling, song, and dance with modern theatrical structure, emerged out of late-colonial and early-independence cultural revival?",
+    "o": [
+      "Ngonjera",
+      "Alarinjo",
+      "Beni Ngoma",
+      "Anansegoro"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the primary purpose of colonial 'Mobile Cinema' and educational drama units operated by British colonial information departments in the 1940s and 1950s?",
+    "o": [
+      "To disseminate colonial propaganda, agricultural instructions, health campaigns, and loyalty to the Empire",
+      "To fund anti-colonial liberation movements",
+      "To archive pre-colonial sacred rituals without interference",
+      "To train African actors for Broadway musicals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Ugandan playwright and theatre director helped lead the Makerere Travelling Theatre in the late colonial and early independence transition to bring drama to rural communities?",
+    "o": [
+      "David Rubadiri and John Ruganda",
+      "Kobina Sekyi",
+      "Hubert Ogunde",
+      "Herbert Dhlomo"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In colonial West Africa, why did many travelling theatre troupes rely on improvised scenarios rather than rigid, fully scripted texts?",
+    "o": [
+      "To adapt quickly to local audiences, incorporate topical satire, and evade colonial censorship of written scripts",
+      "Because paper was completely illegal in West Africa",
+      "Because actors were forbidden from speaking more than ten words per night",
+      "Because colonial law required every play to be invented on the spot without rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which theatrical element from indigenous African festivals was retained by Yoruba Folk Opera and Ghanaian Concert Parties despite colonial influence?",
+    "o": [
+      "Active call-and-response audience participation, percussive rhythm, and communal moral commentary",
+      "Strict separation of audience and performers behind a locked glass wall",
+      "Complete silence from spectators throughout the performance",
+      "Exclusive use of European pipe organs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did the 'Negritude' movement of the 1930s–1950s influence Francophone African playwrights?",
+    "o": [
+      "It inspired dramatists to reclaim African history, celebrate black cultural heritage, and challenge French assimilationist ideology on stage",
+      "It encouraged playwrights to abandon all African themes in favor of Parisian drawing-room comedies",
+      "It prohibited the use of poetry and rhythm in drama",
+      "It supported permanent European colonial rule in Africa"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Martinican co-founder of Negritude wrote influential anti-colonial plays—such as 'And the Dogs Were Silent' (1956)—that deeply shaped colonial and post-colonial African political drama?",
+    "o": [
+      "Aimé Césaire",
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "Eugène Ionesco"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What enduring legacy did colonial-era African drama leave for post-independence playwrights like Wole Soyinka, Efua Sutherland, and Ngũgĩ wa Thiong'o?",
+    "o": [
+      "A foundation of hybrid dramaturgy that fused indigenous performance aesthetics with modern stagecraft to interrogate power, identity, and society",
+      "The total abandonment of indigenous languages in African theatre",
+      "A strict rule against staging plays outside European capital cities",
+      "The elimination of music and dance from all modern African plays"
+    ],
+    "a": 0
+  }
+]

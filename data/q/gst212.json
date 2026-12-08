@@ -1,0 +1,1992 @@
+[
+  {
+    "q": "The term 'philosophy' is derived from two Greek words. What do they mean?",
+    "o": [
+      "Philo (love) and Sophia (wisdom)",
+      "Philo (knowledge) and Sophia (truth)",
+      "Philo (reason) and Sophia (logic)",
+      "Philo (wisdom) and Sophia (love)"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the GST 212 curriculum, which of the following is a key learning outcome of the course?",
+    "o": [
+      "Distinguishing between valid and invalid arguments",
+      "Memorising the biographies of all Western philosophers",
+      "Building computer software for logical analysis",
+      "Mastering the entire history of world literature"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which branch of philosophy studies the nature of reality and being?",
+    "o": [
+      "Epistemology",
+      "Metaphysics (Ontology)",
+      "Ethics",
+      "Aesthetics"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The branch of philosophy concerned with knowledge, its sources and limits is called:",
+    "o": [
+      "Metaphysics",
+      "Logic",
+      "Epistemology",
+      "Aesthetics"
+    ],
+    "a": 2
+  },
+  {
+    "q": "Which of the following is NOT one of the main branches of philosophy as outlined in GST 212?",
+    "o": [
+      "Logic",
+      "Epistemology",
+      "Metaphysics",
+      "Astrology"
+    ],
+    "a": 3
+  },
+  {
+    "q": "Logic is best defined as:",
+    "o": [
+      "The science of the laws of thought and valid reasoning",
+      "The study of supernatural beings",
+      "The art of persuading people by any means",
+      "The analysis of emotional responses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the course content, logic is described as:",
+    "o": [
+      "An optional subject unrelated to philosophy",
+      "The indispensable tool of philosophy",
+      "A branch of mathematics only",
+      "A form of emotional expression"
+    ],
+    "a": 1
+  },
+  {
+    "q": "An argument in logic consists of:",
+    "o": [
+      "Premises and a conclusion",
+      "Questions and answers",
+      "Opinions and emotions",
+      "Stories and poems"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A valid argument is one in which:",
+    "o": [
+      "The premises are popular",
+      "If the premises are true, the conclusion must be true",
+      "The conclusion is emotionally satisfying",
+      "The speaker is a famous philosopher"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What makes a valid argument also sound?",
+    "o": [
+      "It is spoken loudly",
+      "Its premises are actually true",
+      "It is written in symbolic notation",
+      "It has more than three premises"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A fallacy is best defined as:",
+    "o": [
+      "A true statement",
+      "A mistake in reasoning or argument",
+      "A scientific law",
+      "A type of cultural practice"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which fallacy attacks the person rather than the argument?",
+    "o": [
+      "Slippery slope",
+      "Ad hominem",
+      "Straw man",
+      "False dilemma"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The straw man fallacy involves:",
+    "o": [
+      "Misrepresenting someone's view to attack it more easily",
+      "Building a structure from straw",
+      "Attacking a person's character directly",
+      "Appealing to popular opinion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The false dilemma fallacy:",
+    "o": [
+      "Presents only two options when more may exist",
+      "Uses emotional language to persuade",
+      "Attacks the person instead of the argument",
+      "Relies on the opinion of authorities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Hasty generalisation is a fallacy that involves:",
+    "o": [
+      "Drawing a broad conclusion from insufficient evidence",
+      "Generalising only after thorough research",
+      "Refusing to generalise at all",
+      "Using mathematical formulas incorrectly"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The law of identity in logic states that:",
+    "o": [
+      "A thing cannot be different from itself",
+      "Everything changes constantly",
+      "Contradictions are always true",
+      "Nothing can be known"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The law of non-contradiction states that:",
+    "o": [
+      "A statement can be both true and false at the same time",
+      "A thing cannot be and not be at the same time in the same respect",
+      "Every statement is either true or false",
+      "All contradictions are acceptable"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The law of excluded middle states that:",
+    "o": [
+      "Between two contradictories, one must be true and the other false",
+      "The middle path is always correct",
+      "All statements are equally valid",
+      "Truth depends on perspective"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Deductive reasoning moves from:",
+    "o": [
+      "Specific instances to a general conclusion",
+      "General premises to a specific conclusion",
+      "Emotions to logic",
+      "Opinions to facts"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Inductive reasoning moves from:",
+    "o": [
+      "General premises to a specific conclusion",
+      "Specific observations to a general conclusion",
+      "Logical certainty to uncertainty",
+      "Conclusion to premises"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In a syllogism, the second proposition is called the:",
+    "o": [
+      "Major premise",
+      "Minor premise",
+      "Conclusion",
+      "Middle term"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A syllogism typically consists of:",
+    "o": [
+      "Two premises and a conclusion",
+      "One premise and a conclusion",
+      "Three conclusions",
+      "Four premises and no conclusion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a propositional connective meaning 'and'?",
+    "o": [
+      "→ (if...then)",
+      "∧ (and)",
+      "∨ (or)",
+      "¬ (not)"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a propositional connective meaning 'if...then'?",
+    "o": [
+      "∧",
+      "∨",
+      "→",
+      "¬"
+    ],
+    "a": 2
+  },
+  {
+    "q": "A tautology is a statement that is:",
+    "o": [
+      "Always false",
+      "Always true regardless of the truth values of its components",
+      "Sometimes true and sometimes false",
+      "Neither true nor false"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A contradiction is a statement that is:",
+    "o": [
+      "Always true",
+      "Always false regardless of the truth values of its components",
+      "Sometimes true",
+      "Undecidable"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Creative and critical thinking are important in philosophy because they:",
+    "o": [
+      "Help in assessing arguments and evaluating beliefs rationally",
+      "Replace the need for evidence",
+      "Ensure everyone agrees with you",
+      "Eliminate all disagreement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The scope of philosophy includes:",
+    "o": [
+      "Only scientific facts",
+      "Big questions about life, knowledge, values and reality",
+      "Only religious doctrines",
+      "Only political opinions"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Ontology is the study of:",
+    "o": [
+      "Being and existence",
+      "Beauty and art",
+      "Moral conduct",
+      "Knowledge and belief"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Epistemology is concerned with:",
+    "o": [
+      "The nature and scope of knowledge",
+      "The nature of beauty",
+      "The nature of being",
+      "The nature of political power"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Ethics is the branch of philosophy that deals with:",
+    "o": [
+      "Moral principles and values guiding human behaviour",
+      "The nature of reality",
+      "The laws of logic",
+      "The structure of arguments"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Aesthetics is the branch of philosophy concerned with:",
+    "o": [
+      "The nature of beauty and art",
+      "The nature of knowledge",
+      "The nature of being",
+      "The nature of reasoning"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In epistemology, 'justification' means:",
+    "o": [
+      "Hiding the reason for a belief",
+      "Giving good reasons for holding a belief",
+      "Believing without evidence",
+      "Rejecting all beliefs"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A posteriori knowledge is knowledge that:",
+    "o": [
+      "Is independent of experience",
+      "Is derived from experience",
+      "Is innate at birth",
+      "Is based on pure reason alone"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A priori knowledge is knowledge that:",
+    "o": [
+      "Depends entirely on sensory experience",
+      "Is independent of experience and based on reason",
+      "Can only be gained through experiments",
+      "Is always uncertain"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The correspondence theory of truth holds that:",
+    "o": [
+      "Truth is agreement between a statement and reality",
+      "Truth depends on feelings",
+      "Truth is what everyone agrees with",
+      "Truth is unknowable"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The coherence theory of truth holds that:",
+    "o": [
+      "Truth is what agrees with other true beliefs in a system",
+      "Truth is correspondence with facts",
+      "Truth is whatever is useful",
+      "Truth is revealed by authority"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Skepticism in epistemology is the view that:",
+    "o": [
+      "Knowledge is impossible or should be doubted",
+      "Everything is known with certainty",
+      "Knowledge comes only from authority",
+      "All beliefs are equally true"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Dualism in the philosophy of mind claims that:",
+    "o": [
+      "Mind and body are the same substance",
+      "Mind and body are two different substances",
+      "Only matter exists",
+      "Only ideas exist"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Materialism regarding the mind holds that:",
+    "o": [
+      "The mind is purely physical processes in the brain",
+      "The mind is a separate spiritual soul",
+      "The mind does not exist",
+      "The mind is identical with God"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The mind-body problem concerns:",
+    "o": [
+      "Whether life exists on Mars",
+      "How the mind and body relate to each other",
+      "Which language is best for philosophy",
+      "Whether animals can speak"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Free will versus determinism asks whether:",
+    "o": [
+      "People can act freely or everything is caused",
+      "Animals can speak",
+      "The universe has a beginning",
+      "Mathematics is invented or discovered"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The philosophical doctrine that reality is fundamentally mental in nature is called:",
+    "o": [
+      "Materialism",
+      "Idealism",
+      "Realism",
+      "Naturalism"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In metaphysics, 'substance' refers to:",
+    "o": [
+      "A non-existent thing",
+      "That which exists independently and bears properties",
+      "A chemical compound only",
+      "An illusion of the mind"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Causality concerns:",
+    "o": [
+      "The relation between cause and effect",
+      "The nature of beauty",
+      "The structure of arguments",
+      "The meaning of words"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Existentialism is a philosophical movement that emphasises:",
+    "o": [
+      "Human freedom, choice and individual existence",
+      "The supremacy of science over all knowledge",
+      "The denial of human freedom",
+      "The importance of social conformity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The existentialist slogan 'existence precedes essence' means that:",
+    "o": [
+      "Humans first exist and then create their own meaning and identity through choices",
+      "Essence is more important than existence",
+      "Humans have a fixed nature from birth",
+      "Existence is an illusion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In existentialism, 'authenticity' means:",
+    "o": [
+      "Being true to social roles only",
+      "Living honestly according to one's own values and choices",
+      "Copying the behaviour of others",
+      "Avoiding all decisions"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The philosopher associated with the concept of 'being-towards-death' and 'being-in-the-world' is:",
+    "o": [
+      "David Hume",
+      "Martin Heidegger",
+      "Immanuel Kant",
+      "John Stuart Mill"
+    ],
+    "a": 1
+  },
+  {
+    "q": "For Albert Camus, 'the absurd' refers to:",
+    "o": [
+      "The conflict between humans' desire for meaning and the universe's silence",
+      "Life always being easy and clear",
+      "Everything being logical and rational",
+      "A mistaken belief in God"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the GST 212 curriculum, the phenomenon of human death should be studied because:",
+    "o": [
+      "It has no relevance to philosophy",
+      "It shapes one's sense of meaning and human existence",
+      "It should be avoided in academic discourse",
+      "It is only a medical issue"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Human beings are described as 'higher animals' in GST 212 because:",
+    "o": [
+      "They share animal nature but possess rationality, will and moral capacity",
+      "They are biologically identical to other animals",
+      "They have no animal characteristics",
+      "They are superior in physical strength alone"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The rationality of human beings is demonstrated through:",
+    "o": [
+      "Intelligence and will",
+      "Physical strength alone",
+      "Emotional outbursts only",
+      "Instinctual behaviour only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Emotional intelligence in human existence refers to:",
+    "o": [
+      "The ability to suppress all emotions",
+      "The capacity to recognise, understand and manage emotions effectively",
+      "The absence of any emotional response",
+      "The dominance of emotions over reason"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The unity of the human person in philosophy refers to:",
+    "o": [
+      "The integration of body and soul/mind as one person",
+      "The separation of body and mind",
+      "The existence of multiple personalities in one body",
+      "The rejection of physical existence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Human freedom in philosophy is best understood as:",
+    "o": [
+      "The absence of all constraints",
+      "The capacity to make choices and act according to one's will",
+      "Doing whatever one wants without responsibility",
+      "The denial of any external influence"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The relationship between freedom and truth is that:",
+    "o": [
+      "Genuine freedom requires knowledge of truth",
+      "Freedom and truth are unrelated",
+      "Truth restricts all freedom",
+      "Freedom means ignoring the truth"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The problem of freedom and evil concerns:",
+    "o": [
+      "How evil can exist if humans are truly free",
+      "Whether evil is an illusion",
+      "Whether freedom causes good only",
+      "Whether God exists"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Human beings as social beings means that:",
+    "o": [
+      "Humans can only exist in isolation",
+      "Humans naturally live in relationships and communities",
+      "Humans avoid all social contact",
+      "Society is irrelevant to human nature"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'virtual world' and 'metaverse' in the context of GST 212 expand the social environment by:",
+    "o": [
+      "Replacing physical reality entirely",
+      "Creating new digital spaces for human interaction and community",
+      "Eliminating the need for real relationships",
+      "Destroying all social structures"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Human work has both objective and subjective dimensions. The subjective dimension refers to:",
+    "o": [
+      "The external products of work",
+      "The personal fulfilment and self-realisation of the worker",
+      "The financial compensation for work",
+      "The physical tools used in work"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The dignity of the human person implies that:",
+    "o": [
+      "Humans have intrinsic worth and should be treated with respect",
+      "Humans are valuable only if they are productive",
+      "Dignity depends on social status",
+      "Some humans lack dignity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Human development through the virtues involves:",
+    "o": [
+      "Acquiring habits that perfect human character and action",
+      "Ignoring moral development",
+      "Developing only physical strength",
+      "Rejecting all ethical standards"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The four cardinal virtues in classical philosophy are:",
+    "o": [
+      "Faith, hope, love and charity",
+      "Prudence, justice, fortitude and temperance",
+      "Wisdom, courage, honesty and loyalty",
+      "Patience, kindness, humility and generosity"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Human fulfilment in philosophical terms refers to:",
+    "o": [
+      "Achieving one's full potential and living a meaningful life",
+      "Accumulating maximum wealth",
+      "Attaining social fame",
+      "Avoiding all challenges"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy and politics are related because philosophy:",
+    "o": [
+      "Provides rational foundations for political principles and justice",
+      "Rejects all political systems",
+      "Is concerned only with individual meditation",
+      "Has no connection to public life"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy and religion are related because both:",
+    "o": [
+      "Deal with ultimate questions about existence, meaning and values",
+      "Reject all forms of reasoning",
+      "Are identical disciplines",
+      "Have no concern with human conduct"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy and character moulding are connected because philosophy:",
+    "o": [
+      "Helps in the formation of moral character and critical self-awareness",
+      "Destroys all moral values",
+      "Is irrelevant to personal conduct",
+      "Replaces the need for ethical reflection"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The Milesian philosophers are significant in the history of philosophy because they:",
+    "o": [
+      "Were the first to seek naturalistic explanations for the world",
+      "Were the first Christians",
+      "Founded the University of Athens",
+      "Invented the syllogism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Thales is often considered the first Western philosopher because he:",
+    "o": [
+      "Sought to explain reality through a natural substance (water) rather than myth",
+      "Wrote the first book of logic",
+      "Founded the academy in Athens",
+      "Developed the theory of forms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Socrates is known for his method of:",
+    "o": [
+      "Questioning to expose contradictions and seek truth",
+      "Writing lengthy philosophical treatises",
+      "Building logical machines",
+      "Ignoring all ethical questions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Plato's 'world of Forms' is a metaphysical theory that:",
+    "o": [
+      "Reality consists of perfect, eternal Forms beyond the physical world",
+      "Only physical objects truly exist",
+      "The mind does not exist",
+      "All knowledge comes from the senses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Aristotle is significant in the history of logic because he:",
+    "o": [
+      "Systematised the study of syllogistic reasoning",
+      "Rejected all forms of logic",
+      "Invented symbolic logic",
+      "Focused only on ethics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Man is the measure of all things' is a dictum attributed to:",
+    "o": [
+      "Protagoras",
+      "Socrates",
+      "Plato",
+      "Aristotle"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the course content, the impact of philosophy on human existence includes:",
+    "o": [
+      "Enhancing critical thinking and guiding rational conduct",
+      "Replacing all other forms of knowledge",
+      "Making people doubt everything indefinitely",
+      "Eliminating the need for science"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Creative thinking in philosophy involves:",
+    "o": [
+      "Generating novel ideas and perspectives on problems",
+      "Repeating established opinions",
+      "Avoiding all originality",
+      "Memorising textbooks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Critical thinking in philosophy involves:",
+    "o": [
+      "Evaluating arguments and evidence rationally",
+      "Accepting all claims without question",
+      "Relying solely on emotions",
+      "Rejecting all evidence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'laws of thought' in logic are important because they:",
+    "o": [
+      "Provide the foundational rules for coherent reasoning",
+      "Are laws passed by government",
+      "Apply only to mathematics",
+      "Can be changed by popular vote"
+    ],
+    "a": 0
+  },
+  {
+    "q": "An informal fallacy differs from a formal fallacy because an informal fallacy:",
+    "o": [
+      "Involves an error in the content or context of the argument rather than its form",
+      "Is always valid",
+      "Is always mathematical",
+      "Cannot be identified"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'appeal to authority' fallacy occurs when:",
+    "o": [
+      "A claim is accepted as true simply because an authority figure said it",
+      "An argument is based on strong evidence",
+      "A person is attacked rather than their argument",
+      "A false dilemma is presented"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'slippery slope' fallacy involves:",
+    "o": [
+      "Claiming that one small step will inevitably lead to an extreme outcome",
+      "Attacking the person instead of the argument",
+      "Appealing to popular opinion",
+      "Misrepresenting someone's position"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'appeal to popularity' (ad populum) fallacy holds that:",
+    "o": [
+      "A claim is true because many people believe it",
+      "A claim is false because many people believe it",
+      "A person's character is irrelevant",
+      "All popular beliefs are false"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between philosophy and other disciplines?",
+    "o": [
+      "Philosophy examines the foundations and assumptions of other disciplines",
+      "Philosophy has no connection to other disciplines",
+      "Philosophy replaces all other disciplines",
+      "Philosophy is only concerned with its own history"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The phrase 'wonder is the beginning of philosophy' suggests that philosophy begins with:",
+    "o": [
+      "Curiosity and questioning about the world",
+      "Certainty about everything",
+      "Indifference to existence",
+      "Fear of the unknown"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to existentialist thought, human existence is characterised by:",
+    "o": [
+      "A tension between facticity and transcendence",
+      "Complete determinism with no freedom",
+      "Total harmony with no conflict",
+      "The absence of any meaning"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Kierkegaard's philosophy emphasises:",
+    "o": [
+      "The individual's subjective experience and choice",
+      "The supremacy of universal reason",
+      "The rejection of all religion",
+      "The denial of human freedom"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Nietzsche's declaration that 'God is dead' is best interpreted as:",
+    "o": [
+      "A call for humans to create their own values in a secular age",
+      "A literal statement about biology",
+      "A proof for the existence of God",
+      "A rejection of all values"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The problem of evil in philosophy asks:",
+    "o": [
+      "How evil can exist if the world is created by a good God",
+      "Whether evil is a social construct",
+      "Whether humans are naturally evil",
+      "Whether evil can be eliminated by science"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophical anthropology is the study of:",
+    "o": [
+      "The nature and essence of the human person",
+      "Ancient civilisations",
+      "Biological evolution only",
+      "Cultural rituals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'human development' in GST 212 includes:",
+    "o": [
+      "Moral, intellectual and social growth toward fulfilment",
+      "Only economic growth",
+      "Only physical growth",
+      "Only technological advancement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'dignity of the human person' has practical consequences such as:",
+    "o": [
+      "Respect for human rights and ethical treatment of others",
+      "Justifying exploitation of some humans",
+      "Denying rights to certain groups",
+      "Ignoring human suffering"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy and human conduct are related because philosophy:",
+    "o": [
+      "Provides frameworks for evaluating moral behaviour",
+      "Rejects all moral standards",
+      "Has no bearing on how people act",
+      "Encourages immoral behaviour"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'syllogism' is a form of reasoning that consists of:",
+    "o": [
+      "A major premise, a minor premise and a conclusion",
+      "A question and an answer",
+      "A hypothesis and an experiment",
+      "A statement and its negation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In a syllogism, the 'middle term' is the term that:",
+    "o": [
+      "Appears in both premises but not in the conclusion",
+      "Appears only in the conclusion",
+      "Appears only in the major premise",
+      "Appears only in the minor premise"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The first nine rules of inference in symbolic logic are used to:",
+    "o": [
+      "Derive valid conclusions from given premises",
+      "Create new philosophical theories",
+      "Replace natural language entirely",
+      "Establish the existence of God"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of a deductive argument?",
+    "o": [
+      "All humans are mortal; Socrates is human; therefore Socrates is mortal",
+      "The sun rose today, so it will rise tomorrow",
+      "Most students like philosophy, so this student probably does too",
+      "It rained yesterday, so it will rain today"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The relationship between logic and philosophy is that logic:",
+    "o": [
+      "Provides the tools for clear and valid reasoning in philosophical inquiry",
+      "Is opposed to all philosophical thinking",
+      "Replaces philosophy entirely",
+      "Is only used in mathematics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the GST 212 curriculum, the study of philosophy should enable students to:",
+    "o": [
+      "Guide their actions using knowledge and expertise acquired in philosophy and logic",
+      "Memorise the opinions of all philosophers",
+      "Avoid all forms of argumentation",
+      "Reject all ethical principles"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The word 'philosophy' literally means:",
+    "o": [
+      "Love of wisdom",
+      "Love of money",
+      "Fear of the unknown",
+      "Search for power"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the scope of philosophy?",
+    "o": [
+      "It is limited to religious questions only",
+      "It covers fundamental questions about reality, knowledge, values and existence",
+      "It deals only with political issues",
+      "It is restricted to the natural sciences"
+    ],
+    "a": 1
+  },
+  {
+    "q": "According to GST 212, philosophy is important for human existence because it:",
+    "o": [
+      "Offers no practical value",
+      "Enables individuals to guide their actions with knowledge and expertise",
+      "Replaces all forms of education",
+      "Eliminates the need for science"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Logic is referred to as the indispensable tool of philosophy because:",
+    "o": [
+      "It provides the rules for valid reasoning and argumentation",
+      "It is used only in mathematics",
+      "It is optional for philosophers",
+      "It has no connection to philosophy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'discourse' in philosophy refers to:",
+    "o": [
+      "Reasoned discussion and argumentation",
+      "A casual conversation",
+      "A written examination",
+      "A religious ritual"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which branch of philosophy investigates the nature and scope of knowledge?",
+    "o": [
+      "Epistemology",
+      "Logic",
+      "Aesthetics",
+      "Ethics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which branch of philosophy deals with questions about what exists?",
+    "o": [
+      "Ethics",
+      "Metaphysics (Ontology)",
+      "Logic",
+      "Aesthetics"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The study of logic began systematically with the work of:",
+    "o": [
+      "Aristotle",
+      "Plato",
+      "Socrates",
+      "Thales"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A proposition in logic is:",
+    "o": [
+      "A statement that can be either true or false",
+      "A question that has no answer",
+      "A command given to someone",
+      "An expression of emotion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A premise in an argument is:",
+    "o": [
+      "A reason offered in support of a conclusion",
+      "The final statement of an argument",
+      "A question asked by the audience",
+      "An emotional appeal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The conclusion of an argument is:",
+    "o": [
+      "The statement that the premises are intended to support",
+      "The first statement in the argument",
+      "A statement that requires no support",
+      "The weakest part of the argument"
+    ],
+    "a": 0
+  },
+  {
+    "q": "An argument is invalid when:",
+    "o": [
+      "The conclusion does not follow necessarily from the premises",
+      "The premises are well supported",
+      "The conclusion is true",
+      "The argument is complex"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a valid argument?",
+    "o": [
+      "All birds have feathers; a parrot is a bird; therefore a parrot has feathers",
+      "All dogs bark; some cats bark; therefore all cats are dogs",
+      "It is raining; therefore the sun is shining",
+      "Some students are tall; some teachers are tall; therefore some students are teachers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The branch of logic that studies the form rather than the content of arguments is called:",
+    "o": [
+      "Formal logic",
+      "Informal logic",
+      "Material logic",
+      "Aesthetic logic"
+    ],
+    "a": 0
+  },
+  {
+    "q": "An example of a fallacy of ambiguity is:",
+    "o": [
+      "Using an ambiguous word in different senses within the same argument",
+      "Attacking a person's character",
+      "Appealing to popular opinion",
+      "Misrepresenting someone's view"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The fallacious appeal to force occurs when:",
+    "o": [
+      "A threat is used to persuade someone to accept a conclusion",
+      "An appeal is made to expert authority",
+      "A logical proof is presented",
+      "A common opinion is cited"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'fallacy of begging the question' occurs when:",
+    "o": [
+      "The conclusion is assumed in the premises",
+      "The argument has too many premises",
+      "The question is never answered",
+      "The argument is too long"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best illustrates the fallacy of hasty generalisation?",
+    "o": [
+      "Meeting two unfriendly people from a city and concluding that everyone there is unfriendly",
+      "Thoroughly surveying a population before drawing conclusions",
+      "Assuming the majority opinion is correct",
+      "Attacking a person's character instead of their argument"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In logic, 'truth' and 'validity' are different because:",
+    "o": [
+      "Truth applies to individual statements, while validity applies to arguments",
+      "They mean exactly the same thing",
+      "Validity applies to statements only",
+      "Truth applies to arguments only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The principle of charity in argument evaluation means:",
+    "o": [
+      "Interpreting an opponent's argument in its strongest form",
+      "Assuming an argument is weak",
+      "Ignoring the argument entirely",
+      "Only criticising the opponent's character"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The philosophical study of the nature of being and existence is called:",
+    "o": [
+      "Ontology",
+      "Epistemology",
+      "Ethics",
+      "Logic"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The question 'What is the meaning of life?' belongs to which area of philosophy?",
+    "o": [
+      "Existentialism and metaphysics",
+      "Formal logic",
+      "Aesthetics only",
+      "Epistemology only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key problem in epistemology?",
+    "o": [
+      "What is the source and nature of knowledge?",
+      "What is the nature of beauty?",
+      "What is the structure of the atom?",
+      "What are the rules of grammar?"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Rationalism is the epistemological view that:",
+    "o": [
+      "Reason is the primary source of knowledge",
+      "Experience alone is the source of knowledge",
+      "Knowledge is impossible",
+      "Only emotion provides knowledge"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Empiricism is the epistemological view that:",
+    "o": [
+      "Experience and the senses are the primary source of knowledge",
+      "Reason alone is the source of knowledge",
+      "Knowledge is innate and independent of experience",
+      "Knowledge is unattainable"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The philosopher associated with the dictum 'I think, therefore I am' is:",
+    "o": [
+      "René Descartes",
+      "John Locke",
+      "David Hume",
+      "Friedrich Nietzsche"
+    ],
+    "a": 0
+  },
+  {
+    "q": "David Hume's skepticism is mainly concerned with:",
+    "o": [
+      "The limits of human knowledge, especially concerning causation",
+      "The existence of mathematical truths",
+      "The validity of logical syllogisms",
+      "The beauty of art"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Immanuel Kant attempted to reconcile rationalism and empiricism by arguing that:",
+    "o": [
+      "Knowledge requires both sensory experience and the organising structures of the mind",
+      "Only reason matters",
+      "Only experience matters",
+      "Knowledge is impossible"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ethics, 'normative ethics' is concerned with:",
+    "o": [
+      "Establishing standards and principles of right conduct",
+      "Describing how people actually behave",
+      "The meaning of moral terms only",
+      "The biology of emotion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Utilitarianism is an ethical theory that holds that:",
+    "o": [
+      "Actions are right if they maximise overall happiness or utility",
+      "Actions are right if they follow universal rules regardless of consequences",
+      "Actions are right if they are done from duty alone",
+      "Actions are right if they are performed by authorities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Kant's categorical imperative states that one should:",
+    "o": [
+      "Act only according to maxims that could become universal laws",
+      "Always maximise utility",
+      "Always obey the state",
+      "Act purely on emotions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Virtue ethics focuses on:",
+    "o": [
+      "The character and virtues of the moral agent",
+      "Only the consequences of actions",
+      "Only the duties of the individual",
+      "Only the laws of the state"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The principle of 'the golden mean' in virtue ethics was proposed by:",
+    "o": [
+      "Aristotle",
+      "John Stuart Mill",
+      "Immanuel Kant",
+      "David Hume"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Applied ethics is concerned with:",
+    "o": [
+      "Applying ethical principles to practical issues such as medicine and business",
+      "Describing moral behaviour only",
+      "Analyzing the meaning of words",
+      "Studying metaphysical truths"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'trolley problem' is a thought experiment primarily used in:",
+    "o": [
+      "Normative and applied ethics",
+      "Formal logic",
+      "Epistemology",
+      "Aesthetics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In philosophical anthropology, the human person is understood as:",
+    "o": [
+      "A being with body, mind and social relationships",
+      "A purely biological organism",
+      "A being without freedom",
+      "An isolated individual"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The phrase 'man is a social animal' is associated with:",
+    "o": [
+      "Aristotle",
+      "Thales",
+      "Nietzsche",
+      "Socrates"
+    ],
+    "a": 0
+  },
+  {
+    "q": "For Gabriel Marcel, the human person is fundamentally:",
+    "o": [
+      "A being oriented toward relational existence and transcendence",
+      "An isolated biological machine",
+      "A being without moral responsibilities",
+      "A purely material object"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'conscience' in philosophical ethics refers to:",
+    "o": [
+      "The inner awareness of moral obligation and rightness",
+      "The ability to learn by memorisation",
+      "The biological response to stress",
+      "The legal responsibility for one's actions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Human freedom in philosophy presupposes:",
+    "o": [
+      "The capacity for choice and moral responsibility",
+      "Total absence of constraints",
+      "Complete determinism",
+      "An absence of all moral evaluation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Soft determinism (compatibilism) claims that:",
+    "o": [
+      "Freedom and determinism are compatible",
+      "Free will and determinism are mutually exclusive",
+      "Determinism is false",
+      "Freedom does not exist"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best explains the phrase 'the dignity of the human person'?",
+    "o": [
+      "Every human being has intrinsic worth deserving of respect",
+      "Human worth depends on social status",
+      "Some humans have more dignity than others",
+      "Dignity is earned through work"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The idea of human development through virtues implies that:",
+    "o": [
+      "Character can be formed through habituation in good actions",
+      "People are born morally perfect",
+      "Virtue cannot be taught",
+      "Only laws shape human behaviour"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'work' in philosophy emphasizes that:",
+    "o": [
+      "Work contributes to human fulfilment and dignity",
+      "Work has no philosophical significance",
+      "Work is only an economic activity",
+      "Work should be avoided entirely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The social nature of the human person is expressed through:",
+    "o": [
+      "Relationships, community and the state",
+      "Isolation and solitude",
+      "Complete independence",
+      "The rejection of society"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'virtual world' and 'metaverse' raise philosophical questions about:",
+    "o": [
+      "The nature of reality, identity and social interaction",
+      "The biology of the brain",
+      "The laws of physics",
+      "The rules of grammar"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The problem of freedom and evil concerns:",
+    "o": [
+      "Whether human freedom can exist alongside the existence of evil",
+      "Whether evil is a political concept",
+      "Whether freedom is a myth",
+      "Whether evil is good"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The relationship between truth and freedom implies that:",
+    "o": [
+      "Genuine freedom requires knowledge of truth",
+      "Truth restricts all freedom",
+      "Freedom ignores truth",
+      "Truth and freedom cannot coexist"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to Kierkegaard, the highest stage of existence is:",
+    "o": [
+      "The religious stage",
+      "The aesthetic stage",
+      "The ethical stage",
+      "The political stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Nietzsche's concept of the 'Übermensch' (Overman) represents:",
+    "o": [
+      "An individual who creates their own values beyond conventional morality",
+      "A ruler who conquers other nations",
+      "A person with superior physical strength",
+      "A religious prophet"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The existentialist concept of 'radical freedom' implies that:",
+    "o": [
+      "Humans are wholly free and therefore wholly responsible for their choices",
+      "Humans have no choices",
+      "Freedom is limited to political rights",
+      "Freedom is an illusion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Sartre's notion of 'bad faith' (mauvaise foi) refers to:",
+    "o": [
+      "Deceiving oneself into believing one has no choice",
+      "Being unfaithful in relationships",
+      "Rejecting all moral values",
+      "Believing in God"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between philosophy and death?",
+    "o": [
+      "Philosophy reflects on the meaning of death and its implications for how we live",
+      "Philosophy ignores death entirely",
+      "Philosophy denies death",
+      "Philosophy has no connection to death"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to existentialist thought, human existence is best characterised by:",
+    "o": [
+      "Freedom, choice and the search for meaning",
+      "Fixed essence and predestination",
+      "Total irrationality",
+      "Complete absence of responsibility"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophical logic studies:",
+    "o": [
+      "The nature of reasoning, truth and argument",
+      "The history of all philosophical doctrines",
+      "Only mathematical formulas",
+      "The biology of the brain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "An argument with true premises and a valid form is:",
+    "o": [
+      "Sound",
+      "Fallacious",
+      "Invalid",
+      "Persuasive but unsound"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'counterexample' in logic is used to:",
+    "o": [
+      "Show that an argument form is invalid",
+      "Prove a conclusion",
+      "Support a premise",
+      "Demonstrate the truth of a statement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a compound proposition in symbolic logic?",
+    "o": [
+      "P ∧ Q",
+      "P",
+      "Q",
+      "R"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In truth tables, a conjunction (P ∧ Q) is true only when:",
+    "o": [
+      "Both P and Q are true",
+      "Either P or Q is true",
+      "P is false and Q is true",
+      "Both P and Q are false"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In truth tables, a disjunction (P ∨ Q) is false only when:",
+    "o": [
+      "Both P and Q are false",
+      "Both P and Q are true",
+      "P is true and Q is false",
+      "P is false and Q is true"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The negation (¬P) of a true proposition is:",
+    "o": [
+      "False",
+      "True",
+      "Undetermined",
+      "Both true and false"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Modus ponens is a valid argument form:",
+    "o": [
+      "If P then Q; P; therefore Q",
+      "If P then Q; Q; therefore P",
+      "If P then Q; not P; therefore not Q",
+      "P or Q; not P; therefore Q"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Modus tollens is a valid argument form:",
+    "o": [
+      "If P then Q; not Q; therefore not P",
+      "If P then Q; P; therefore Q",
+      "If P then Q; Q; therefore P",
+      "P or Q; P; therefore not Q"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'hypothetical syllogism' is a valid argument form:",
+    "o": [
+      "If P then Q; if Q then R; therefore if P then R",
+      "P or Q; not P; therefore Q",
+      "P and Q; therefore P",
+      "If P then Q; P; therefore Q"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The fallacy of 'affirming the consequent' has the form:",
+    "o": [
+      "If P then Q; Q; therefore P",
+      "If P then Q; P; therefore Q",
+      "If P then Q; not Q; therefore not P",
+      "If P then Q; not P; therefore not Q"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The fallacy of 'denying the antecedent' has the form:",
+    "o": [
+      "If P then Q; not P; therefore not Q",
+      "If P then Q; P; therefore Q",
+      "If P then Q; not Q; therefore not P",
+      "If P then Q; Q; therefore P"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best explains the relevance of logic to human existence?",
+    "o": [
+      "Logic enables clear thinking and sound decision-making in everyday life",
+      "Logic is only useful in academic examinations",
+      "Logic has no practical relevance",
+      "Logic eliminates the need for emotion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to GST 212, the study of philosophy enables students to:",
+    "o": [
+      "Reflect critically on human existence and articulate reasoned views",
+      "Reject all forms of knowledge",
+      "Accept every claim without question",
+      "Avoid all ethical discussions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The relationship between philosophy and human existence is best described as:",
+    "o": [
+      "Philosophy offers tools to examine life's meaning, purpose and values",
+      "Philosophy is unrelated to daily life",
+      "Philosophy only deals with abstract mathematics",
+      "Philosophy is only for academics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The idea that 'the unexamined life is not worth living' is attributed to:",
+    "o": [
+      "Socrates",
+      "Plato",
+      "Aristotle",
+      "Nietzsche"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which philosopher is associated with the allegory of the cave?",
+    "o": [
+      "Plato",
+      "Aristotle",
+      "Hume",
+      "Kant"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The allegory of the cave illustrates:",
+    "o": [
+      "The journey from ignorance to knowledge and enlightenment",
+      "The importance of physical strength",
+      "The nature of political power",
+      "The beauty of art"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'method of doubt' was used by Descartes to:",
+    "o": [
+      "Establish a foundation of certain knowledge",
+      "Prove the existence of God only",
+      "Reject all knowledge",
+      "Support empiricism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'cogito' argument of Descartes establishes:",
+    "o": [
+      "The certainty of one's own existence as a thinking being",
+      "The existence of the external world immediately",
+      "The truth of empiricism",
+      "The impossibility of knowledge"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'problem of other minds' in epistemology asks:",
+    "o": [
+      "How can we know that other people have minds?",
+      "How do minds control bodies?",
+      "Is the mind material?",
+      "Does the mind survive death?"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The philosophical view that only physical matter exists is called:",
+    "o": [
+      "Materialism",
+      "Idealism",
+      "Dualism",
+      "Skepticism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The philosophical view that reality is fundamentally mental is called:",
+    "o": [
+      "Idealism",
+      "Materialism",
+      "Realism",
+      "Empiricism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'personal identity' concerns:",
+    "o": [
+      "What makes a person the same person over time",
+      "A person's name and address",
+      "A person's social status",
+      "A person's physical appearance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "John Locke's theory of personal identity is based on:",
+    "o": [
+      "Continuity of consciousness and memory",
+      "Physical continuity of the body",
+      "Continuity of the soul",
+      "Social recognition"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'ship of Theseus' thought experiment raises questions about:",
+    "o": [
+      "Identity and change over time",
+      "The nature of beauty",
+      "The existence of God",
+      "The validity of logic"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy of religion addresses questions such as:",
+    "o": [
+      "The existence and nature of God, faith and reason",
+      "The rules of valid argumentation",
+      "The structure of matter",
+      "The nature of political authority"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'ontological argument' for God's existence was proposed by:",
+    "o": [
+      "Anselm of Canterbury",
+      "Thomas Aquinas",
+      "David Hume",
+      "Immanuel Kant"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'cosmological argument' for God's existence argues from:",
+    "o": [
+      "The existence of the universe to a first cause",
+      "The design of the universe to a designer",
+      "The concept of a perfect being",
+      "Religious experience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'teleological argument' for God's existence is based on:",
+    "o": [
+      "The apparent design and order in the universe",
+      "The concept of God as a perfect being",
+      "The existence of the universe",
+      "Religious miracles"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The problem of evil is often used as an argument against:",
+    "o": [
+      "The existence of an all-powerful, all-good God",
+      "The validity of logic",
+      "The possibility of knowledge",
+      "The reality of free will"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'theodicy' attempts to:",
+    "o": [
+      "Reconcile the existence of evil with the existence of a good God",
+      "Prove that evil does not exist",
+      "Prove that God does not exist",
+      "Explain the origin of the universe"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In aesthetics, the concept of 'beauty' is generally understood as:",
+    "o": [
+      "A quality that gives pleasure when perceived or contemplated",
+      "A purely physical property",
+      "A moral virtue only",
+      "A political idea"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The philosophy of art examines:",
+    "o": [
+      "The nature of art, beauty and aesthetic experience",
+      "The methods of scientific research",
+      "The laws of logic",
+      "The structures of government"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to Kant, aesthetic judgement is:",
+    "o": [
+      "Subjective but claims universal agreement",
+      "Purely objective",
+      "Based only on personal taste with no claims to universality",
+      "Entirely determined by reason"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy and politics are related because both deal with:",
+    "o": [
+      "Questions of justice, authority and the common good",
+      "The nature of physical objects",
+      "The structure of the human brain",
+      "The rules of grammar"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Social contract theory in political philosophy holds that:",
+    "o": [
+      "Political authority derives from the consent of the governed",
+      "Kings rule by divine right",
+      "Society is based on force alone",
+      "Government is unnecessary"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Thomas Hobbes's conception of the 'state of nature' describes:",
+    "o": [
+      "A condition of war of all against all",
+      "A peaceful utopia",
+      "A democratic society",
+      "A religious community"
+    ],
+    "a": 0
+  },
+  {
+    "q": "John Locke's political philosophy emphasizes:",
+    "o": [
+      "Natural rights to life, liberty and property",
+      "The absolute power of the monarch",
+      "The abolition of private property",
+      "The elimination of government"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'justice' in political philosophy involves:",
+    "o": [
+      "Fairness in the distribution of rights, goods and opportunities",
+      "The absolute power of the strongest",
+      "The abolition of all law",
+      "The rule of the wealthy only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy of education examines:",
+    "o": [
+      "The nature, aims and methods of education",
+      "The construction of school buildings",
+      "The rules of logic only",
+      "The history of all schools"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'critical pedagogy' in education emphasizes:",
+    "o": [
+      "Teaching that encourages critical consciousness and social transformation",
+      "Rote learning and memorisation",
+      "Strict discipline without questioning",
+      "The elimination of dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Philosophy of science studies:",
+    "o": [
+      "The nature, methods and assumptions of scientific inquiry",
+      "The construction of scientific equipment",
+      "The history of all scientific discoveries",
+      "The rules of grammar"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The problem of induction, as raised by Hume, concerns:",
+    "o": [
+      "Whether inductive reasoning can be rationally justified",
+      "Whether deductive reasoning is valid",
+      "Whether mathematics is true",
+      "Whether the senses can be trusted at all"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to GST 212, the study of philosophy should guide students in:",
+    "o": [
+      "Decision-making and action based on sound reasoning and ethics",
+      "Rejecting all forms of authority",
+      "Ignoring all questions of morality",
+      "Avoiding practical engagement with the world"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The relationship between philosophy and human existence is that philosophy:",
+    "o": [
+      "Provides a framework for understanding life, reality, knowledge and values",
+      "Has no relevance to daily life",
+      "Is limited to academic debates",
+      "Replaces all forms of knowledge"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best captures the meaning of 'human existence' in GST 212?",
+    "o": [
+      "The lived experience of being human, including rationality, freedom, morality and social life",
+      "The biological functioning of the human body",
+      "The economic activities of humans",
+      "The political activities of humans"
+    ],
+    "a": 0
+  }
+]

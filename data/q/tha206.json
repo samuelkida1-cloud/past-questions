@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "According to the NUC CCMAS curriculum for THA 206, the course provides a historical survey of the evolution of drama and theatre practice with their socio-economic factors since which year?",
+    "o": [
+      "1880",
+      "1900",
+      "1945",
+      "1980"
+    ],
+    "a": 3
+  },
+  {
+    "q": "Which of the following correctly lists the movements and concepts explored in THA 206 as stated in the NUC curriculum?",
+    "o": [
+      "Romanticism, Realism, Naturalism, Symbolism, Impressionism, Expressionism, Didacism and Absurdism",
+      "Classicism, Medievalism, Renaissance, Baroque and Neoclassicism",
+      "Melodrama, Farce, Comedy of Manners, Sentimental Comedy and Burlesque",
+      "Total Theatre, Poor Theatre, Environmental Theatre and Street Theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'modernism' in theatre, as studied in THA 206, is best understood as:",
+    "o": [
+      "A single unified style adopted by all playwrights after 1980",
+      "A complex of artistic responses to modernity, including various movements that challenged established conventions",
+      "The exclusive use of realistic staging techniques",
+      "The rejection of all forms of theatrical performance"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Realism in modern drama is characterized by:",
+    "o": [
+      "Heightened poetic language and aristocratic protagonists",
+      "Believable representation of ordinary life, domestic situations and recognizable social circumstances",
+      "The exclusive use of masks and stylized movement",
+      "The complete elimination of plot and character"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Naturalism, as a development from realism, places particular emphasis on:",
+    "o": [
+      "The supernatural and the irrational",
+      "The determining influence of heredity, environment and social circumstances on human behaviour",
+      "The exclusive use of verse dialogue",
+      "The celebration of aristocratic values"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which playwright is most closely associated with the development of modern realistic drama through works such as 'A Doll's House'?",
+    "o": [
+      "Henrik Ibsen",
+      "Bertolt Brecht",
+      "Samuel Beckett",
+      "Eugène Ionesco"
+    ],
+    "a": 0
+  },
+  {
+    "q": "August Strindberg's contribution to modern drama is best described as:",
+    "o": [
+      "The invention of the well-made play formula",
+      "Pioneering psychological and experimental dramatic forms, including dream-play techniques",
+      "The development of epic theatre",
+      "The founding of the Theatre of the Absurd"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Anton Chekhov's dramatic approach is distinguished by:",
+    "o": [
+      "Stock characters and extreme melodramatic incidents",
+      "Understatement, nuance and the exploration of ordinary relationships and frustrated ambitions",
+      "Direct political propaganda",
+      "The exclusive use of soliloquy"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The Independent Theatre Movement in Europe was significant to modern drama because it:",
+    "o": [
+      "Supported only commercial productions",
+      "Allowed modern playwrights to stage works outside commercial theatres, bypassing censorship",
+      "Rejected all forms of realistic staging",
+      "Banned the works of Ibsen and Strindberg"
+    ],
+    "a": 1
+  },
+  {
+    "q": "André Antoine's Théâtre Libre in Paris was important for:",
+    "o": [
+      "Pioneering naturalistic staging and the production of controversial new plays",
+      "Developing the opera form",
+      "Establishing the star system in theatre",
+      "Promoting classical French tragedy exclusively"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Konstantin Stanislavski's Moscow Art Theatre contributed to modern theatre primarily through:",
+    "o": [
+      "The development of realistic acting techniques based on psychology and emotion",
+      "The invention of the proscenium arch",
+      "The promotion of melodrama as a serious form",
+      "The rejection of ensemble playing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Symbolism in modern theatre emerged as:",
+    "o": [
+      "An extension of naturalism's emphasis on scientific observation",
+      "A reaction against realism and naturalism, emphasizing mystery, suggestion and inner experience",
+      "A movement exclusively concerned with political propaganda",
+      "A style that rejected all use of stage imagery"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Maurice Maeterlinck is associated with which movement in modern drama?",
+    "o": [
+      "Realism",
+      "Naturalism",
+      "Symbolism",
+      "Futurism"
+    ],
+    "a": 2
+  },
+  {
+    "q": "Expressionism in theatre is characterized by:",
+    "o": [
+      "Accurate reproduction of external reality",
+      "The representation of subjective inner experience, often through distorted or heightened theatrical means",
+      "The exclusive use of naturalistic dialogue",
+      "The rejection of all emotional content"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which playwrights are associated with German Expressionist theatre?",
+    "o": [
+      "Georg Kaiser and Ernst Toller",
+      "Henrik Ibsen and August Strindberg",
+      "Samuel Beckett and Eugène Ionesco",
+      "Bertolt Brecht and Erwin Piscator"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Futurism in theatre, led by F. T. Marinetti, emphasized:",
+    "o": [
+      "Speed, technology, machinery and the transformation of modern life",
+      "The return to classical Greek tragedy",
+      "The exclusive use of realistic domestic settings",
+      "The rejection of all technology in performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Surrealism in drama, influenced by Freud's theories, focused on:",
+    "o": [
+      "Strict logical narrative structure",
+      "Dreams, the unconscious and unconventional relationships among ideas",
+      "The accurate documentation of social conditions",
+      "The celebration of industrial progress"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Alfred Jarry's 'King Ubu' (1896) is significant in modern theatre as:",
+    "o": [
+      "A realistic domestic drama",
+      "An iconic precursor of surrealist and absurdist theatre",
+      "A classical tragedy in the Aristotelian mode",
+      "A musical comedy"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Bertolt Brecht's Epic Theatre is characterized by:",
+    "o": [
+      "Techniques that encourage emotional immersion and identification with characters",
+      "Techniques that interrupt the flow of plot and acting to provoke critical contemplation",
+      "The exclusive use of realistic box sets",
+      "The complete elimination of political content"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'alienation effect' (Verfremdungseffekt) in Brechtian theatre aims to:",
+    "o": [
+      "Make the audience forget they are watching a play",
+      "Prevent emotional identification so the audience may critically assess the social and political action",
+      "Isolate actors from one another during rehearsal",
+      "Remove all music and sound from the production"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Didacticism in modern theatre refers to:",
+    "o": [
+      "Theatre designed purely for entertainment without any message",
+      "Theatre intended to instruct, educate or convey a moral or political lesson",
+      "Theatre that rejects all forms of audience engagement",
+      "Theatre performed exclusively in educational institutions"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The Theatre of the Absurd is most closely associated with which playwright?",
+    "o": [
+      "Henrik Ibsen",
+      "Samuel Beckett",
+      "George Bernard Shaw",
+      "August Strindberg"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The Theatre of the Absurd emerged primarily as a response to:",
+    "o": [
+      "The perceived meaninglessness and irrationality of human existence in the modern world",
+      "The rise of realistic staging techniques",
+      "The commercial success of the well-made play",
+      "The dominance of classical Greek tragedy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best characterizes the well-made play, which modern dramatists reacted against?",
+    "o": [
+      "A tightly plotted play relying on suspense, secrets and predictable resolutions",
+      "An improvisational performance with no script",
+      "A play written entirely in verse",
+      "A documentary drama based on real events"
+    ],
+    "a": 0
+  },
+  {
+    "q": "George Bernard Shaw's contribution to modern drama includes:",
+    "o": [
+      "Using the stage to debate social and political issues with wit and intellectual rigour",
+      "Inventing the naturalistic acting style",
+      "Founding the Theatre of Cruelty",
+      "Developing the concept of the alienation effect"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The Duke of Saxe-Meiningen is significant in theatre history for:",
+    "o": [
+      "Introducing changes in ensemble acting and vivid, realistic crowd scenes",
+      "Writing the first absurdist play",
+      "Founding the Moscow Art Theatre",
+      "Inventing the proscenium arch"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'histrionic' acting, which naturalist theatre rejected, refers to:",
+    "o": [
+      "Subtle, psychologically grounded performance",
+      "Exaggerated, overly theatrical and declamatory acting style",
+      "Improvised performance",
+      "Acting performed only in masks"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the relationship between realism and naturalism?",
+    "o": [
+      "They are identical movements with no distinction",
+      "Naturalism developed partly from realism but placed stronger emphasis on scientific observation and environmental determinism",
+      "Realism rejected all forms of naturalistic staging",
+      "Naturalism emerged before realism in theatre history"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Émile Zola's contribution to modern drama was primarily as:",
+    "o": [
+      "A playwright who wrote absurdist dramas",
+      "An important advocate of naturalistic principles in literature and theatre",
+      "The inventor of the alienation effect",
+      "A symbolist poet who rejected theatre entirely"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Lorraine Hansberry's 'A Raisin in the Sun' is significant in modern drama because it:",
+    "o": [
+      "Was the first play on Broadway by a black woman playwright, exploring African-American experience",
+      "Introduced the Theatre of the Absurd to America",
+      "Was the first naturalistic play ever written",
+      "Rejected all social themes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Amiri Baraka's 'Dutchman' is associated with which development in modern drama?",
+    "o": [
+      "The Theatre of the Absurd",
+      "Political and protest theatre addressing racial tensions in America",
+      "Nineteenth-century melodrama",
+      "Symbolist dream drama"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Ngũgĩ wa Thiong'o and Ngũgĩ wa Mirii's 'The Trials of Dedan Kimathi' is significant in modern African theatre as:",
+    "o": [
+      "A realistic domestic comedy",
+      "A political drama addressing colonialism, resistance and Kenyan independence",
+      "An absurdist play with no political content",
+      "A musical celebration of colonial rule"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Ebrahim Hussein's 'Kinjeketile' deals with which historical event?",
+    "o": [
+      "The Nigerian civil war",
+      "The Maji Maji rebellion in Tanganyika (Tanzania) against German colonial rule",
+      "The French Revolution",
+      "The Russian Revolution"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Eugene O'Neill's 'The Hairy Ape' is best described as:",
+    "o": [
+      "A realistic domestic comedy",
+      "An expressionist-influenced drama exploring alienation and class in modern industrial society",
+      "A symbolist verse drama",
+      "A Brechtian epic theatre piece"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'avant-garde' in modern theatre refers to:",
+    "o": [
+      "Artists and movements that push experimental and innovative boundaries, often challenging convention",
+      "The mainstream commercial theatre of the period",
+      "Traditional classical theatre",
+      "Theatre performed only in universities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Antonin Artaud's 'Theatre of Cruelty' aimed to:",
+    "o": [
+      "Physically harm actors to produce genuine emotion",
+      "Assault the senses through spectacle, sound and gesture to release primal emotions in the audience",
+      "Present plays about violent crime realistically",
+      "Use cruel and abusive language throughout the production"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Jerzy Grotowski's 'poor theatre' concept emphasized:",
+    "o": [
+      "Elaborate spectacle and expensive production values",
+      "Stripping theatre to the essential actor-audience relationship, removing non-essential elements",
+      "The exclusive use of film and recorded media",
+      "Plays about poverty and social deprivation only"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'tripartite division' of modern theatre often includes Theatres of Realism, Theatres of Entertainment and:",
+    "o": [
+      "Theatres of Disillusionment",
+      "Theatres of Classicism",
+      "Theatres of Melodrama",
+      "Theatres of Romanticism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a major theme in modern theatre, particularly in postcolonial African drama?",
+    "o": [
+      "The celebration of colonial rule",
+      "Re-educating the colonised mind and correcting biased historical fallacies",
+      "The rejection of all political themes",
+      "The exclusive focus on European aristocratic life"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The impact of the World Wars on modern theatre included:",
+    "o": [
+      "The reinforcement of optimistic Victorian values",
+      "Profound questioning of established beliefs, leading to movements like Absurdism and Expressionism",
+      "The complete disappearance of theatre during wartime",
+      "The exclusive production of patriotic comedies"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Friedrich Nietzsche's declaration of 'the death of God' influenced modern drama by:",
+    "o": [
+      "Reinforcing traditional religious certainty",
+      "Contributing to the sense of metaphysical crisis and loss of absolute values reflected in modernist and absurdist drama",
+      "Leading directly to the invention of naturalism",
+      "Having no influence on theatre whatsoever"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The development of philosophical movements such as Humanism and Existentialism affected modern theatre by:",
+    "o": [
+      "Emphasizing individual existence, freedom, choice and the search for meaning in an uncertain world",
+      "Reinforcing medieval scholastic thought",
+      "Eliminating all philosophical content from drama",
+      "Promoting the exclusive use of verse tragedy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Theatre as 'Media Arts' in the modern period refers to the intersection of theatre with:",
+    "o": [
+      "Video, audio-visual media and film/cinema",
+      "Traditional oral storytelling only",
+      "Exclusively live performance with no technology",
+      "Print literature only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Hubert Ogunde is significant in Nigerian theatre history as:",
+    "o": [
+      "The founder of the Moscow Art Theatre",
+      "A pioneer of Nigerian popular travelling theatre",
+      "The first Nigerian playwright to write in verse",
+      "A colonial administrator who banned indigenous theatre"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Femi Osofisan's contribution to modern Nigerian theatre includes:",
+    "o": [
+      "Exploring political and social questions through dramatic works that interrogate power and inequality",
+      "Founding the Theatre of the Absurd in Nigeria",
+      "Writing exclusively in the style of Ibsen",
+      "Rejecting all indigenous performance traditions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Since 1980, Nigerian theatre has responded to changing circumstances through:",
+    "o": [
+      "Only commercial Broadway-style productions",
+      "Live theatre continuing through universities, festivals, cultural institutions and independent productions",
+      "The complete abandonment of theatrical performance",
+      "Exclusive reliance on foreign productions"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Postcolonial criticism in relation to modern African theatre examines:",
+    "o": [
+      "Only the economic aspects of theatre funding",
+      "The historical and continuing effects of colonialism on cultural representation and identity",
+      "The superiority of European dramatic forms",
+      "The rejection of all African theatrical traditions"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Nationalism in modern African theatre often involved:",
+    "o": [
+      "Celebrating colonial administration",
+      "Using dramatic works to express cultural identity, challenge foreign domination and encourage public discussion",
+      "Rejecting all forms of political engagement",
+      "Exclusively performing European classics"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Augusto Boal is associated with which development in modern theatre?",
+    "o": [
+      "The Theatre of the Oppressed and participatory theatre methods",
+      "The invention of naturalism",
+      "The founding of the Moscow Art Theatre",
+      "The development of the well-made play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'modernity' in the context of theatre history refers broadly to:",
+    "o": [
+      "The mere use of modern costumes on stage",
+      "Social, intellectual, economic and cultural conditions associated with the development of modern societies",
+      "The exclusive use of electronic technology in performance",
+      "The rejection of all tradition"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the significance of the director in modern theatre?",
+    "o": [
+      "The director became a marginal figure with no creative authority",
+      "The director emerged as a central artistic coordinator responsible for unifying the production",
+      "The director's role was eliminated entirely",
+      "The director was exclusively responsible for writing the script"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'fourth wall' convention in realistic theatre implies that:",
+    "o": [
+      "Actors must physically build a wall on the upstage area",
+      "The actors behave as though an invisible wall separates them from the audience, who observe the action",
+      "The director places a visible barrier between the stage and the auditorium",
+      "The play is performed with the audience seated on four sides of the stage"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which movement in modern theatre rejected the naturalists' cluttered stages in favour of simple, suggestive sets?",
+    "o": [
+      "Naturalism",
+      "Symbolism",
+      "Futurism",
+      "Didacticism"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Edward Gordon Craig's contribution to modern theatre includes:",
+    "o": [
+      "Realistic domestic staging",
+      "Abstract, symbolic stage design and the concept of the director as a unifying artist",
+      "The development of the well-made play formula",
+      "The invention of the alienation effect"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'Impressionism' in theatre, as explored in THA 206, is best understood as:",
+    "o": [
+      "A movement emphasizing the accurate documentation of social conditions",
+      "An approach focusing on atmosphere, mood and subjective perception rather than detailed realism",
+      "A style requiring elaborate realistic sets",
+      "A political movement in theatre"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following playwrights is associated with the Theatre of the Absurd?",
+    "o": [
+      "Eugène Ionesco",
+      "Henrik Ibsen",
+      "George Bernard Shaw",
+      "August Strindberg"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'well-made play' formula, which modern dramatists often adapted or subverted, typically featured:",
+    "o": [
+      "Loose, episodic structure with no clear resolution",
+      "Tight plotting, suspense, secrets and a climactic resolution",
+      "Improvisational performance with no script",
+      "Exclusive use of verse dialogue"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the function of didacticism in modern political theatre?",
+    "o": [
+      "To entertain without any social message",
+      "To instruct and provoke critical thought about social and political conditions",
+      "To reinforce unquestioning acceptance of authority",
+      "To eliminate all emotional engagement"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The phrase 'theatre of disillusionment' in modern drama refers to works that:",
+    "o": [
+      "Celebrate optimistic visions of progress",
+      "Express loss of faith in established values, institutions and narratives of progress",
+      "Focus exclusively on romantic relationships",
+      "Reject all forms of dramatic conflict"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a key characteristic of modern drama as distinguished from classical drama?",
+    "o": [
+      "Strict adherence to the Aristotelian unities",
+      "Experimentation with form, subject matter and theatrical conventions",
+      "Exclusive use of noble and aristocratic protagonists",
+      "Complete reliance on the chorus"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'metatheatre' in modern drama refers to:",
+    "o": [
+      "Theatre performed in outdoor spaces",
+      "Drama that self-consciously draws attention to its own theatricality and conventions",
+      "Theatre about metaphysics and religion",
+      "Theatre performed without a script"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following statements best describes the relationship between modern theatre and technology?",
+    "o": [
+      "Modern theatre has consistently rejected all forms of technology",
+      "Modern theatre has engaged with technology in diverse ways, from lighting and sound to projection and digital media",
+      "Technology has played no role in modern theatre",
+      "Only film uses technology; live theatre does not"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In the context of THA 206, 'social realism' in modern drama refers to:",
+    "o": [
+      "Plays that ignore social issues entirely",
+      "Portrayals and satires addressing social conditions, inequality and human experience",
+      "Exclusively romantic comedies",
+      "Plays written only in verse"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following Nigerian or African playwrights is associated with political theatre addressing power and social transformation?",
+    "o": [
+      "Femi Osofisan",
+      "William Shakespeare",
+      "Henrik Ibsen",
+      "Anton Chekhov"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'the absurd' in modern drama is best defined as:",
+    "o": [
+      "A comic technique used only in farce",
+      "The sense of meaninglessness and irrationality in human existence, often expressed through non-linear structure and illogical dialogue",
+      "A realistic depiction of everyday life",
+      "A form of musical theatre"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the significance of 'Waiting for Godot' in modern theatre history?",
+    "o": [
+      "It is a realistic domestic drama about family life",
+      "It is a landmark of the Theatre of the Absurd, exploring existential uncertainty through minimal plot and circular structure",
+      "It is an example of naturalistic staging",
+      "It is a well-made play with a clear resolution"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The rise of the director in modern theatre is associated with:",
+    "o": [
+      "The decline of theatre as an art form",
+      "The increasing complexity of productions and the need for a unifying artistic vision",
+      "The rejection of all design elements",
+      "The elimination of the playwright"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following correctly distinguishes modernism from postmodernism in theatre?",
+    "o": [
+      "Modernism sought new artistic systems and forms; postmodernism questions the authority of any single system and embraces fragmentation and plurality",
+      "Modernism and postmodernism are identical movements",
+      "Postmodernism emerged before modernism",
+      "Modernism rejected all experimentation while postmodernism embraced it"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Political satire in modern theatre employs which techniques?",
+    "o": [
+      "Exclusive use of realistic dialogue",
+      "Humour, irony, exaggeration and ridicule to expose contradictions in political behaviour",
+      "Strict adherence to classical tragic form",
+      "Avoidance of all political content"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the development of religious drama in the modern period?",
+    "o": [
+      "Religious drama disappeared entirely after 1900",
+      "Modern theatre has continued to engage with faith, moral responsibility and spiritual conflict in diverse ways",
+      "Religious drama was banned in all modern societies",
+      "Religious themes are found only in medieval theatre"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'Theatre of Cruelty' associated with Antonin Artaud primarily sought to:",
+    "o": [
+      "Entertain audiences with light comedy",
+      "Break through rational defences and release primal emotional responses through sensory assault",
+      "Reinforce rational, intellectual engagement",
+      "Reproduce everyday conversation realistically"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a characteristic of epic theatre's structure?",
+    "o": [
+      "Linear, tightly plotted narrative with suspense",
+      "Episodic structure with interruptions, songs and direct address that encourage critical reflection",
+      "Exclusive use of the well-made play formula",
+      "Complete absence of any political content"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'gestus' in Brechtian theatre refers to:",
+    "o": [
+      "A grand musical number",
+      "An expressive physical action or attitude that reveals social relationships and attitudes",
+      "A type of stage lighting",
+      "The curtain call"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following playwrights is associated with naturalism in modern drama?",
+    "o": [
+      "Émile Zola as theorist and Henrik Ibsen as practitioner",
+      "Bertolt Brecht and Antonin Artaud",
+      "Samuel Beckett and Eugène Ionesco",
+      "William Shakespeare and Christopher Marlowe"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The impact of Darwinian theory on modern drama is evident in:",
+    "o": [
+      "The rise of naturalism's emphasis on environment, heredity and determinism",
+      "The revival of classical Greek tragedy",
+      "The rejection of all scientific thought",
+      "The exclusive use of verse drama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the 'crisis of representation' in modern theatre?",
+    "o": [
+      "The complete inability to stage any plays",
+      "A questioning of whether traditional theatrical means can adequately represent reality and human experience",
+      "The rejection of all actors",
+      "The abandonment of the stage"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In modern African theatre, the tension between indigenous traditions and colonial legacies is often explored through:",
+    "o": [
+      "Exclusive imitation of European models",
+      "The adaptation of international dramatic forms while developing distinctive indigenous theatrical approaches",
+      "The rejection of all written drama",
+      "The complete abandonment of performance"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'Theatre of the Oppressed' developed by Augusto Boal is significant because it:",
+    "o": [
+      "Reinforces passive spectatorship",
+      "Encourages audience participation and uses theatre as a tool for social and political empowerment",
+      "Rejects all political content",
+      "Focuses exclusively on classical texts"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following describes the significance of 'A Raisin in the Sun' in the context of modern drama?",
+    "o": [
+      "It was a naturalistic play about aristocratic European life",
+      "It brought African-American experience to Broadway and addressed themes of race, class and dreams",
+      "It was the first absurdist play",
+      "It rejected all social themes"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The concept of 'modernity' in theatre history is commonly connected with:",
+    "o": [
+      "Industrialisation, scientific advancement, urbanisation and new forms of social organisation",
+      "The exclusive use of traditional costumes",
+      "The rejection of all technology",
+      "The complete isolation of theatre from society"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best characterizes the relationship between modern drama and the audience?",
+    "o": [
+      "Modern dramatists often sought to challenge and provoke audiences rather than simply please them",
+      "Modern drama always sought to reinforce audience prejudices",
+      "Modern drama rejected the concept of an audience entirely",
+      "Modern drama was exclusively performed for royalty"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'bourgeois drama' in modern theatre refers to:",
+    "o": [
+      "Drama about aristocratic life",
+      "Drama focusing on middle-class domestic life and concerns",
+      "Drama performed only for the working class",
+      "Drama written exclusively in verse"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a key feature of the 'problem play' in modern drama?",
+    "o": [
+      "It avoids all social issues",
+      "It addresses social problems and controversies through dramatic action and debate",
+      "It is always a comedy",
+      "It rejects character development"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The significance of the Moscow Art Theatre in modern theatre history lies in its:",
+    "o": [
+      "Development of realistic ensemble acting and its association with Chekhov's plays",
+      "Exclusive production of musical comedies",
+      "Rejection of all modern plays",
+      "Invention of the proscenium arch"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of THA 206, 'ideological imperatives' of modern theatre movements refer to:",
+    "o": [
+      "The political and philosophical beliefs that shaped theatrical forms and content",
+      "The financial requirements of production",
+      "The technical specifications of stage equipment",
+      "The architectural design of theatres"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the 'development issues' in modern theatre since 1980?",
+    "o": [
+      "The complete stagnation of theatrical form",
+      "Ongoing changes in funding, technology, globalisation and cultural exchange affecting theatre production",
+      "The disappearance of theatre from public life",
+      "The exclusive dominance of realistic drama"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Popular theatre in modern Nigeria is best exemplified by:",
+    "o": [
+      "The travelling theatre tradition associated with practitioners like Hubert Ogunde",
+      "The exclusive production of Shakespearean plays",
+      "The rejection of indigenous languages",
+      "The complete absence of music and dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a distinguishing feature of 'insurgent drama and theatre' as studied in THA 206?",
+    "o": [
+      "Theatre that supports the status quo",
+      "Theatre that challenges authority, protests injustice and advocates for change",
+      "Theatre that avoids all political content",
+      "Theatre performed exclusively in commercial venues"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'Theatre of Entertainment' in the tripartite division of modern theatre refers to:",
+    "o": [
+      "Theatre designed primarily to amuse and engage audiences without necessarily challenging them",
+      "Theatre that rejects all entertainment value",
+      "Theatre performed only in educational settings",
+      "Theatre that exclusively addresses political themes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following statements about the relationship between modern theatre and film is accurate?",
+    "o": [
+      "Modern theatre and film have completely separate histories with no interaction",
+      "Modern theatre has engaged with film and media technologies, and some theatrical techniques have influenced film",
+      "Film has never influenced theatre",
+      "Theatre rejected all media influence"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The concept of 'commitment' in modern theatre, particularly in the works of Sartre and Brecht, refers to:",
+    "o": [
+      "The playwright's commitment to commercial success",
+      "The artist's engagement with social and political issues through their work",
+      "The actor's commitment to memorizing lines",
+      "The director's commitment to realistic staging"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the significance of 'The Hairy Ape' by Eugene O'Neill?",
+    "o": [
+      "It is a realistic domestic drama about family life",
+      "It uses expressionist techniques to explore alienation and class conflict in industrial society",
+      "It is a Brechtian epic theatre piece",
+      "It is a classical Greek tragedy"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'Symbolism' in modern theatre is associated with which of the following aims?",
+    "o": [
+      "Reproducing external reality as accurately as possible",
+      "Suggesting inner states, moods and mysteries through symbols rather than direct representation",
+      "Documenting social conditions scientifically",
+      "Celebrating technological progress"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following playwrights is associated with Expressionism in modern drama?",
+    "o": [
+      "Ernst Toller",
+      "Henrik Ibsen",
+      "George Bernard Shaw",
+      "Anton Chekhov"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The phrase 'theatre of commitment' is most closely associated with which philosopher-playwright?",
+    "o": [
+      "Jean-Paul Sartre",
+      "William Shakespeare",
+      "Oscar Wilde",
+      "Christopher Marlowe"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'Dutchman' by Amiri Baraka in modern drama?",
+    "o": [
+      "It is a realistic comedy about family life",
+      "It is a political and protest play addressing racial tensions and violence in America",
+      "It is an example of naturalistic staging",
+      "It is a musical comedy"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'Moscow Art Theatre' was founded by:",
+    "o": [
+      "Konstantin Stanislavski and Vladimir Nemirovich-Danchenko",
+      "Bertolt Brecht and Erwin Piscator",
+      "Henrik Ibsen and August Strindberg",
+      "Antonin Artaud and Jerzy Grotowski"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of THA 206, the term 'Romanticism' as a precursor to modern theatre is characterized by:",
+    "o": [
+      "Emphasis on emotion, individual experience and imagination rather than strict classical rules",
+      "Strict adherence to the Aristotelian unities",
+      "Exclusive focus on scientific observation",
+      "Rejection of all emotional content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The significance of 'Theatre of the Absurd' in the history of modern drama lies in its:",
+    "o": [
+      "Reinforcement of traditional dramatic structure",
+      "Radical experimentation with form and its expression of existential uncertainty",
+      "Exclusive focus on realistic domestic settings",
+      "Celebration of rational progress"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following correctly describes the relationship between 'modernism' and 'the modern period' in theatre history?",
+    "o": [
+      "They are identical terms with no distinction",
+      "Modernism refers to specific artistic movements and approaches, while the modern period is a broader historical era",
+      "Modernism predates the modern period",
+      "The modern period rejected all forms of modernism"
+    ],
+    "a": 1
+  }
+]

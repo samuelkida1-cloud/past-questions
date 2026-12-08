@@ -98,5 +98,905 @@
       "The print typesetter"
     ],
     "a": 0
+  }.
+  {
+    "q": "In film and television production, who is responsible for overseeing the visual look of the project, including camera framing, lens choice, and lighting design?",
+    "o": [
+      "Director of Photography (Cinematographer)",
+      "Production Accountant",
+      "Foley Artist",
+      "Continuity Script Supervisor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary role of the Producer in a film, television, or radio production?",
+    "o": [
+      "Managing financing, budgeting, scheduling, logistics, and overall administrative oversight from development to distribution",
+      "Operating the boom microphone on set",
+      "Applying prosthetics and makeup to actors",
+      "Designing the typography for end credits only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which camera shot frames a subject from the shoulders or chest up, emphasizing facial expression and emotion?",
+    "o": [
+      "Close-Up (CU)",
+      "Extreme Long Shot (ELS)",
+      "Establishing Wide Shot",
+      "Bird's-Eye Aerial Shot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary dramatic function of an 'Establishing Shot' at the beginning of a scene?",
+    "o": [
+      "To orient the audience by showing the spatial setting, location, and context of the action",
+      "To reveal a tiny detail on a character's wristwatch",
+      "To transition directly to the closing credits",
+      "To blur the background completely out of focus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In cinematography and camera movement, what is the difference between a 'pan' and a 'tilt'?",
+    "o": [
+      "A pan rotates the camera horizontally left or right on a fixed axis, while a tilt pivots it vertically up or down",
+      "A pan moves the camera on railway tracks, while a tilt zooms the lens",
+      "A pan adjusts microphone volume, while a tilt changes color temperature",
+      "A pan is used only in radio, while a tilt is used only in print newspapers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In standard three-point lighting for film and television, what are the three primary light sources?",
+    "o": [
+      "Key light, Fill light, and Back (rim) light",
+      "Spotlight, Laser light, and Neon light",
+      "Sunlight, Moonlight, and Candlelight",
+      "Strobe light, Blacklight, and Floodlight"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In media sound design, what is 'Foley'?",
+    "o": [
+      "The reproduction of everyday sound effects—such as footsteps, rustling clothes, and door creaks—in sync with the picture during post-production",
+      "The orchestral theme music played during opening credits",
+      "Live newsroom teleprompter text",
+      "A radio frequency interference filter"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes 'diegetic sound' from 'non-diegetic sound' in film and television?",
+    "o": [
+      "Diegetic sound originates from a source within the story world that characters can hear, whereas non-diegetic sound (like background score or voiceover narration) is added for the audience only",
+      "Diegetic sound is recorded in stereo, whereas non-diegetic sound is always silent",
+      "Diegetic sound occurs only in radio commercials, whereas non-diegetic sound occurs only in live stage plays",
+      "Diegetic sound is spoken in English, whereas non-diegetic sound is spoken in French"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video and film editing, what is 'continuity editing' designed to achieve?",
+    "o": [
+      "A smooth, seamless flow of time and space so the audience focuses on the story without being distracted by the cuts",
+      "Deliberately jarring, disorienting jumps in time to confuse the viewer",
+      "Replacing all moving footage with still photographs",
+      "Eliminating all dialogue from a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'storyboard' in pre-production for film, animation, and television?",
+    "o": [
+      "A sequence of illustrated panels depicting key shots, framing, and camera movement before filming begins",
+      "The final printed financial audit after a film leaves cinemas",
+      "A soundproof booth used for radio voiceovers",
+      "The list of sponsors aired during a commercial break"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which African television station, launched in Ibadan in October 1959, holds the distinction of being the first television station in tropical Africa?",
+    "o": [
+      "Western Nigeria Television (WNTV)",
+      "Nigerian Television Authority (NTA)",
+      "Ghana Broadcasting Corporation (GBC)",
+      "South African Broadcasting Corporation (SABC)"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who was the visionary political leader behind the establishment of Western Nigeria Television (WNTV) in 1959?",
+    "o": [
+      "Chief Obafemi Awolowo",
+      "Dr. Nnamdi Azikiwe",
+      "Sir Abubakar Tafawa Balewa",
+      "Kwame Nkrumah"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the earliest newspaper published in Nigeria, founded in Abeokuta in 1859 by Reverend Henry Townsend?",
+    "o": [
+      "Iwe Irohin",
+      "The West African Pilot",
+      "The Daily Times",
+      "The Lagos Weekly Record"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which nationalist newspaper, founded by Dr. Nnamdi Azikiwe in 1937, played a major role in anti-colonial journalism and mass mobilization in West Africa?",
+    "o": [
+      "The West African Pilot",
+      "Iwe Irohin",
+      "The Nigerian Pioneer",
+      "The Royal Gazette"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'media convergence' refer to in contemporary media arts?",
+    "o": [
+      "The merging of previously distinct media technologies, platforms, and content forms—such as print, radio, television, and cinema—onto unified digital networks and devices",
+      "The legal banning of all digital streaming platforms in favor of analog vinyl records",
+      "A physical meeting of newspaper editors held once every decade",
+      "The separation of audio and video into two incompatible broadcast systems"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Nigerian statutory body is responsible for regulating and licensing radio, television, and cable broadcasting stations?",
+    "o": [
+      "National Broadcasting Commission (NBC)",
+      "National Film and Video Censors Board (NFVCB)",
+      "Nigerian Copyright Commission (NCC)",
+      "Advertising Regulatory Council of Nigeria (ARCON)"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary statutory mandate of the National Film and Video Censors Board (NFVCB) in Nigeria?",
+    "o": [
+      "Classifying, licensing, and regulating films and video works for public exhibition and distribution",
+      "Issuing FM radio frequencies to community stations",
+      "Printing national daily newspapers",
+      "Managing telecommunications fiber-optic cables"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which 1992 home-video film, produced by Kenneth Nnebue, is widely cited as the commercial catalyst for the modern Nigerian video-film industry (Nollywood)?",
+    "o": [
+      "Living in Bondage",
+      "Kongi's Harvest",
+      "Bullfrog in the Sun",
+      "Bisi, Daughter of the River"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In media theory, what is Marshall McLuhan's famous concept 'the medium is the message' primarily emphasizing?",
+    "o": [
+      "That the technological form and structure of a medium shape human perception and society just as powerfully as the specific content it carries",
+      "That television news anchors should never read from written scripts",
+      "That print books and smartphones have identical psychological effects on audiences",
+      "That the content of a broadcast is the only factor that ever matters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In communication and media studies, what is 'gatekeeping'?",
+    "o": [
+      "The process by which editors, producers, and media institutions filter, select, and shape which information or stories reach the public",
+      "Hiring security guards to stand outside a television studio entrance",
+      "Encrypting satellite television signals against signal piracy",
+      "Selling physical admission tickets at a cinema lobby"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Agenda-Setting Theory' in mass media studies?",
+    "o": [
+      "The theory that news media do not necessarily tell people what to think, but strongly influence what issues the public thinks about and considers important",
+      "The legal requirement for television stations to publish their daily broadcast schedules in newspapers",
+      "The process of arranging physical chairs in a television talk show studio",
+      "A technical formula for calculating radio antenna height"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In radio and television scriptwriting, what does 'SFX' stand for?",
+    "o": [
+      "Sound Effects",
+      "Special Visual Filters",
+      "Studio Frequency X-band",
+      "Scene Fade Exit"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In a standard film or drama screenplay, what is a 'slugline' (scene heading)?",
+    "o": [
+      "A line formatted in all caps indicating interior/exterior location, specific setting, and time of day (e.g., INT. STUDIO - NIGHT)",
+      "The final moral lesson summarized at the end of a script",
+      "A handwritten signature from the executive producer",
+      "The musical tempo marking at the top of a score"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of the 'Floor Manager' during a live multi-camera television studio broadcast?",
+    "o": [
+      "Serving as the director's link on the studio floor, relaying cues, timing signals, and instructions to presenters and camera operators",
+      "Editing recorded footage overnight in a post-production suite",
+      "Writing commercial jingles for radio sponsors",
+      "Repairing rooftop satellite transmission dishes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In multi-camera television production, where does the Director sit to call shots and switch between live camera feeds?",
+    "o": [
+      "The Production Control Room (Vision Mixer / Switcher booth)",
+      "The Green Room",
+      "The Makeup and Wardrobe Trailer",
+      "The Audience Ticket Booth"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which type of microphone picks up sound primarily from the front while rejecting ambient noise from the sides and rear, making it ideal for on-set dialogue?",
+    "o": [
+      "Directional (Cardioid / Shotgun) microphone",
+      "Omnidirectional boundary microphone",
+      "Subwoofer bass transducer",
+      "Teleprompter optical reflector"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'B-roll' refer to in television news, documentary, and film editing?",
+    "o": [
+      "Supplemental cutaway footage intercut with the main interview or primary action to illustrate context and cover edits",
+      "Rejected outtakes that are permanently deleted from hard drives",
+      "The secondary battery pack attached to a studio camera",
+      "Background music played during commercial breaks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In cinematography and photography, what is the 'Rule of Thirds'?",
+    "o": [
+      "A compositional guideline that divides the frame into nine equal sections with two horizontal and two vertical lines, placing key subjects along the lines or their intersections",
+      "A studio rule limiting every scene to exactly three actors",
+      "A regulation restricting commercials to three minutes per hour",
+      "An editing technique requiring every shot to last three seconds"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the '180-Degree Rule' in film and video continuity editing?",
+    "o": [
+      "Keeping the camera on one side of an imaginary axis between two characters so their left-right screen positions and eyelines remain consistent across cuts",
+      "Rotating the camera completely upside down during action scenes",
+      "Filming every dialogue scene in a 180-minute single take",
+      "Setting studio lights at exactly 180 degrees Celsius"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Senegalese filmmaker, director of 'La Noire de...' (Black Girl, 1966), is widely regarded as the 'Father of African Cinema'?",
+    "o": [
+      "Ousmane Sembène",
+      "Djibril Diop Mambéty",
+      "Souleymane Cissé",
+      "Haile Gerima"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'Mise-en-scène' refer to in film and television aesthetics?",
+    "o": [
+      "Everything placed in front of the camera to create the visual world of a shot, including setting, props, costume, makeup, lighting, and actor blocking",
+      "The radio transmitter tower used to broadcast FM signals",
+      "The financial budget spreadsheet prepared by an executive producer",
+      "The compression algorithm used to upload videos online"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which camera angle is positioned low and looks upward at a subject to make them appear powerful, dominant, or imposing?",
+    "o": [
+      "Low-angle shot",
+      "High-angle shot",
+      "Dutch (canted) tilt",
+      "Over-the-shoulder shot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video and audio post-production, what is the difference between 'linear' and 'non-linear' editing?",
+    "o": [
+      "Linear editing assembles footage sequentially from start to finish on tape, whereas non-linear editing (NLE) uses digital software to access, cut, and rearrange any frame randomly without altering original files",
+      "Linear editing is used only for animated cartoons, whereas non-linear editing is used only for live radio news",
+      "Linear editing requires computers, whereas non-linear editing requires scissors and celluloid glue",
+      "Linear editing adds background music, whereas non-linear editing deletes all dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Citizen Journalism' in the era of new and digital media?",
+    "o": [
+      "Ordinary members of the public collecting, reporting, analyzing, and disseminating news and eyewitness footage using smartphones, blogs, and social media platforms",
+      "Government-appointed press secretaries reading official decrees on state television",
+      "Accredited foreign correspondents working exclusively for print encyclopedias",
+      "Radio engineers maintaining national broadcast transmitters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In broadcasting and journalism ethics, what does 'defamation' (libel and slander) involve?",
+    "o": [
+      "Publishing or broadcasting false statements that unjustly damage a person's or organization's reputation",
+      "Quoting a public official accurately during a live press conference",
+      "Using royalty-free background music in a documentary film",
+      "Credit-listing the camera crew at the end of a television drama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary distinction between 'libel' and 'slander' in media law?",
+    "o": [
+      "Libel is defamation communicated in a permanent or fixed form (such as print, recorded video, or online posts), whereas slander is spoken or transient defamation",
+      "Libel applies only to radio dramas, whereas slander applies only to silent cinema",
+      "Libel is legal in public broadcasting, whereas slander is encouraged in newspapers",
+      "Libel refers to copyright theft, whereas slander refers to signal jamming"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Nigerian federal broadcast network was established in 1977 by merging regional television stations into a unified national broadcaster?",
+    "o": [
+      "Nigerian Television Authority (NTA)",
+      "Federal Radio Corporation of Nigeria (FRCN)",
+      "Voice of Nigeria (VON)",
+      "News Agency of Nigeria (NAN)"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of the 'Continuity Person' (Script Supervisor) on a film or television set?",
+    "o": [
+      "Tracking props, costumes, actor positions, dialogue delivery, and camera setups across takes so shots match seamlessly in editing",
+      "Operating the crane and dolly tracks during action sequences",
+      "Negotiating international satellite distribution rights",
+      "Composing the musical score on a synthesizer"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In radio programming, what is a 'PSA'?",
+    "o": [
+      "Public Service Announcement—a non-commercial message aired to educate or raise awareness on health, safety, or civic issues",
+      "Private Studio Amplifier",
+      "Primary Satellite Antenna",
+      "Paid Subscription Audio"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'Aspect Ratio' describe in film, television, and digital video production?",
+    "o": [
+      "The proportional relationship between the width and height of a screen or image frame (such as 16:9 or 4:3)",
+      "The ratio of dialogue volume to background music volume",
+      "The number of actors compared to technical crew members on set",
+      "The speed at which audio waves travel through studio cables"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which early Nigerian feature film—released in 1970 and adapted from Wole Soyinka's play—marked a milestone in indigenous celluloid filmmaking?",
+    "o": [
+      "Kongi's Harvest",
+      "Living in Bondage",
+      "The Figurine",
+      "Half of a Yellow Sun"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In film and video editing, what is a 'Jump Cut'?",
+    "o": [
+      "An abrupt transition between two sequential shots of the same subject taken from very similar camera positions, creating a noticeable leap in time or space",
+      "A slow, gradual fade from a bright scene into a completely black screen",
+      "A camera movement mounted on a moving vehicle following a runner",
+      "An audio transition where background music plays before the visual cut occurs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In television news broadcasting, what is a 'Teleprompter' (Autocue) used for?",
+    "o": [
+      "Displaying scrolling script text on a reflective glass screen directly in front of the camera lens so presenters can read while maintaining eye contact with viewers",
+      "Measuring the decibel level of studio applause during variety shows",
+      "Converting analog VHS tapes into high-definition digital files",
+      "Controlling the color temperature of overhead studio spotlights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes 'Public Service Broadcasting' (PSB) from purely 'Commercial Broadcasting'?",
+    "o": [
+      "Public service broadcasting is funded primarily by public taxes, license fees, or state grants with a mandate to inform, educate, and serve civic culture rather than maximize advertising profit",
+      "Public service broadcasting is legally prohibited from airing news or educational documentaries",
+      "Commercial broadcasting never airs advertisements or sponsored programs",
+      "Public service broadcasting operates solely on closed-circuit hospital televisions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In cinematography, what does 'Depth of Field' refer to?",
+    "o": [
+      "The distance range between the nearest and farthest objects in a camera frame that appear acceptably sharp and in focus",
+      "The physical length of the studio floor measured in meters",
+      "The number of hours of raw footage stored on a memory card",
+      "The maximum volume capacity of a boom microphone"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which post-production audio technique replaces poorly recorded on-set dialogue by having actors re-record their lines in a soundproof studio while watching the footage?",
+    "o": [
+      "ADR (Automated Dialogue Replacement / Looping)",
+      "Cross-fading",
+      "Chroma keying",
+      "Storyboarding"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Chroma Keying' (Green Screen / Blue Screen) in television and film production?",
+    "o": [
+      "A visual effects technique that isolates and removes a specific solid background color so a different image or virtual set can be composited behind the subject",
+      "A method of tuning an FM radio receiver to eliminate static",
+      "A lighting filter used exclusively in black-and-white silent films",
+      "A copyright watermark stamped onto printed newspaper photographs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In mass communication theory, what does the 'Uses and Gratifications' approach emphasize?",
+    "o": [
+      "That audiences are active participants who deliberately select and use specific media content to satisfy personal needs such as information, entertainment, identity, or social connection",
+      "That audiences are completely passive victims who absorb every media message without questioning it",
+      "That radio waves travel faster at night than during daylight hours",
+      "That print newspapers are legally required to provide free copies to every household"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Nigerian filmmaker is celebrated for pioneering indigenous Yoruba celluloid cinema in the 1970s and 1980s with classics like 'Ajani Ogun' and 'Jaiyesimi'?",
+    "o": [
+      "Ola Balogun (in collaboration with Hubert Ogunde and Adeyemi Afolayan)",
+      "Kenneth Nnebue",
+      "Kunle Afolayan",
+      "Tunde Kelani"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In digital and social media studies, what is an 'Algorithmic Echo Chamber'?",
+    "o": [
+      "An online information environment where recommendation algorithms repeatedly feed users content reinforcing their existing beliefs while filtering out opposing viewpoints",
+      "An acoustic isolation room used to record dry radio voiceovers without reverberation",
+      "A loudspeaker system installed in outdoor cinema amphitheaters",
+      "A broadcasting regulation requiring equal airtime for all political candidates"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Nigerian cinematographer and director founded Mainframe Film and Television Productions and became renowned for culturally rooted films such as 'Ti Oluwa Nile', 'Saworoide', and 'Maami'?",
+    "o": [
+      "Tunde Kelani",
+      "Kenneth Nnebue",
+      "Chico Ejiro",
+      "Amaka Igwe"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In film and video editing, what is 'Cross-Cutting' (Parallel Editing)?",
+    "o": [
+      "Alternating between two or more scenes happening simultaneously in different locations to build tension, suspense, or thematic comparison",
+      "Cutting directly from a wide establishing shot to the closing end credits",
+      "Splicing two audio tracks together without any visual footage",
+      "Deleting every second frame of an action sequence to create slow motion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary role of a 'Gaffer' on a film or television production set?",
+    "o": [
+      "Serving as the chief lighting technician responsible for executing the Director of Photography's lighting design and electrical setup",
+      "Writing the dialogue for radio drama episodes",
+      "Operating the boom pole for on-set sound recording",
+      "Managing actor contracts and meal catering"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In broadcast journalism and television production, what does 'ENG' stand for?",
+    "o": [
+      "Electronic News Gathering—using portable cameras, microphones, and mobile transmission tools to cover breaking news events in the field",
+      "Entertainment Network Guild",
+      "External Narrative Graphics",
+      "European News Gateway"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Frame Rate' (measured in frames per second, or fps) in cinema and digital video?",
+    "o": [
+      "The frequency at which consecutive still images are captured or displayed each second to create the illusion of continuous motion (such as 24 fps in standard cinema)",
+      "The physical thickness of a wooden picture frame around a television monitor",
+      "The number of commercial breaks scheduled per hour of broadcast",
+      "The ratio between the width and height of a cinema projection screen"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes a 'Documentary' film or television program from a 'Fiction' narrative production?",
+    "o": [
+      "Documentary media presents non-fictional real-world people, events, and issues using observational footage, interviews, and archival material rather than scripted fictional characters",
+      "Documentaries never use camera movement, editing, or background music",
+      "Fiction films are legally prohibited from using outdoor locations",
+      "Documentaries are broadcast exclusively on AM radio frequencies"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In radio and television programming, what is 'Syndication'?",
+    "o": [
+      "Licensing a television or radio program to multiple independent stations or networks for broadcast across different markets",
+      "Censoring political speeches before they air on national radio",
+      "Converting analog vinyl music records into printed sheet music",
+      "Shutting down a broadcast transmitter for routine maintenance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Intellectual Property / Copyright' in media arts production?",
+    "o": [
+      "Legal protection granting creators exclusive rights over the reproduction, distribution, adaptation, and public performance of their original scripts, music, films, and broadcasts",
+      "A mandatory government tax paid by cinema audiences on every ticket",
+      "A technical calibration setting on studio color monitors",
+      "The physical ownership of camera tripods and lighting stands"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did the deregulation of broadcasting in Nigeria under Decree No. 38 of 1992 transform the national media landscape?",
+    "o": [
+      "It ended government monopoly over electronic broadcasting and permitted private ownership of radio and television stations (such as RayPower FM and AIT)",
+      "It banned all private newspapers and magazines across Nigeria",
+      "It outlawed television broadcasting in indigenous Nigerian languages",
+      "It merged all West African radio stations into a single European network"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In contemporary African media distribution, what does 'VOD / OTT' stand for?",
+    "o": [
+      "Video on Demand / Over-The-Top streaming platforms that deliver film and television content directly to viewers via the internet",
+      "Visual Optical Disc / On-Track Transmission",
+      "Voice Over Dialogue / Official Television Telecast",
+      "Video Output Device / Outdoor Theatre Tour"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In television studio production, what is the role of the 'Vision Mixer' (Technical Director / Switcher)?",
+    "o": [
+      "Operating the video switcher console in the control room to cut, dissolve, or wipe between multiple live camera feeds, graphics, and playback sources",
+      "Adjusting the volume levels of studio microphones on an audio console",
+      "Applying foundation and stage makeup to news anchors before airtime",
+      "Writing investigative newspaper editorials for Sunday editions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Nigerian pioneering female television producer and director created iconic 1990s television dramas such as 'Checkmate' and 'Fuji House of Commotion'?",
+    "o": [
+      "Amaka Igwe",
+      "Efua Sutherland",
+      "Zulu Sofola",
+      "Flora Nwapa"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Product Placement' in film, television, and digital media production?",
+    "o": [
+      "Integrating branded goods, services, or logos naturally into the storyline or visual setting of a film or show in exchange for promotional fees or production support",
+      "Stacking physical film canisters onto storage shelves inside a cinema projection booth",
+      "Placing commercial advertisements strictly in the middle of printed newspaper classifieds",
+      "Arranging studio tripods in a semi-circle around a news desk"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In film and video editing, what does 'J-Cut' refer to?",
+    "o": [
+      "An audio-visual split edit where the sound from the next scene begins playing before the visual image transitions to that scene",
+      "A sharp horizontal camera pan across a crowded marketplace",
+      "A lighting setup using three tungsten spotlights behind a curtain",
+      "A censorship cut made by a national film classification board"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In cinematography and lighting, what is 'Color Temperature' (measured in Kelvin) concerned with?",
+    "o": [
+      "The relative warmth (amber/orange) or coolness (blue) of a light source, which cameras balance using White Balance settings",
+      "The physical heat emitted by overhead studio lamps onto actors",
+      "The speed at which celluloid film burns inside an analog projector",
+      "The brightness contrast between black-and-white newspaper ink"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Media Literacy' in contemporary media arts education?",
+    "o": [
+      "The ability to critically access, analyze, evaluate, and create media messages across print, broadcast, and digital platforms while recognizing bias, framing, and commercial intent",
+      "The mechanical skill of repairing broken cathode-ray television sets",
+      "Memorizing the broadcast frequencies of every AM radio station in West Africa",
+      "Reading printed drama scripts aloud without using facial expressions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In radio broadcasting, what is a 'Jingle'?",
+    "o": [
+      "A short, catchy musical slogan or melodic audio ident used to brand a radio station, program, or commercial product",
+      "A thirty-minute investigative documentary on agricultural policy",
+      "A technical fault causing static interference on shortwave frequencies",
+      "A printed schedule of daily television soap operas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes 'New Media' (digital interactive media) from traditional 'Legacy Mass Media' (print, terrestrial radio, analog TV)?",
+    "o": [
+      "Interactivity, two-way user participation, algorithmic personalization, hypertextuality, and instant global distribution over networked digital platforms",
+      "Complete absence of visual images, audio tracks, or written text",
+      "Exclusive reliance on physical newsprint delivery by postal trains",
+      "Legal restriction to one-way government broadcasts during daylight hours"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In film and television production, what is 'Location Scouting'?",
+    "o": [
+      "Searching for, evaluating, and securing real-world interior or exterior sites that match the script's visual, acoustic, and logistical needs during pre-production",
+      "Auditioning stage actors for lead roles in a musical",
+      "Designing animated opening title sequences in post-production",
+      "Negotiating international satellite broadcast licenses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Development Communication' (DevCom) in the context of African radio, television, and community media?",
+    "o": [
+      "The strategic use of mass media, community radio, and participatory drama to promote social change, public health, literacy, agriculture, and civic empowerment",
+      "Advertising luxury imported automobiles to urban elites",
+      "Broadcasting foreign sports leagues exclusively on paid cable channels",
+      "Replacing local community dialects with classical Latin on national radio"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In film and video editing, what does 'L-Cut' refer to?",
+    "o": [
+      "An audio-visual split edit where the audio from the current scene continues playing over the visual footage of the next scene",
+      "A vertical camera tilt from a character's shoes to their face",
+      "A lighting technique using a single spotlight from behind an actor",
+      "A script formatting rule for radio commercial voiceovers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary function of a 'Call Sheet' during film or television production?",
+    "o": [
+      "A daily production schedule distributed to cast and crew detailing call times, shooting locations, scenes to be filmed, weather forecasts, and emergency contacts",
+      "A financial invoice sent to advertisers after a commercial airs",
+      "A list of rejected script drafts kept in a studio archive",
+      "A cue card held next to a news camera for live anchors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In cinematography and camera operation, what is 'Rack Focus' (Focus Pull)?",
+    "o": [
+      "Shifting the lens focus smoothly during a continuous shot from a foreground subject to a background subject (or vice versa) to redirect audience attention",
+      "Zooming rapidly into a character's eyes while moving the camera backward",
+      "Turning off all studio lights to fade a scene to black",
+      "Mounting a camera onto a helicopter for aerial shots"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'Cultural Imperialism' (or Media Imperialism) refer to in global media studies?",
+    "o": [
+      "The disproportionate flow of media products, values, and cultural narratives from dominant Western nations into developing countries, potentially undermining indigenous cultures and local media industries",
+      "A policy requiring all foreign films to be dubbed into indigenous African languages",
+      "The export of local community radio transmitters to neighboring villages",
+      "A bilateral trade agreement protecting local theatre guilds from taxation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In television news and documentary production, what is a 'Stand-Up' (Piece to Camera)?",
+    "o": [
+      "A segment where an on-location reporter speaks directly into the camera lens to introduce, bridge, or conclude a news story",
+      "A comedy routine performed before a live studio sitcom taping",
+      "The tripod legs extended to their maximum vertical height",
+      "A closing credit roll listing the executive producers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Community Radio' and how does it differ from commercial or state-owned broadcasting?",
+    "o": [
+      "A non-profit, grassroots radio station owned, managed, and programmed by and for a specific local community to address local development, language, and cultural needs",
+      "A national satellite radio network broadcasting exclusively to foreign embassies",
+      "A commercial music station owned by a multinational telecommunications conglomerate",
+      "An encrypted military communication channel used during emergencies"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In post-production, what is the difference between 'Color Correction' and 'Color Grading'?",
+    "o": [
+      "Color correction fixes technical exposure and white-balance inconsistencies so shots look natural and matched, whereas color grading applies a stylized creative color palette to evoke mood and atmosphere",
+      "Color correction converts digital video into black-and-white print photos, whereas color grading adds audio subtitles",
+      "Color correction is done during pre-production scouting, whereas color grading is done on set with gel filters only",
+      "Color correction removes background noise from dialogue, whereas color grading adjusts microphone gain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which term describes the legal and ethical principle in journalism requiring reporters to protect the identity of confidential informants?",
+    "o": [
+      "Source confidentiality (Shield privilege)",
+      "Prior restraint",
+      "Fair use doctrine",
+      "Right of reply"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In media economics, what does 'Vertical Integration' mean when applied to a film or broadcasting conglomerate?",
+    "o": [
+      "A single media corporation owning multiple stages of the supply chain—from content production and studios to distribution networks and exhibition platforms",
+      "Stacking television monitors vertically inside a broadcast control room",
+      "Shooting all smartphone videos exclusively in 9:16 portrait orientation",
+      "Hiring crew members strictly based on years of seniority"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Transmedia Storytelling' in contemporary media arts?",
+    "o": [
+      "Unfolding a unified narrative world across multiple distinct platforms—such as film, television series, comics, podcasts, and interactive web experiences—where each medium contributes uniquely to the story",
+      "Translating a single stage play from English into French without changing the plot",
+      "Broadcasting the exact same radio news bulletin simultaneously on AM and FM bands",
+      "Printing a screenplay as a hardcover novel after a movie leaves cinemas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In film and video production, what is a 'Dolly Zoom' (Vertigo effect)?",
+    "o": [
+      "A camera technique combining a physical dolly movement toward or away from a subject with a simultaneous zoom in the opposite direction, keeping the subject the same size while warping background perspective",
+      "Mounting a camera on a tripod and rotating it 360 degrees at high speed",
+      "Switching rapidly between two wide-angle lenses during a live studio broadcast",
+      "Moving a boom microphone closer to an actor while lowering the audio gain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Citizen Data Privacy / Digital Surveillance' primarily concerned with in new media ethics?",
+    "o": [
+      "How social media platforms, streaming apps, and digital advertisers collect, track, monetize, and potentially expose users' personal behavioral data without informed consent",
+      "Preventing unauthorized visitors from entering a physical radio transmitter compound",
+      "Encrypting analog FM radio waves so only licensed listeners can tune in",
+      "Restricting newspaper photographers from taking pictures in public stadiums"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In television and radio scriptwriting, what does 'VO' (Voice-Over) indicate?",
+    "o": [
+      "Spoken narration or commentary heard over visual footage or background music without the speaker appearing on screen",
+      "A complete loss of studio audio signal during a live broadcast",
+      "The volume output dial on a field audio recorder",
+      "A visual transition dissolving between two archival photographs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Fair Use / Fair Dealing' in media copyright law?",
+    "o": [
+      "A legal exception allowing limited use of copyrighted material without permission for purposes such as criticism, news reporting, commentary, parody, teaching, or scholarship",
+      "A rule permitting commercial broadcasters to rebroadcast entire feature films for free after midnight",
+      "An agreement dividing box-office ticket revenue equally between actors and cinema owners",
+      "A technical standard ensuring equal audio loudness across television commercials"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In cinematography, what is a 'Dutch Angle' (Canted Frame) typically used to convey?",
+    "o": [
+      "Psychological unease, disorientation, tension, or moral imbalance by tilting the camera off its horizontal axis",
+      "Calm stability and symmetrical architectural order",
+      "A bird's-eye overview of an entire city skyline",
+      "An intimate over-the-shoulder dialogue exchange"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Podcasting' as a contemporary audio medium?",
+    "o": [
+      "On-demand episodic digital audio programming distributed over the internet for streaming or downloading on personal devices",
+      "Live shortwave radio transmissions broadcast exclusively to maritime vessels",
+      "Automated emergency weather alerts sent via SMS text messages",
+      "Vinyl record pressing for independent music labels"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In film and television production, what does 'Wrap' signify at the end of a shooting day or project?",
+    "o": [
+      "The official completion of filming for the day or entire principal photography, signaling crew to power down and pack equipment",
+      "Covering studio cameras with plastic sheets during outdoor rain scenes",
+      "Bundling printed scripts together for courier delivery to actors",
+      "Adding closing credits and copyright notices in post-production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Media Pluralism' in a democratic society?",
+    "o": [
+      "The coexistence of diverse, independent media outlets, ownership models, and viewpoints that reflect the varied cultural, linguistic, and political voices of society",
+      "Merging all national newspapers and television channels under a single state corporation",
+      "Broadcasting every television program simultaneously in five different languages",
+      "Requiring all journalists to belong to a single government editorial board"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In digital video workflows, what is a 'Codec' (Compressor-Decompressor)?",
+    "o": [
+      "Software or hardware algorithm that encodes and compresses raw video/audio data into manageable file sizes for storage or streaming, and decodes it for playback",
+      "A physical lens adapter used to mount cinema lenses onto DSLR cameras",
+      "A studio cue system signaling anchors when commercial breaks end",
+      "A copyright registration certificate issued to independent filmmakers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How has the rise of mobile filmmaking, social media short-form video, and streaming platforms reshaped 'New Nollywood' and contemporary African media arts?",
+    "o": [
+      "It has democratized production tools, expanded global diaspora distribution, fostered higher technical production values, and created direct-to-audience digital creators alongside theatrical cinema",
+      "It has eliminated all indigenous Nigerian languages from film and television scripts",
+      "It has forced all filmmakers to return to 16mm silent celluloid film reels",
+      "It has restricted African media consumption solely to state-owned terrestrial television"
+    ],
+    "a": 0
   }
 ]

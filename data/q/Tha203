@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "How does 'dramatic literature' differ from prose fiction or lyric poetry?",
+    "o": [
+      "Dramatic literature is written primarily to be enacted by performers through dialogue, action, and stage directions before an audience",
+      "Dramatic literature is composed exclusively of private diary entries never intended for public sharing",
+      "Dramatic literature contains no characters or conflict and relies solely on rhyming couplets",
+      "Dramatic literature can only be read silently and cannot be staged"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Aristotle's 'Poetics', which six elements of tragedy are ranked in order of structural importance?",
+    "o": [
+      "Plot (Mythos), Character (Ethos), Thought (Dianoia), Diction (Lexis), Song/Melody (Melos), and Spectacle (Opsis)",
+      "Spectacle, Costume, Lighting, Sound, Stage Direction, and Audience",
+      "Dialogue, Monologue, Soliloquy, Prologue, Epilogue, and Chorus",
+      "Exposition, Climax, Denouement, Setting, Theme, and Symbol"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to Aristotle in the 'Poetics', why does he consider 'plot' (mythos) the 'soul of tragedy'?",
+    "o": [
+      "Because drama is an imitation of action, and the causal arrangement of incidents drives character revelation and emotional effect",
+      "Because stage scenery and elaborate costumes are secondary to expensive sound effects",
+      "Because tragic heroes never make choices or experience reversals of fortune",
+      "Because comedy requires no narrative sequence at all"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does Aristotle mean by 'catharsis' in tragic drama?",
+    "o": [
+      "The purgation or emotional cleansing and clarification of pity and fear aroused in the audience through the tragic action",
+      "A literal medical surgery performed on stage at the end of a play",
+      "The comic relief scene inserted between tragic acts",
+      "The applause given by actors to the playwright after opening night"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is 'hamartia' as discussed in relation to the tragic protagonist?",
+    "o": [
+      "A fatal error of judgment, miscalculation, or tragic flaw that contributes to the protagonist's reversal of fortune",
+      "The final happy marriage uniting two noble families in a romantic comedy",
+      "A backstage curtain used to conceal set changes",
+      "A dramatic prologue spoken before the actors enter"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the distinction between 'story' (fabula) and 'plot' (syuzhet / mythos) in dramatic analysis?",
+    "o": [
+      "Story is the chronological sequence of events as they happen in time, while plot is the artistic arrangement, selection, and causal linking of those events in the play",
+      "Story is only found in novels, while plot exists only in radio broadcasts",
+      "Story has no characters, while plot has no setting",
+      "Story refers to lighting cues, while plot refers to costume design"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which dramatic movement of the late 19th century emphasized everyday speech, ordinary social settings, and psychological motivation rather than melodrama or verse bombast?",
+    "o": [
+      "Realism",
+      "Medieval Mystery Play",
+      "Jacobean Revenge Masque",
+      "Restoration Heroic Couplet"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'Theatre of the Absurd' (associated with playwrights like Samuel Beckett and Eugène Ionesco) typically structure dramatic action?",
+    "o": [
+      "Through circular or fragmented action, existential uncertainty, repetitive dialogue, and breakdown of logical communication",
+      "Through strict adherence to neoclassical three-act moral lessons and poetic justice",
+      "Through lavish historical pageants celebrating royal victories",
+      "Through musical operettas with happy endings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'dramatic irony' in a play?",
+    "o": [
+      "A situation in which the audience knows a vital truth or impending outcome that one or more characters on stage do not yet realize",
+      "A joke told by a character who steps out of character to address the stage manager",
+      "The use of ironic humor exclusively in Greek satyr plays",
+      "A stage direction instructing actors to speak without emotion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which critical approach examines a play primarily through class struggle, economic structures, mode of production, and ideology?",
+    "o": [
+      "Marxist criticism",
+      "Biographical criticism",
+      "Archetypal criticism",
+      "Formalist/New Criticism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what is the primary focus of 'Formalism' (or New Criticism)?",
+    "o": [
+      "Analyzing the internal structure, imagery, motifs, tension, and linguistic form of the play text itself rather than external biography or historical context",
+      "Tracing the playwright's childhood trauma across personal letters",
+      "Evaluating box-office ticket sales across regional cinema chains",
+      "Rewriting classical tragedies into modern comedy sketches"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'peripeteia' signify in classical dramatic theory?",
+    "o": [
+      "A sudden reversal of fortune or change in circumstances from good to bad (or vice versa) within the plot",
+      "A moment of recognition or discovery when a character moves from ignorance to knowledge",
+      "The opening prayer spoken before a dramatic festival begins",
+      "The final speech delivered by a god descending onto the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'anagnorisis' differ from 'peripeteia' in tragic structure?",
+    "o": [
+      "Anagnorisis is a shift from ignorance to critical knowledge or recognition of identity/truth, whereas peripeteia is a reversal of fortune or circumstances",
+      "Anagnorisis is a lighting cue, whereas peripeteia is a musical interlude",
+      "Anagnorisis happens only in comedies, whereas peripeteia happens only in radio plays",
+      "There is no difference; both terms mean stage curtain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which dramatic genre blends serious situations and high stakes with moments of humor, everyday characters, and a resolution that averts outright tragedy?",
+    "o": [
+      "Tragicomedy",
+      "Farce",
+      "Burlesque",
+      "Pantomime"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'exposition' in dramatic structure?",
+    "o": [
+      "The introduction of essential background information, setting, relationships, and antecedent events needed to understand the dramatic situation",
+      "The highest point of emotional and dramatic tension near the end of a play",
+      "The post-show applause and curtain call",
+      "A character's internal monologue spoken while asleep"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is a 'soliloquy'?",
+    "o": [
+      "A speech in which a character alone on stage speaks inner thoughts aloud without addressing other characters",
+      "A rapid back-and-forth exchange of single-line banter between two rivals",
+      "A summary written by a reviewer after a play closes",
+      "A silent mime sequence performed behind a screen"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does an 'aside' function differently from a 'soliloquy' in dramatic convention?",
+    "o": [
+      "An aside is a brief remark directed to the audience or a specific listener while other characters on stage are presumed not to hear it",
+      "An aside always lasts at least ten minutes and requires full orchestral accompaniment",
+      "An aside can only be delivered by a narrator standing outside the theatre",
+      "An aside is a written footnote that is never spoken aloud"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which critical lens examines how gender roles, patriarchy, power dynamics, and women's agency are represented or contested in dramatic texts?",
+    "o": [
+      "Feminist / Gender criticism",
+      "Archetypal criticism",
+      "Structuralist phonology",
+      "Classical prosody"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'postcolonial dramatic criticism' primarily concerned with when analyzing African or formerly colonized drama?",
+    "o": [
+      "Examining colonial legacies, hybridity, cultural resistance, language politics, and the negotiation of indigenous and foreign traditions after empire",
+      "Measuring stage dimensions in imperial feet and inches only",
+      "Cataloguing European royal court wardrobes from the 1500s",
+      "Eliminating all historical and political references from stage plays"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In play analysis, what is the 'inciting incident' (point of attack)?",
+    "o": [
+      "The event or decision that disrupts the initial equilibrium and launches the central dramatic conflict",
+      "The final resolution where all loose ends are tied up after the climax",
+      "The printed bio of the stage manager in the program",
+      "The intermission break between acts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'catharsis' contrasted with in Bertolt Brecht's 'Epic Theatre'?",
+    "o": [
+      "Emotional trance and passive empathy, which Brecht sought to counter with critical detachment and intellectual reflection (Verfremdungseffekt)",
+      "Physical stage lighting and spoken dialogue",
+      "Act divisions and scene headings",
+      "Audience seating arrangements in a theatre hall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does the term 'denouement' (or resolution) refer to in dramatic plot structure?",
+    "o": [
+      "The untying of the dramatic knot where conflicts settle, consequences play out, and a new equilibrium emerges after the climax",
+      "The initial opening scene introducing the setting",
+      "A character's secret plan whispered offstage",
+      "The audition call for supporting performers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what is 'archetypal criticism' (associated with Carl Jung and Northrop Frye) most interested in?",
+    "o": [
+      "Recurring universal character patterns, symbols, myths, and plot motifs—such as the trickster, hero, scapegoat, or seasonal cycle—across cultures",
+      "Tracking exact printing errors in a single newspaper edition",
+      "Calculating stagehand wages per rehearsal hour",
+      "Studying grammar rules without considering narrative meaning"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'melodrama' typically characterize its figures and plot compared to classical tragedy?",
+    "o": [
+      "Melodrama relies on heightened emotional situations, sensational twists, music cues, and sharply contrasted virtuous victims against villainous antagonists",
+      "Melodrama avoids all suspense, music, and emotional contrast",
+      "Melodrama requires protagonists to have no moral choices or obstacles",
+      "Melodrama is performed strictly without actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'subtext' in dramatic literature and acting analysis?",
+    "o": [
+      "The underlying meaning, hidden motive, emotion, or unspoken intention beneath the literal words a character speaks",
+      "A subtitle translated into another language at the bottom of a screen",
+      "The copyright page printed before act one",
+      "A sound effect recorded below human hearing range"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In neoclassical dramatic theory, what were the 'Three Unities' formulated by Renaissance and French classical critics?",
+    "o": [
+      "Unity of Action, Unity of Time, and Unity of Place",
+      "Unity of Sound, Unity of Color, and Unity of Budget",
+      "Unity of Cast, Unity of Costume, and Unity of Ticket Price",
+      "Unity of Prologue, Unity of Intermission, and Unity of Epilogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'farce' in dramatic comedy?",
+    "o": [
+      "A fast-paced comic form built on physical comedy, improbable coincidences, mistaken identities, slapstick, and escalating misunderstandings",
+      "A solemn historical tragedy ending in mass exile",
+      "A silent ritual performed only during harvest festivals",
+      "A philosophical treatise with no action or dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what does 'semiotics' (sign theory) examine in a play or performance?",
+    "o": [
+      "How signs and sign systems—including spoken words, gestures, costumes, props, lighting, and space—generate meaning for spectators",
+      "The chemical composition of stage paint and glue",
+      "The legal contracts signed between producers and distributors",
+      "The seating capacity of outdoor amphitheatres"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the function of a 'foil' character in a play?",
+    "o": [
+      "A character whose traits, choices, or temperament contrast sharply with another character (often the protagonist) to highlight key qualities in both",
+      "A sword fought with during a duel scene",
+      "A curtain dropped at the end of a performance",
+      "A critic who reviews plays for a morning newspaper"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'conflict' considered essential to dramatic literature?",
+    "o": [
+      "Because clashing desires, values, forces, or wills generate tension, action, and forward momentum across the play",
+      "Because plays without opposition naturally hold audience attention longer",
+      "Because conflict replaces the need for characters and dialogue",
+      "Because stage managers require arguments before every rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what is 'reader-response' (or audience-reception) theory primarily concerned with?",
+    "o": [
+      "How spectators or readers interpret, negotiate, and co-create meaning from a dramatic text or live performance based on their own cultural and experiential lenses",
+      "Measuring the exact height of the proscenium arch in meters",
+      "Cataloguing every stage direction written in italic font",
+      "Restricting audiences from discussing a play after viewing it"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'hubris' in classical tragedy?",
+    "o": [
+      "Excessive pride, arrogance, or overweening presumption—often defying divine or moral limits—that precipitates a character's downfall",
+      "A lighthearted song sung by a shepherd during a pastoral interlude",
+      "A written summary of scene locations at the start of an act",
+      "A peaceful compromise reached before any conflict begins"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'Naturalism' differ from 'Realism' in late 19th- and early 20th-century dramatic theory?",
+    "o": [
+      "Naturalism treats human behavior as heavily shaped or determined by heredity, biology, and social/physical environment, often adopting a clinical, slice-of-life approach",
+      "Naturalism insists that every character must speak in rhyming iambic pentameter",
+      "Naturalism eliminates all environmental and social details from the play",
+      "Naturalism only depicts mythological gods and fairies"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In play analysis, what is a 'motif'?",
+    "o": [
+      "A recurring image, object, phrase, sound, or situation across a play that reinforces themes or character development",
+      "The final curtain call after an opening night performance",
+      "A legal contract between a playwright and a publisher",
+      "A single line of stage direction with no recurrence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'satire' in dramatic literature?",
+    "o": [
+      "The use of humor, irony, exaggeration, or ridicule to expose and criticize human folly, corruption, or social vices",
+      "A solemn funeral dirge sung without any irony or critique",
+      "A technical manual explaining how to wire stage dimmers",
+      "A verbatim transcript of a parliamentary debate"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what does 'deconstruction' (associated with Jacques Derrida) challenge in traditional reading?",
+    "o": [
+      "Fixed binary oppositions and single stable meanings, showing how texts contain internal tensions, slippages, and multiple possible readings",
+      "The physical use of timber and nails in set construction",
+      "The practice of dividing plays into acts and scenes",
+      "The inclusion of character lists at the front of a script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'stichomythia' in classical Greek and Renaissance drama?",
+    "o": [
+      "Rapid, alternating single-line dialogue—often sharp debate, argument, or repartee—between two characters",
+      "A long twenty-minute speech delivered by a single messenger",
+      "A silent procession of masked dancers across the orchestra",
+      "A prologue printed on the back cover of a playbill"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic structure, what is the 'climax' (or turning point)?",
+    "o": [
+      "The decisive peak of tension or major turning point where opposing forces collide and the ultimate outcome becomes unavoidable",
+      "The opening weather report in a script's first stage direction",
+      "A minor transition scene used solely to change costumes",
+      "The biographical note about the dramaturg"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of a 'dramaturg' in literary and theatrical production?",
+    "o": [
+      "Conducting textual, historical, and contextual research, analyzing script structure, and assisting directors and playwrights with interpretation and adaptation",
+      "Operating the main follow-spot from the lighting booth",
+      "Collecting ticket stubs at the auditorium entrance",
+      "Mixing live sound levels during a concert intermission"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'verisimilitude' function as a critical concept in dramatic theory?",
+    "o": [
+      "It refers to the appearance of truth, plausibility, or internal believability within the dramatic world, even in non-realistic or fantastical plays",
+      "It requires every play to be a literal newspaper report without artistic invention",
+      "It means using only natural sunlight instead of stage lamps",
+      "It refers to the financial profit earned by a touring company"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what is 'structuralism' primarily concerned with when analyzing dramatic texts?",
+    "o": [
+      "Uncovering underlying systems, patterns, binary relations, and narrative conventions that govern how individual texts produce meaning",
+      "Counting the exact number of seats in the front balcony of a theatre",
+      "Listing the birthplaces of every actor who performed a role",
+      "Ignoring recurring patterns in favor of isolated random details"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'foreshadowing' in dramatic literature?",
+    "o": [
+      "The use of subtle hints, clues, omens, or earlier events that prepare the audience for later developments or outcomes in the play",
+      "Casting a shadow across the stage floor using a single spotlight",
+      "Summarizing the plot in a program note read before curtain up",
+      "A character forgetting a line of dialogue during rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does a 'well-made play' (pièce bien faite), associated with Eugène Scribe and Victorien Sardou, typically construct its plot?",
+    "o": [
+      "Around tight cause-and-effect plotting, hidden secrets or letters, rising suspense, a big scene (scène à faire), and a neat, logical resolution",
+      "Around random unlinked episodes with no cause-and-effect progression",
+      "Around improvised street chants without a written script",
+      "Around silent tableaux performed in complete darkness"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'scène à faire' (obligatory scene) in dramatic theory?",
+    "o": [
+      "A climactic confrontation, revelation, or encounter that the plot and audience expectations strongly anticipate and require",
+      "A backstage dressing room inspection before opening night",
+      "The opening announcement reminding spectators to silence mobile phones",
+      "An unused scene cut from a script before publication"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what is 'psychoanalytic criticism' (drawing on Sigmund Freud and Jacques Lacan) often used to explore?",
+    "o": [
+      "Unconscious desires, repressed conflicts, defense mechanisms, family dynamics, and symbolic dream/fantasy motifs in characters and texts",
+      "The historical inflation rate of ticket prices over fifty years",
+      "Stage timber dimensions and rigging load capacities",
+      "Dialect spelling rules in printed playbooks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'stock characterization' in drama?",
+    "o": [
+      "Relying on familiar, immediately recognizable character types—such as the clever servant, boastful soldier, or miserly elder—rooted in dramatic tradition",
+      "Creating deeply ambiguous characters with decades of shifting psychological backstory",
+      "Keeping props locked inside a storage cabinet during performance",
+      "Casting only first-year students in every role"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic literature, what is 'theme' as distinct from 'plot' or 'subject'?",
+    "o": [
+      "The central underlying idea, insight, or recurring philosophical concern about human experience explored through the dramatic action",
+      "The physical street address where the play is set",
+      "The chronological list of scenes from Act I to Act III",
+      "The font size used in the published script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'Expressionism' in early 20th-century drama typically shape stagecraft, dialogue, and character?",
+    "o": [
+      "By externalizing inner subjective emotions, angst, or psychological states through distorted scenery, stylized lighting, fragmented speech, and symbolic figures",
+      "By strictly copying everyday kitchen-sink conversation and ordinary rooms",
+      "By eliminating all lighting and sound from the performance space",
+      "By requiring every actor to wear identical masks throughout the play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is 'deus ex machina' literally and structurally?",
+    "o": [
+      "Literally 'god from the machine'—an unexpected external device, figure, or intervention introduced late in the plot to resolve an otherwise tangled situation",
+      "A backstage trapdoor used for disappearing ghosts",
+      "A chorus leader's opening speech in Old Comedy",
+      "A musical overture played before the rising curtain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary goal of 'dramatic criticism' as an academic and artistic practice?",
+    "o": [
+      "To analyze, interpret, contextualize, and evaluate dramatic texts and performances using clear critical principles, evidence, and reasoned judgment",
+      "To praise every play unconditionally regardless of its structure or execution",
+      "To replace playwriting and acting with silent reading alone",
+      "To enforce uniform plot rules across every culture and era"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'poetic justice' in classical and neoclassical dramatic theory?",
+    "o": [
+      "A moral distribution of rewards and punishments at the end of a play in which virtuous characters prosper and wicked ones are punished",
+      "A law granting playwrights free legal counsel in court",
+      "A rhyme scheme used strictly in lyrical love songs",
+      "A stage direction requiring actors to bow in poetic meter"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'epic plot' (associated with Bertolt Brecht) differ from 'dramatic plot' (Aristotelian structure) in dramatic theory?",
+    "o": [
+      "Epic plot is episodic, narrative, and outward-looking—presenting scenes as distinct snapshots that invite critical judgment—whereas dramatic plot is tightly linear and inward-pulling toward a climax",
+      "Epic plot forbids actors from speaking aloud on stage",
+      "Dramatic plot never involves conflict or character choices",
+      "Epic plot only exists in short ten-line sketches"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'imagery' in dramatic literature?",
+    "o": [
+      "Sensory and figurative language—visual, auditory, tactile, olfactory, or gustatory—that evokes vivid mental pictures and deepens mood or meaning",
+      "A printed photograph glued inside a rehearsal notebook",
+      "A set piece made of painted cardboard",
+      "A light cue that turns off all stage lamps"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is 'allegory'?",
+    "o": [
+      "A narrative or dramatic work in which characters, settings, and actions systematically stand for abstract moral, religious, or political concepts",
+      "A casual improvisation with no symbolic meaning",
+      "A stage curtain painted with a floral border",
+      "A brief stage whisper between two actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes a 'monologue' from a 'dialogue' in dramatic writing?",
+    "o": [
+      "A monologue is an extended speech delivered by one character—often to other characters or the audience—whereas dialogue is an exchange between two or more speakers",
+      "A monologue requires at least four actors speaking simultaneously",
+      "Dialogue is written only in stage directions without spoken lines",
+      "A monologue never reveals a character's attitude or goal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what is 'New Historicism' (or Cultural Materialism) primarily focused on?",
+    "o": [
+      "Reading dramatic texts alongside their specific historical power structures, institutions, discourses, and cultural practices rather than as isolated timeless objects",
+      "Replacing all historical facts with fictional timelines",
+      "Analyzing meter and rhyme without any historical context",
+      "Counting stage props used in twentieth-century revivals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'rising action' in traditional dramatic structure?",
+    "o": [
+      "The series of complications, obstacles, and escalating conflicts between the inciting incident and the climax",
+      "The lowering of the safety curtain at the end of a performance",
+      "The quiet post-resolution epilogue after all conflicts end",
+      "The initial list of cast members and crew"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'falling action' in dramatic plot structure?",
+    "o": [
+      "The sequence of events following the climax in which tension subsides and immediate consequences of the turning point unfold toward resolution",
+      "An actor tripping down stage steps during a scene change",
+      "The first scene introducing the main setting and characters",
+      "A lighting fade-in at the start of Act I"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is 'parody'?",
+    "o": [
+      "An imitative work that humorously or satirically mocks the style, conventions, or tone of a serious literary or theatrical form or specific work",
+      "A solemn tragedy honoring a fallen national hero",
+      "A verbatim reproduction of a legal statute",
+      "A technical diagram of stage rigging weights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'pacing and rhythm' important when evaluating dramatic literature and its stage potential?",
+    "o": [
+      "Sentence length, line breaks, pauses, and scene shifts regulate dramatic momentum, emotional tension, and audience engagement across the play",
+      "Pacing determines the chemical formula of stage fog fluid",
+      "Rhythm only matters in silent plays without speech or music",
+      "Pacing requires every scene to have the exact same word count"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Greek tragedy, what role did the 'Chorus' primarily serve within the dramatic action?",
+    "o": [
+      "Commenting on events, providing communal or moral context, voicing anticipation or lament, and bridging episodes through song and movement",
+      "Operating the spotlight dimmers from the back of the theatre",
+      "Selling tickets at the entrance before each act",
+      "Rewriting the playwright's script during intermission"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Verfremdungseffekt' (alienation or estrangement effect) in Bertolt Brecht's dramatic theory?",
+    "o": [
+      "A theatrical and dramaturgical device that makes familiar social habits or events appear strange or questioned so spectators examine them critically rather than passively accepting them",
+      "A technical malfunction that causes actors to forget their lines on stage",
+      "A backstage curtain that separates actors from the green room",
+      "A romantic scene written strictly in rhyming sonnets"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'tragedy' generally differ from 'comedy' in traditional dramatic theory?",
+    "o": [
+      "Tragedy typically centers on serious moral or existential conflict leading to downfall, loss, or grave consequence, whereas comedy often moves from complication or social disorder toward reconciliation, renewal, or humor",
+      "Tragedy never includes dialogue, while comedy never includes action",
+      "Comedy always ends with the death of every character on stage",
+      "Tragedy is written without conflict, whereas comedy requires no characters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'prologue' in dramatic literature?",
+    "o": [
+      "An introductory speech, scene, or frame placed before the main dramatic action begins to set context, tone, or premise",
+      "The final speech spoken after the main plot has completely ended",
+      "A list of sound cues printed at the back of a script",
+      "A backstage rehearsal held only on opening night"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does an 'epilogue' function at the close of a play?",
+    "o": [
+      "As a concluding address, reflection, or final frame after the main plot resolves, often bridging the fictional world and the audience or lingering themes",
+      "As the first scene introducing the protagonist's home",
+      "As a musical tuning exercise before actors enter",
+      "As a legal disclaimer printed on the title page"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic analysis, what is 'characterization'?",
+    "o": [
+      "The methods by which a playwright reveals a character's traits, motives, values, and growth through dialogue, action, choices, relationships, and stage directions",
+      "Measuring the height of stage platforms in meters",
+      "Assigning seat numbers to audience members",
+      "Printing playbills for a community festival"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'direct characterization' versus 'indirect characterization' in play analysis?",
+    "o": [
+      "Direct characterization states traits explicitly (through a character, chorus, or stage note), whereas indirect characterization reveals traits implicitly through speech, behavior, reactions, and conflict",
+      "Direct characterization uses lighting cues, whereas indirect characterization uses costumes",
+      "Direct characterization happens offstage, whereas indirect characterization happens only in the lobby",
+      "There is no distinction between direct and indirect characterization"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is 'symbolism' as a literary and theatrical device?",
+    "o": [
+      "Using a concrete object, gesture, color, setting, or figure to carry layered or abstract meaning beyond its literal function",
+      "Writing stage directions in abbreviated shorthand only",
+      "Repeating the exact same sentence ten times without variation",
+      "Building scenery out of raw steel beams"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'African dramatic theory' significant in courses like THA 203?",
+    "o": [
+      "It examines how indigenous performance forms—such as ritual, festival, storytelling, dance, and music—shape African drama alongside and beyond Western Aristotelian models",
+      "It argues that African societies had no performance traditions before European contact",
+      "It restricts African plays to single-character monologues with no music",
+      "It replaces critical analysis with mere plot summaries"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what does 'evaluation' involve alongside 'analysis' and 'interpretation'?",
+    "o": [
+      "Making reasoned value judgments about how effectively a play's form, structure, characters, and ideas work together to achieve its artistic purpose",
+      "Counting pages in a script without reading the text",
+      "Copying another critic's review word for word",
+      "Ignoring whether a play's structure supports its themes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic literature, what is 'irony of situation' (situational irony)?",
+    "o": [
+      "A sharp contrast between what is expected or intended to happen and what actually occurs as a result of actions or events",
+      "A character delivering a speech in a whispering voice from the back row",
+      "A stage prop painted to look like a stone wall",
+      "A scene transition marked by a drum roll"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'verbal irony' in dramatic dialogue?",
+    "o": [
+      "When a speaker says something that contrasts with or undercuts what they actually mean or feel",
+      "When a character speaks louder than the background music",
+      "When two actors recite the same line at the exact same time",
+      "When a script is printed with bold chapter titles"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'ecocriticism' approach dramatic texts in contemporary literary and performance theory?",
+    "o": [
+      "By examining how plays represent the natural environment, human-nature relationships, ecological crisis, land, and non-human agency",
+      "By measuring acoustic echo inside wooden concert halls",
+      "By editing out all outdoor settings from scripts",
+      "By focusing strictly on banking and tax laws"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'antagonist' in dramatic structure?",
+    "o": [
+      "The character, force, or opposing will that creates major obstacles or resistance against the protagonist's goals",
+      "The person who sells tickets at the theatre box office",
+      "The opening scene of a five-act play",
+      "A backstage prop table for hand-held items"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In play analysis, what is 'atmosphere' (or mood)?",
+    "o": [
+      "The prevailing emotional climate or feeling—such as dread, tension, warmth, or unease—evoked in the audience by setting, language, action, and staging",
+      "The air conditioning temperature inside an auditorium",
+      "The legal copyright notice on a play's title page",
+      "The list of actors who missed a rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'motive' (or motivation) mean in character analysis?",
+    "o": [
+      "The inner drive, need, desire, fear, or reason that propels a character to act or react in a given situation",
+      "A recurring visual symbol painted on a backdrop",
+      "The final applause after a performance ends",
+      "A stage direction placed at the bottom of a page"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is a 'round character' versus a 'flat character'?",
+    "o": [
+      "A round character displays complex, multi-dimensional traits and capacity for nuance or growth, whereas a flat character is built around one or two dominant traits or predictable functions",
+      "A round character stands in the center of the stage, whereas a flat character stands against a wall",
+      "A flat character never speaks dialogue, whereas a round character sings every line",
+      "There is no difference between round and flat characters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'comic relief' in a serious or tragic play?",
+    "o": [
+      "A humorous scene, character, or exchange introduced to release tension, provide contrast, or mirror the main action without destroying the play's serious arc",
+      "A refund given to audience members who dislike the ending",
+      "A silent pause lasting ten minutes in the middle of an act",
+      "The printed biography of the lighting designer"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'metatheatre' (or self-referential drama) operate within a play?",
+    "o": [
+      "By drawing attention to theatricality itself—such as a play-within-a-play, role-playing, actors acknowledging performance conventions, or blurring illusion and reality",
+      "By banning all costumes, props, and movement from the stage",
+      "By presenting a strictly factual history lecture with no dramatic framing",
+      "By limiting the play to a single silent pose"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why do critics distinguish between a 'play text' and 'performance text' in dramatic theory?",
+    "o": [
+      "Because the written script offers words and stage directions as a blueprint, whereas performance text realizes those possibilities live through bodies, voice, space, light, sound, and audience response",
+      "Because written scripts cannot be performed on stage",
+      "Because live performances never use words or characters",
+      "Because only one single staging can ever exist for a written play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic literature, what is 'exposition within action' (or integrated exposition)?",
+    "o": [
+      "Weaving backstory and essential context naturally into active scenes, conflicts, and character exchanges rather than dumping it in a static opening speech",
+      "Printing the entire plot summary on the front cover of the script",
+      "Stopping all movement on stage while a character reads a dictionary",
+      "Repeating the first scene word for word at the end of every act"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'catharsis' in non-Aristotelian or modern political theatre discussions?",
+    "o": [
+      "A contested concept—sometimes criticized when emotional release substitutes for social action, or reinterpreted as collective insight, clarity, or emotional resonance",
+      "A stage cue used to lower the proscenium chandelier",
+      "A legal copyright registration number for published plays",
+      "A character's costume change behind a screen"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'dialogue' function beyond simply exchanging information in a well-written play?",
+    "o": [
+      "It reveals character attitude, power shifts, subtext, tactic, and conflict while advancing dramatic action",
+      "It fills empty pages without affecting relationships or stakes",
+      "It replaces every stage direction and physical action in the play",
+      "It remains identical regardless of who speaks or what they want"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic criticism, what does 'intertextuality' examine?",
+    "o": [
+      "How a play echoes, reworks, parodies, or converses with earlier myths, texts, traditions, or cultural works",
+      "The physical spacing between lines of text on a printed page",
+      "The electrical wiring connecting stage lights to a dimmer rack",
+      "The ticket price difference between balcony and stall seats"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'tragic hero' in classical dramatic criticism?",
+    "o": [
+      "A figure of high stature or moral weight whose noble qualities, choices, or errors of judgment lead to serious reversal and suffering",
+      "A character who never faces any obstacle or consequence",
+      "A comic servant who delivers punchlines at the end of a farce",
+      "A backstage prompter who cues actors from the wings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'dramatic tension' depend on during a scene?",
+    "o": [
+      "Uncertain outcomes, competing goals, stakes, obstacles, anticipation, and timing that keep the audience invested in what happens next",
+      "Eliminating all stakes so nothing can go wrong for any character",
+      "Speaking every line at maximum volume from start to finish",
+      "Closing the stage curtain every thirty seconds"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In play analysis, how does 'setting' contribute to meaning beyond physical location?",
+    "o": [
+      "It shapes social class, cultural norms, historical period, mood, and constraints or opportunities for character action",
+      "It serves only as an empty background with no link to theme or conflict",
+      "It determines the exact word count of each character's speeches",
+      "It replaces the need for plot or conflict"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'dramatic structure' in literary analysis?",
+    "o": [
+      "The organizing framework—such as linear arc, episodic sequence, circular pattern, or montage—through which scenes, conflicts, and revelations are arranged",
+      "The steel or wooden beams supporting a theatre roof",
+      "The alphabetical list of actors printed in a program",
+      "The sound level of applause at the end of a show"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why does 'criticism' in dramatic literature value clear textual evidence alongside interpretation?",
+    "o": [
+      "Because grounding claims in specific lines, imagery, structure, and dramatic context makes an interpretation persuasive, testable, and rigorous rather than arbitrary",
+      "Because dramatic criticism forbids readers from forming personal insights",
+      "Because counting random words proves whether a play is moral",
+      "Because stage directions are the only valid part of a script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'theory' and 'criticism' relate in dramatic studies?",
+    "o": [
+      "Theory provides conceptual frameworks and analytical lenses for understanding drama and performance, while criticism applies close reading and judgment to specific texts and productions",
+      "Theory is only for engineers, while criticism is only for ticket sellers",
+      "Theory means ignoring texts, while criticism means writing scripts",
+      "They are unrelated subjects taught in separate faculties with no overlap"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic literature, what is 'sublimation' or 'displacement' when used as an analytical concept in character study?",
+    "o": [
+      "Channeling an unacceptable or risky impulse into a socially acceptable activity, or redirecting emotion from its original source onto a safer target or situation",
+      "Lowering a painted canvas drop from the flies to the stage floor",
+      "Changing a character's costume between two acts of a comedy",
+      "Reading a script aloud before casting auditions begin"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'dramaturgical analysis' when preparing a play text for study or staging?",
+    "o": [
+      "Examining given circumstances, character beats, unit objectives, obstacles, world of the play, and thematic spine across the script",
+      "Measuring the exact floor area of an auditorium in square meters",
+      "Printing admission tickets with serial numbers",
+      "Tuning acoustic guitars backstage before a show"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'tragic irony' differ from general 'dramatic irony' in tragedy?",
+    "o": [
+      "Tragic irony occurs when a character's words or actions carry a grim double meaning pointing toward ruin or catastrophe that the character does not foresee",
+      "Tragic irony happens only when a character tells a lighthearted joke to the audience",
+      "Tragic irony requires the play to end in a wedding celebration",
+      "There is no link between tragic irony and impending misfortune"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic literature, what is a 'scene' as a structural unit within an act?",
+    "o": [
+      "A continuous dramatic unit typically defined by shifts in time, place, or character entrance/exit that advances a specific beat or conflict",
+      "A printed photograph of the cast standing on stage",
+      "The total budget spent on lighting equipment for a show",
+      "A musical interlude played outside the theatre building"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'cultural materialism' in dramatic criticism?",
+    "o": [
+      "A critical approach that investigates how material conditions, institutions, class power, and historical struggles shape both cultural production and how texts are read or staged",
+      "A study of how fast wooden props rot in humid weather",
+      "A rule limiting plays to physical props made of metal",
+      "A method of ignoring history and politics in theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'given circumstances' (Stanislavskian / script analysis) vital when reading dramatic literature?",
+    "o": [
+      "It anchors characters and actions in concrete facts established by the play—such as time, place, social context, prior events, and relationships—making choices grounded and coherent",
+      "It allows actors to ignore the play's plot and invent unrelated stories",
+      "It replaces dialogue with silent mime in every scene",
+      "It fixes ticket prices across all regional theatres"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'didacticism' in dramatic writing and criticism?",
+    "o": [
+      "Writing designed primarily to instruct, moralize, or teach a lesson, which critics assess based on whether it integrates artistically or turns heavy-handed",
+      "Removing all ideas and moral questions from a dramatic text",
+      "Staging plays exclusively inside university lecture halls",
+      "Using rhyming couplets in every comic exchange"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dramatic theory, what is 'choric commentary' when adapted into modern or African plays?",
+    "o": [
+      "Using a group voice, narrator, ensemble, or song/movement unit to reflect on action, question characters, or connect stage events to broader social truths",
+      "Turning off all microphones during a dramatic climax",
+      "Asking the audience to write the second act on index cards",
+      "Closing the auditorium doors before latecomers arrive"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes a 'critical review' from a 'plot synopsis' of a dramatic work?",
+    "o": [
+      "A plot synopsis recounts what happens in sequence, whereas a critical review analyzes how the work is constructed, interprets its meaning, and evaluates its artistic effectiveness",
+      "A plot synopsis is longer than a critical review in every case",
+      "A critical review never mentions characters, themes, or dramatic form",
+      "A plot synopsis requires formal academic footnotes while a review forbids them"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why does studying dramatic literature alongside theory and criticism strengthen a theatre practitioner?",
+    "o": [
+      "It sharpens close reading of subtext, structure, and world-building while giving clear conceptual tools to interpret, critique, and stage plays intentionally",
+      "It removes the need for rehearsal, acting, or stagecraft",
+      "It restricts directors to copying one fixed interpretation forever",
+      "It replaces practical theatre work with memorizing definitions alone"
+    ],
+    "a": 0
+  }
+]

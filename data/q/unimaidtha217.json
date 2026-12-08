@@ -1,0 +1,1082 @@
+[
+  {
+    "q": "In video production, the term 'frame' refers to:",
+    "o": [
+      "A single still image in a sequence of moving images",
+      "The physical border around a television screen",
+      "The script used during production",
+      "The lighting equipment on set"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The standard frame rate for traditional cinematic film is:",
+    "o": [
+      "24 frames per second (fps)",
+      "12 frames per second (fps)",
+      "60 frames per second (fps)",
+      "100 frames per second (fps)"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes a 'shot' in video production?",
+    "o": [
+      "A continuous recording of action from the moment the camera starts to when it stops",
+      "A single frame of video",
+      "The final edited sequence of a film",
+      "The script for a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'close-up' shot is used primarily to:",
+    "o": [
+      "Show the subject's face or a detail in great prominence, emphasising emotion or significance",
+      "Establish the geographical location of the scene",
+      "Show the entire body of the subject in the environment",
+      "Capture a wide landscape view"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'establishing shot' in video production is typically used to:",
+    "o": [
+      "Show the location and context of a scene before moving to closer shots",
+      "Show a character's emotional reaction",
+      "Provide a detailed close-up of an object",
+      "End the film with a final image"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'wide shot' (or long shot) is best described as:",
+    "o": [
+      "A shot that captures the subject along with a significant portion of the surrounding environment",
+      "A shot that focuses only on the subject's eyes",
+      "A shot taken from directly above the subject",
+      "A shot that is out of focus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'camera angle' refers to:",
+    "o": [
+      "The position and height of the camera relative to the subject",
+      "The lens used on the camera",
+      "The speed at which the camera moves",
+      "The colour temperature of the lighting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'low angle' shot typically:",
+    "o": [
+      "Makes the subject appear powerful, dominant or imposing",
+      "Makes the subject appear weak and vulnerable",
+      "Shows the scene from directly above",
+      "Is used only for landscape shots"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'high angle' shot typically:",
+    "o": [
+      "Makes the subject appear smaller, weaker or more vulnerable",
+      "Makes the subject appear powerful and dominant",
+      "Is taken from ground level looking up",
+      "Is used only for close-ups"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'Dutch angle' (canted angle) in video production is characterized by:",
+    "o": [
+      "The camera being tilted so the horizon line is not level, creating unease or disorientation",
+      "The camera being placed at ground level",
+      "The camera being directly overhead",
+      "The camera being perfectly level with the horizon"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'pan' camera movement involves:",
+    "o": [
+      "Rotating the camera horizontally from a fixed position",
+      "Moving the camera vertically up or down",
+      "Moving the entire camera toward or away from the subject",
+      "Rotating the camera around its lens axis"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'tilt' camera movement involves:",
+    "o": [
+      "Rotating the camera vertically up or down from a fixed position",
+      "Rotating the camera horizontally",
+      "Moving the camera toward or away from the subject",
+      "Zooming in with the lens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'dolly' shot involves:",
+    "o": [
+      "Moving the entire camera toward or away from the subject, often on a wheeled platform",
+      "Rotating the camera horizontally",
+      "Rotating the camera vertically",
+      "Changing the focal length of the lens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'zoom' shot differs from a dolly shot because zooming:",
+    "o": [
+      "Changes the focal length of the lens without moving the camera",
+      "Moves the camera physically through space",
+      "Rotates the camera on its axis",
+      "Requires a crane or jib"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'tracking shot' refers to:",
+    "o": [
+      "A shot where the camera follows a moving subject through space",
+      "A shot taken from a stationary tripod",
+      "A shot that zooms in on a static subject",
+      "A shot with no camera movement at all"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'handheld' camera work?",
+    "o": [
+      "The camera is held by the operator without a tripod, often producing a shaky, documentary-like feel",
+      "The camera is mounted on a tripod for stability",
+      "The camera is fixed to a crane for aerial shots",
+      "The camera is operated by remote control"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'rule of thirds' in video composition suggests that:",
+    "o": [
+      "The frame should be divided into a 3x3 grid, with key elements placed along the lines or at their intersections",
+      "The camera should always be positioned at exactly one-third of the subject's height",
+      "Only one-third of the frame should be in focus",
+      "The video should be exactly one-third of an hour long"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'headroom' refers to:",
+    "o": [
+      "The space between the top of the subject's head and the top edge of the frame",
+      "The amount of storage space on a camera's memory card",
+      "The number of crew members needed for a shoot",
+      "The time allocated for the production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'lead room' (or 'looking room') in composition means:",
+    "o": [
+      "Leaving space in the direction the subject is looking or moving",
+      "Leaving space behind the subject",
+      "Leaving space above the subject's head",
+      "Leaving space below the subject's feet"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'depth of field'?",
+    "o": [
+      "The range of distance within a scene that appears acceptably sharp in the image",
+      "The physical depth of the camera body",
+      "The distance between the camera and the subject",
+      "The time required to set up a shot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'shallow depth of field' is used to:",
+    "o": [
+      "Keep the subject sharp while the background is blurred, isolating the subject",
+      "Keep everything in the frame equally sharp",
+      "Make the entire image appear blurry",
+      "Increase the frame rate of the video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'exposure' refers to:",
+    "o": [
+      "The amount of light that reaches the camera's sensor, affecting the brightness of the image",
+      "The length of time the camera is left on",
+      "The number of times a scene is shot",
+      "The process of editing the footage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The three main factors controlling exposure are:",
+    "o": [
+      "Aperture, shutter speed and ISO",
+      "Zoom, focus and pan",
+      "Lighting, sound and editing",
+      "Tripod, dolly and crane"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'aperture' controls:",
+    "o": [
+      "The size of the lens opening, affecting the amount of light and depth of field",
+      "The speed of the camera's movement",
+      "The colour temperature of the scene",
+      "The audio levels of a recording"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'ISO' in video production refers to:",
+    "o": [
+      "The camera sensor's sensitivity to light",
+      "The international standards organisation for film",
+      "The lens's focal length",
+      "The frame rate of the video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'shutter speed' in video production affects:",
+    "o": [
+      "The amount of time the camera sensor is exposed to light and the rendering of motion",
+      "The size of the lens opening",
+      "The camera's sensitivity to light",
+      "The colour balance of the image"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'white balance' in video production refers to:",
+    "o": [
+      "Adjusting the camera so that white objects appear white under different lighting conditions",
+      "Balancing the camera on a tripod",
+      "Setting the correct audio levels",
+      "Choosing the right frame rate"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The '180-degree rule' in video production ensures that:",
+    "o": [
+      "The camera stays on one side of an imaginary line between two characters to maintain consistent screen direction",
+      "The camera rotates 180 degrees during a shot",
+      "The frame is divided into two equal halves",
+      "The shot lasts exactly 180 seconds"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The '30-degree rule' in video editing recommends:",
+    "o": [
+      "Changing the camera angle by at least 30 degrees between consecutive shots to avoid jarring jump cuts",
+      "Rotating the camera 30 degrees per second",
+      "Using a 30-degree tilt for all shots",
+      "Keeping the camera at a 30-degree angle to the subject"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'jump cut' in video editing is:",
+    "o": [
+      "An abrupt transition between two shots of the same subject from slightly different angles or times",
+      "A cut that jumps to a different scene entirely",
+      "A cut accompanied by a sound effect",
+      "A cut that occurs at the end of the film"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'cut' in video editing refers to:",
+    "o": [
+      "An instantaneous transition from one shot to another",
+      "A gradual fade between shots",
+      "A wipe from one image to another",
+      "The removal of audio from a clip"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'dissolve' transition in video editing involves:",
+    "o": [
+      "Gradually fading out one shot while fading in another, briefly overlapping the two",
+      "An instantaneous cut between shots",
+      "A wipe moving across the screen",
+      "The screen going completely black"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'fade' transition in video production typically:",
+    "o": [
+      "Gradually darkens or brightens the image, often used to begin or end a scene or film",
+      "Instantly switches between shots",
+      "Wipes across the screen from one side",
+      "Zooms in on the subject"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'montage' in video production refers to:",
+    "o": [
+      "A sequence of short shots edited together to condense time, convey information or create meaning",
+      "A single continuous shot with no cuts",
+      "A type of lighting setup",
+      "The final title sequence of a film"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'Kuleshov effect' demonstrates that:",
+    "o": [
+      "The meaning of a shot is shaped by the shots that precede and follow it",
+      "The camera should always be placed at eye level",
+      "Audio is more important than visual content",
+      "Colour grading is essential to storytelling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'B-roll' refers to:",
+    "o": [
+      "Supplementary footage used to illustrate or enhance the main action or interview",
+      "The primary footage of the main action",
+      "The final edited version of a film",
+      "The audio track of a production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'storyboard' in video production is:",
+    "o": [
+      "A visual sequence of drawings or images that outlines the shots and action of a production",
+      "The script for a video production",
+      "A list of equipment needed for the shoot",
+      "The final edited film"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'shot list' in video production is:",
+    "o": [
+      "A document listing all the shots required for a scene or production",
+      "The schedule of the production crew",
+      "The budget for the production",
+      "A list of actors in the production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'pre-production' in video production refers to:",
+    "o": [
+      "All planning and preparation activities before filming begins",
+      "The filming of the video",
+      "The editing of the video",
+      "The distribution of the video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'post-production' in video production refers to:",
+    "o": [
+      "All activities after filming, including editing, colour grading, sound mixing and visual effects",
+      "The planning phase before filming",
+      "The filming itself",
+      "The distribution of the final video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key responsibility of the 'director' in video production?",
+    "o": [
+      "Interpreting the script and guiding the creative vision of the production",
+      "Operating the camera only",
+      "Managing the production budget",
+      "Editing the final footage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'director of photography' (cinematographer) is responsible for:",
+    "o": [
+      "The visual look of the production, including lighting, camera work and composition",
+      "Writing the script",
+      "Managing the actors' schedules",
+      "Editing the final footage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'gaffer' in a video production crew is responsible for:",
+    "o": [
+      "The lighting setup and electrical equipment on set",
+      "The sound recording",
+      "The camera operation",
+      "The editing of the footage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'sound recordist' in video production is responsible for:",
+    "o": [
+      "Capturing high-quality audio during filming",
+      "Operating the camera",
+      "Designing the set",
+      "Editing the video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of the 'editor' in video production?",
+    "o": [
+      "Assembling the recorded footage into a coherent final product through cuts, transitions and effects",
+      "Operating the camera on set",
+      "Designing the costumes",
+      "Writing the script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'continuity' refers to:",
+    "o": [
+      "Maintaining consistency in props, costumes, lighting and action between shots",
+      "The continuous operation of the camera without stopping",
+      "The length of the final video",
+      "The number of takes for a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'take' in video production is:",
+    "o": [
+      "A single continuous recording of a scene or shot from camera start to stop",
+      "The final edited version of the film",
+      "The script used by the actors",
+      "The lighting setup for a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'clapperboard' is used in video production to:",
+    "o": [
+      "Mark the beginning of a take and provide a reference point for synchronising audio and video",
+      "Clap to congratulate the cast after a take",
+      "Measure the distance between the camera and subject",
+      "Test the colour balance of the camera"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'mise-en-scène' refers to:",
+    "o": [
+      "The arrangement of all elements within the frame, including setting, props, actors, lighting and composition",
+      "The editing style of the film",
+      "The sound design of a scene",
+      "The camera movement in a shot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of a 'lighting technique' used in video production?",
+    "o": [
+      "Three-point lighting",
+      "The rule of thirds",
+      "The 180-degree rule",
+      "The Kuleshov effect"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Three-point lighting typically consists of:",
+    "o": [
+      "Key light, fill light and back light",
+      "Red, green and blue lights",
+      "Front light, side light and top light",
+      "Natural light, artificial light and reflected light"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'key light' in three-point lighting is:",
+    "o": [
+      "The main, brightest light that illuminates the subject and creates the primary shadow pattern",
+      "The light that fills in shadows",
+      "The light that separates the subject from the background",
+      "The background light"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'fill light' in three-point lighting is used to:",
+    "o": [
+      "Soften and fill in shadows created by the key light",
+      "Provide the main illumination on the subject",
+      "Create a rim of light around the subject",
+      "Light the background set"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'back light' in three-point lighting is used to:",
+    "o": [
+      "Separate the subject from the background by creating a rim of light around them",
+      "Provide the main illumination on the subject",
+      "Fill in shadows on the subject's face",
+      "Light the scene from below"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'colour temperature' in video production refers to:",
+    "o": [
+      "The warmness or coolness of light, measured in Kelvin",
+      "The saturation of colours in the image",
+      "The brightness of the lighting",
+      "The contrast between light and dark areas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'colour grading' in post-production?",
+    "o": [
+      "Adjusting and enhancing the colours and tones of the footage to achieve a desired look or mood",
+      "Recording the audio for the production",
+      "Writing the script for the video",
+      "Selecting the camera angles for a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, the 'aspect ratio' refers to:",
+    "o": [
+      "The proportional relationship between the width and height of the image frame",
+      "The number of frames per second",
+      "The focal length of the lens",
+      "The amount of light in a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The standard aspect ratio for most modern television and video content is:",
+    "o": [
+      "16:9",
+      "4:3",
+      "1:1",
+      "21:9"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'resolution' in video production refers to:",
+    "o": [
+      "The number of pixels that make up the image, determining its sharpness and detail",
+      "The duration of the video",
+      "The frame rate of the video",
+      "The colour depth of the video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a common video resolution standard?",
+    "o": [
+      "1920 x 1080 (Full HD)",
+      "100 x 100",
+      "5000 x 5000",
+      "24 x 36"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'codec' in video production refers to:",
+    "o": [
+      "A technology for compressing and decompressing video and audio data",
+      "A type of camera lens",
+      "A lighting fixture",
+      "A microphone used for recording"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'bitrate' in video production refers to:",
+    "o": [
+      "The amount of data processed per unit of time, affecting video quality and file size",
+      "The speed of the camera's shutter",
+      "The number of frames per second",
+      "The resolution of the video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'three-act structure' commonly used in video and film storytelling includes:",
+    "o": [
+      "Setup, confrontation and resolution",
+      "Beginning, middle and end titles",
+      "Introduction, climax and credits",
+      "Prologue, main story and epilogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'non-linear editing' (NLE) refers to:",
+    "o": [
+      "A digital editing method that allows footage to be accessed and arranged in any order without physical cutting",
+      "Editing a film in the order it was shot",
+      "A linear narrative structure",
+      "A style of editing that avoids all transitions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of non-linear editing software?",
+    "o": [
+      "Adobe Premiere Pro",
+      "A film splicer",
+      "A camera tripod",
+      "A lighting console"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'render' in video editing refers to:",
+    "o": [
+      "The process of combining all editing effects and clips into a final output file",
+      "The process of recording audio on set",
+      "The process of lighting a scene",
+      "The process of writing the script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'green screen' (chroma key) is used in video production to:",
+    "o": [
+      "Replace the background behind a subject with another image or video",
+      "Improve the audio quality of a recording",
+      "Light the scene with green light",
+      "Stabilise the camera during movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'visual effects' (VFX) in video production refers to:",
+    "o": [
+      "Images or effects created or manipulated digitally after filming",
+      "The physical set design on location",
+      "The lighting setup for a scene",
+      "The camera movement during a shot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'sound design' in video production?",
+    "o": [
+      "The creation and manipulation of the audio elements of a production, including dialogue, effects and music",
+      "The design of the camera equipment",
+      "The visual composition of a shot",
+      "The lighting arrangement for a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'diegetic sound' in video production refers to:",
+    "o": [
+      "Sound that originates from within the world of the story, such as dialogue or a radio playing in a scene",
+      "Sound added in post-production that does not exist in the story world",
+      "The musical score of a film",
+      "Sound recorded off-camera by the crew"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'non-diegetic sound' refers to:",
+    "o": [
+      "Sound that does not originate from the story world, such as a musical score or narration",
+      "Sound produced by characters within the scene",
+      "Sound recorded on location",
+      "Sound that is not audible to the audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'voice-over' technique in video production involves:",
+    "o": [
+      "A narrator's voice heard over the visuals, providing commentary or narration",
+      "An actor speaking loudly on set",
+      "The sound of a character's thoughts spoken by another actor",
+      "A microphone placed far from the subject"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'foley' in video production refers to:",
+    "o": [
+      "The reproduction of everyday sound effects added in post-production to enhance audio quality",
+      "The recording of dialogue on set",
+      "The composition of the musical score",
+      "The mixing of all audio tracks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'ambient sound' in video production?",
+    "o": [
+      "Background sound that establishes the atmosphere and location of a scene",
+      "The main dialogue of the characters",
+      "The musical score of the production",
+      "Sound effects created by Foley artists"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, the term 'room tone' refers to:",
+    "o": [
+      "The ambient sound of a location recorded to fill gaps and maintain audio consistency",
+      "The tone of voice used by actors",
+      "The colour temperature of the lighting",
+      "The tone of the musical score"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'final cut' in video production refers to:",
+    "o": [
+      "The last version of the edited film approved for distribution",
+      "The first rough assembly of footage",
+      "The removal of a scene from the script",
+      "The physical cutting of film negatives"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'rough cut' in video editing refers to:",
+    "o": [
+      "An early assembly of the footage to establish the basic structure and story",
+      "The final polished version of the film",
+      "The footage that is discarded",
+      "The audio mix of the production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'call sheet' in video production is:",
+    "o": [
+      "A document detailing the schedule, locations and crew requirements for a day's shoot",
+      "A list of phone calls made during production",
+      "The script for the production",
+      "The budget for the production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'location scouting' in video production refers to:",
+    "o": [
+      "Searching for and selecting suitable places to film",
+      "Hiring actors for the production",
+      "Designing the costumes for the production",
+      "Editing the final footage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'production schedule' in video production is:",
+    "o": [
+      "A timeline detailing when each part of the production will be completed",
+      "The budget for the production",
+      "The list of actors in the production",
+      "The script for the production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of the 'producer' in video production?",
+    "o": [
+      "Overseeing the logistical, financial and organisational aspects of the production",
+      "Operating the camera on set",
+      "Writing the script",
+      "Editing the final footage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'above-the-line' costs in video production refers to:",
+    "o": [
+      "Costs for creative talent such as writers, directors and actors",
+      "Costs for equipment and crew",
+      "Costs for catering and transport",
+      "Costs for post-production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'below-the-line' costs in video production refers to:",
+    "o": [
+      "Technical and production costs such as crew, equipment, locations and logistics",
+      "Costs for the director and lead actors",
+      "Costs for script development",
+      "Costs for film distribution"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'product placement' in video production refers to:",
+    "o": [
+      "The inclusion of branded products in a production in exchange for payment or promotional value",
+      "The placement of products in a store for sale",
+      "The arrangement of props on a set",
+      "The distribution of the final video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'documentary' as a video production genre?",
+    "o": [
+      "A non-fiction production that documents reality, often with a particular perspective or argument",
+      "A fictional narrative film",
+      "A music video",
+      "A television commercial"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'cinema verité' in documentary video production refers to:",
+    "o": [
+      "A style emphasising spontaneous, unscripted observation of real life",
+      "A style using elaborate special effects",
+      "A style focused on fictional storytelling",
+      "A style using only animated content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'mockumentary' refers to:",
+    "o": [
+      "A fictional production presented in the style of a documentary",
+      "A documentary about mock trials",
+      "A documentary filmed in a mock-up set",
+      "A documentary that has been edited for television"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, the 'auteur theory' suggests that:",
+    "o": [
+      "The director is the primary creative author of a film, imprinting a distinctive vision",
+      "The producer has final creative control",
+      "The editor is the most important creative figure",
+      "The actors are the primary creative force"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'genre' in video production?",
+    "o": [
+      "A category of production sharing conventions, themes and stylistic features, such as horror, comedy or documentary",
+      "The length of the video",
+      "The budget of the production",
+      "The nationality of the director"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'storytelling' in video production involves:",
+    "o": [
+      "Structuring visual and audio elements to convey a narrative with characters, conflict and resolution",
+      "Only the scriptwriting phase",
+      "Only the editing phase",
+      "Only the cinematography phase"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'continuity editing' aims to:",
+    "o": [
+      "Maintain a smooth, logical flow of action and space across shots",
+      "Create jarring, disorienting effects",
+      "Eliminate all transitions between shots",
+      "Use only long takes with no cuts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'cross-cutting' (parallel editing) in video editing involves:",
+    "o": [
+      "Alternating between two or more scenes occurring simultaneously in different locations",
+      "Cutting a single scene into many short shots",
+      "Fading between two shots",
+      "Removing all dialogue from a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'three-point lighting' setup is designed to:",
+    "o": [
+      "Create a balanced, dimensional illumination of the subject",
+      "Light the background only",
+      "Create a completely flat, shadowless image",
+      "Produce only silhouettes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'practical lighting' refers to:",
+    "o": [
+      "Light sources that are visible within the scene, such as lamps or candles",
+      "Lighting equipment brought in by the crew",
+      "The natural light of the sun",
+      "The lighting used only in post-production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'golden hour' in video production refers to:",
+    "o": [
+      "The period shortly after sunrise or before sunset when natural light is warm and soft",
+      "The hour when production costs are highest",
+      "The final hour of editing",
+      "The time allocated for the final shoot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'Golden Ratio' in video composition is:",
+    "o": [
+      "A mathematical proportion (approximately 1.618) used to create aesthetically pleasing compositions",
+      "A ratio for setting camera exposure",
+      "The ratio of dialogue to action in a film",
+      "The ratio of budget to revenue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'point of view' (POV) shot?",
+    "o": [
+      "A shot that shows what a character is seeing from their perspective",
+      "A shot taken from directly above the subject",
+      "A shot that captures a wide landscape",
+      "A shot taken with a stationary camera"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'over-the-shoulder' shot is commonly used to:",
+    "o": [
+      "Show a conversation between two characters by framing one character's shoulder in the foreground",
+      "Show a wide establishing view of the location",
+      "Capture a subject's feet",
+      "Film a subject from directly above"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'screen direction' refers to:",
+    "o": [
+      "The direction in which a subject moves or looks across the frame, which should remain consistent for continuity",
+      "The direction the camera faces during a shoot",
+      "The orientation of the screen in a cinema",
+      "The direction of the lighting setup"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'eyeline match' in video editing ensures that:",
+    "o": [
+      "A character's gaze in one shot matches what they are looking at in the next shot",
+      "All actors look directly at the camera",
+      "The camera stays at eye level",
+      "The lighting matches between shots"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a common video file format?",
+    "o": [
+      "MP4",
+      "DOCX",
+      "JPG",
+      "PDF"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'media management' in video production refers to:",
+    "o": [
+      "Organising, storing and backing up footage and project files",
+      "Managing social media accounts for the production",
+      "Hiring actors and crew",
+      "Writing the script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'distribution' in video production refers to:",
+    "o": [
+      "The process of delivering the finished video to its intended audience through various channels",
+      "The editing of the final footage",
+      "The recording of audio on set",
+      "The writing of the script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'copyright' in video production?",
+    "o": [
+      "The legal right of creators to control the use and distribution of their work",
+      "The right to copy someone else's work freely",
+      "A type of camera lens",
+      "The process of editing a video"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'royalty-free music' in video production refers to:",
+    "o": [
+      "Music that can be used without paying ongoing royalties, subject to licence terms",
+      "Music that is free of any copyright restrictions",
+      "Music performed without payment to musicians",
+      "Music that must be paid for every time it is used"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In video production, 'releases' (such as talent releases) are important because they:",
+    "o": [
+      "Obtain permission from individuals appearing in the video to use their likeness",
+      "Release the video to the public",
+      "Release the crew from their contracts",
+      "Release the camera from its tripod"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'pitch' in video production?",
+    "o": [
+      "A concise presentation of a production idea to potential funders, clients or collaborators",
+      "The tone of voice used in narration",
+      "The angle of the camera",
+      "The speed of the editing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'treatment' in video production refers to:",
+    "o": [
+      "A written document outlining the concept, style and structure of a proposed production",
+      "The medical care provided to the crew",
+      "The final edited version of the film",
+      "The lighting setup for a scene"
+    ],
+    "a": 0
+  }
+]

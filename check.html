@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Check questions</title></head>
+<body style="font-family:sans-serif;padding:16px;max-width:430px;margin:auto">
+<h2>Question file checker</h2>
+<textarea id="t" style="width:100%;height:220px" placeholder="Paste the questions here"></textarea>
+<button id="b" style="width:100%;padding:14px;margin-top:8px;font-size:16px">Check</button>
+<p id="r" style="font-weight:bold;white-space:pre-wrap"></p>
+<script>
+document.getElementById("b").onclick=function(){
+ var r=document.getElementById("r"),d;
+ try{d=JSON.parse(document.getElementById("t").value);}catch(e){r.style.color="#c00";r.textContent="Not valid JSON: "+e.message+"\nCheck commas, quotes and brackets near that spot.";return;}
+ if(!Array.isArray(d)||!d.length){r.style.color="#c00";r.textContent="It must be a list [ ... ] with at least one question.";return;}
+ var pos=[0,0,0,0];
+ for(var i=0;i<d.length;i++){var q=d[i],n="Question "+(i+1)+": ";
+  if(!q||typeof q.q!=="string"||!q.q.trim()){r.style.color="#c00";r.textContent=n+"missing the question text (q).";return;}
+  if(!Array.isArray(q.o)||q.o.length!==4||q.o.some(function(x){return typeof x!=="string"||!x.trim();})){r.style.color="#c00";r.textContent=n+"needs exactly 4 options (o).";return;}
+  if(!Number.isInteger(q.a)||q.a<0||q.a>3){r.style.color="#c00";r.textContent=n+"answer (a) must be 0, 1, 2 or 3.";return;}
+  pos[q.a]++;}
+ r.style.color="#1b7f3b";
+ r.textContent="OK: "+d.length+" questions.\nCorrect answers by position: first "+pos[0]+", second "+pos[1]+", third "+pos[2]+", fourth "+pos[3]+".";
+};
+</script></body></html>

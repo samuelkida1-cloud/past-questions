@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "In playwriting, the term 'dramatic action' refers to:",
+    "o": [
+      "The physical movements of actors on stage",
+      "The sequence of events and conflicts that drive the play forward toward its resolution",
+      "The stage directions written in the script",
+      "The speed at which the play is performed"
+    ],
+    "a": 1
+  },
+  {
+    "q": "According to Aristotle's Poetics, which element is considered the most important in tragedy?",
+    "o": [
+      "Character",
+      "Plot (mythos)",
+      "Diction",
+      "Spectacle"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A 'play' is best defined as:",
+    "o": [
+      "A work of literature written to be acted on a stage",
+      "A narrative poem telling a story in verse",
+      "A novel adapted for reading aloud",
+      "A collection of essays about theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following correctly distinguishes 'plot' from 'story' in dramatic writing?",
+    "o": [
+      "Story is the chronological sequence of events; plot is the causally arranged structure of those events",
+      "Plot is the chronological sequence of events; story is the causally arranged structure",
+      "Plot and story are identical terms with no distinction",
+      "Plot refers only to the ending; story refers only to the beginning"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'exposition' refers to:",
+    "o": [
+      "The climactic confrontation between protagonist and antagonist",
+      "The background information the audience needs to understand the action",
+      "The final resolution of the play's conflicts",
+      "The physical setting of the play"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'inciting incident' in a play is:",
+    "o": [
+      "The event that sets the main action of the play in motion",
+      "The moment of greatest tension in the play",
+      "The opening stage direction",
+      "The final line of dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'rising action' in dramatic structure?",
+    "o": [
+      "The series of events that build tension and complicate the protagonist's situation",
+      "The moment immediately after the play begins",
+      "The resolution of all conflicts",
+      "The period of calm before the inciting incident"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'climax' of a play is best understood as:",
+    "o": [
+      "The opening scene that introduces the characters",
+      "The point of highest tension or the turning point of the action",
+      "The final curtain call",
+      "The moment when the audience enters the theatre"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In dramatic structure, 'falling action' refers to:",
+    "o": [
+      "The events that follow the climax and lead toward resolution",
+      "The build-up of tension before the climax",
+      "The initial exposition of the play",
+      "The physical lowering of the stage curtain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'denouement' of a play is:",
+    "o": [
+      "The final resolution or unravelling of the plot's complications",
+      "The moment of highest conflict",
+      "The introduction of the protagonist",
+      "The play's central theme"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Dramatic conflict' in playwriting is essential because:",
+    "o": [
+      "It provides the engine that drives the action and engages the audience",
+      "It is required by law in all theatrical productions",
+      "It eliminates the need for character development",
+      "It replaces the need for dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of 'internal conflict' in a play?",
+    "o": [
+      "A character struggling with guilt and indecision",
+      "Two characters arguing over money",
+      "A character fighting a natural disaster",
+      "A character battling an oppressive government"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of 'external conflict' in a play?",
+    "o": [
+      "A character wrestling with self-doubt",
+      "A character facing opposition from another character or society",
+      "A character's private moral dilemma",
+      "A character remembering a past trauma"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In playwriting, 'characterisation' refers to:",
+    "o": [
+      "The physical appearance of the actors",
+      "The methods the playwright uses to create and develop believable characters",
+      "The costumes worn during the performance",
+      "The number of characters in the play"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A 'protagonist' in a play is:",
+    "o": [
+      "The character who opposes the main character",
+      "The central character around whom the action revolves",
+      "The narrator of the play",
+      "The character who speaks the fewest lines"
+    ],
+    "a": 1
+  },
+  {
+    "q": "An 'antagonist' in a play is:",
+    "o": [
+      "The character or force that opposes the protagonist",
+      "The central character of the play",
+      "The playwright's spokesperson",
+      "The character who provides comic relief only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'foil' character in playwriting serves to:",
+    "o": [
+      "Provide a contrasting character whose qualities highlight those of another character",
+      "Wrap up the play's loose ends",
+      "Deliver the play's moral message directly",
+      "Replace the protagonist in the final scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Dialogue' in a play is significant primarily because it:",
+    "o": [
+      "Reveals character, advances the plot and conveys conflict",
+      "Fills the time between scene changes",
+      "Is easier to write than stage directions",
+      "Replaces the need for dramatic action"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Effective dramatic dialogue should:",
+    "o": [
+      "Sound like everyday conversation with no purpose or direction",
+      "Be appropriate to each character and serve the action of the play",
+      "Be identical for all characters regardless of background",
+      "Always be delivered in verse"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'subtext' in playwriting refers to:",
+    "o": [
+      "The stage directions printed below the dialogue",
+      "The unspoken thoughts and feelings beneath the lines of dialogue",
+      "The play's subtitle or secondary title",
+      "The notes the playwright writes for the director"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In playwriting, 'stage directions' are:",
+    "o": [
+      "The lines spoken by the actors",
+      "Instructions in the script indicating movement, setting, and technical effects",
+      "The director's notes added after the play is written",
+      "The audience's reactions during the performance"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A 'soliloquy' in a play is:",
+    "o": [
+      "A conversation between two characters",
+      "A speech delivered by a character alone on stage, revealing inner thoughts",
+      "A musical interlude between scenes",
+      "A stage direction describing the setting"
+    ],
+    "a": 1
+  },
+  {
+    "q": "An 'aside' in playwriting is:",
+    "o": [
+      "A remark made by a character intended to be heard by the audience but not by other characters on stage",
+      "A side entrance to the stage",
+      "A secondary plot line",
+      "A stage direction for the actors to move sideways"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'theme' of a play is:",
+    "o": [
+      "The physical setting of the action",
+      "The central idea, message or underlying meaning explored in the play",
+      "The sequence of events in the plot",
+      "The list of characters in the script"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes a 'one-act play'?",
+    "o": [
+      "A play performed without an interval, typically shorter and focused on a single dramatic situation",
+      "A play with only one character",
+      "A play that is performed only once",
+      "A play written in a single sentence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'full-length play' typically:",
+    "o": [
+      "Runs for approximately two to three hours and may be divided into acts and scenes",
+      "Lasts less than ten minutes",
+      "Has no interval and only one scene",
+      "Contains only monologues"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'well-made play' formula in playwriting typically involves:",
+    "o": [
+      "Loose, episodic structure with no clear resolution",
+      "Tight plotting, suspense, secrets and a climactic resolution",
+      "Improvisational performance with no script",
+      "Exclusive use of verse dialogue"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In playwriting, 'dramatic irony' occurs when:",
+    "o": [
+      "The audience knows something that the characters on stage do not know",
+      "The play has an unexpected happy ending",
+      "The actors speak in a sarcastic tone",
+      "The playwright writes under a pseudonym"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Verbal irony' in dramatic dialogue involves:",
+    "o": [
+      "A character saying something that contradicts what they actually mean",
+      "The audience knowing more than the characters",
+      "The setting contradicting the action",
+      "The play's title contradicting its content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'motivated' action in playwriting means that:",
+    "o": [
+      "The action arises logically from the character's desires, circumstances or psychology",
+      "The action is performed with great enthusiasm",
+      "The action is repeated several times",
+      "The action has no connection to the plot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'credibility' in playwriting refers to:",
+    "o": [
+      "The believability of characters, situations and events within the world of the play",
+      "The financial success of the production",
+      "The number of actors in the cast",
+      "The length of the play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'economy of dialogue' means:",
+    "o": [
+      "Using the fewest words necessary to convey character and advance the action",
+      "Writing dialogue about financial matters",
+      "Having characters speak only in short sentences",
+      "Eliminating dialogue entirely in favour of mime"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Foreshadowing' in a play involves:",
+    "o": [
+      "Planting hints or clues about events that will occur later in the action",
+      "Describing the play's setting in detail",
+      "Summarizing the plot before it begins",
+      "Introducing a character who will not reappear"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key difference between writing a play and writing a novel?",
+    "o": [
+      "A play is written primarily in dialogue for performance, while a novel uses narration and description",
+      "A play cannot contain conflict, while a novel can",
+      "A novel is always longer than a play",
+      "A play has no characters, while a novel does"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'world of the play' refers to:",
+    "o": [
+      "The physical theatre building",
+      "The internally consistent reality created by the playwright, including its rules, setting and social context",
+      "The country where the play is performed",
+      "The number of acts in the play"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In playwriting, a 'scene' is:",
+    "o": [
+      "A subdivision of an act, often marked by a change in time or location",
+      "The opening moment of the play",
+      "The final curtain call",
+      "The interval between acts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "An 'act' in a play is:",
+    "o": [
+      "A major division of the play's action, often comprising several scenes",
+      "A single line of dialogue",
+      "The physical movement of an actor",
+      "A type of stage direction"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'dramatis personae' refers to:",
+    "o": [
+      "The list of characters in a play",
+      "The actors' union",
+      "The technical crew of a production",
+      "The audience members"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'adaptation' in playwriting?",
+    "o": [
+      "The process of reworking an existing story or text into a new dramatic script",
+      "The director's interpretation of the play",
+      "The actors' memorization of their lines",
+      "The translation of a play into another language only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of Nigerian drama, which playwright is known for 'The Gods Are Not to Blame', a reworking of Sophocles' Oedipus Rex?",
+    "o": [
+      "Wole Soyinka",
+      "Ola Rotimi",
+      "Femi Osofisan",
+      "Zulu Sofola"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Zulu Sofola is significant in Nigerian playwriting as:",
+    "o": [
+      "The first woman Nigerian playwright",
+      "The founder of the Moscow Art Theatre",
+      "The inventor of the well-made play",
+      "The first Nigerian Nobel laureate"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Ola Rotimi's plays are notable for incorporating:",
+    "o": [
+      "Indigenous songs, dance and language into the dramatic structure",
+      "Only European classical conventions",
+      "Exclusive use of the English language with no indigenous elements",
+      "The complete absence of historical themes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Sam Ukala's theory of 'folkism' in playwriting advocates:",
+    "o": [
+      "Basing literary plays on indigenous history and culture and composing them according to African folktale aesthetics",
+      "Rejecting all indigenous traditions in favour of Western models",
+      "Writing plays exclusively in Pidgin English",
+      "Performing plays only in rural areas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a play by Femi Osofisan that adapts Euripides' 'The Trojan Women'?",
+    "o": [
+      "Women of Owu",
+      "The Gods Are Not to Blame",
+      "Death and the King's Horseman",
+      "The Lion and the Jewel"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Wole Soyinka's contribution to Nigerian playwriting includes:",
+    "o": [
+      "Works that blend Yoruba mythology, satire and complex dramatic structures",
+      "Exclusive use of realistic domestic comedy",
+      "The invention of the alienation effect",
+      "Rejection of all political themes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'reversal' (peripeteia) refers to:",
+    "o": [
+      "A change of fortune or situation, often from good to bad or vice versa",
+      "The actor turning to face upstage",
+      "The reversal of the play's title",
+      "The return of a character to the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Recognition' (anagnorisis) in dramatic writing is:",
+    "o": [
+      "The moment when a character gains awareness or understanding of the truth",
+      "The audience applauding at the end of the play",
+      "The director recognizing the playwright's work",
+      "The actors acknowledging each other on stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'tragic flaw' (hamartia) in playwriting refers to:",
+    "o": [
+      "A character defect or error that contributes to the protagonist's downfall",
+      "A mistake in the script's formatting",
+      "The playwright's failure to meet a deadline",
+      "A technical error during performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'comic relief' serves to:",
+    "o": [
+      "Provide a humorous break from tension, often deepening the emotional impact of serious scenes",
+      "Replace the need for tragic content",
+      "Fill time when the main plot is underdeveloped",
+      "Ensure the play has a happy ending"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'absurdist' playwriting?",
+    "o": [
+      "Tightly plotted narratives with clear resolutions",
+      "Non-linear structure, illogical dialogue and existential themes",
+      "Exclusive use of realistic domestic settings",
+      "Strict adherence to the well-made play formula"
+    ],
+    "a": 1
+  },
+  {
+    "q": "'Expressionist' playwriting is characterized by:",
+    "o": [
+      "The representation of subjective inner experience through distorted or heightened dramatic means",
+      "Accurate reproduction of external reality",
+      "Exclusive use of naturalistic dialogue",
+      "The rejection of all emotional content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'epic theatre' techniques (associated with Brecht) include:",
+    "o": [
+      "Interruptions, direct address and episodic structure that encourage critical reflection",
+      "Emotional immersion and identification with characters",
+      "The exclusive use of realistic box sets",
+      "The complete elimination of political content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Protagonist-driven' playwriting means that:",
+    "o": [
+      "The action is primarily generated by the protagonist's desires and decisions",
+      "The antagonist has no role in the play",
+      "The play has no conflict",
+      "The playwright writes only for one actor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'dramatic question' in playwriting refers to:",
+    "o": [
+      "The central uncertainty that keeps the audience engaged—what will happen and how will it end?",
+      "A question asked by the audience during the performance",
+      "The playwright's research question before writing",
+      "A line of dialogue ending with a question mark"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'unity of action' (from Aristotle) requires that:",
+    "o": [
+      "The plot should be a coherent whole with events causally connected",
+      "All actors must move in unison on stage",
+      "The play must have only one scene",
+      "The playwright must write alone without collaborators"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'unities' of classical drama traditionally include unity of:",
+    "o": [
+      "Action, time and place",
+      "Actor, director and producer",
+      "Plot, theme and spectacle",
+      "Dialogue, monologue and soliloquy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'naturalistic dialogue' in playwriting?",
+    "o": [
+      "Speech that imitates the patterns, hesitations and rhythms of everyday conversation",
+      "Speech written exclusively in verse",
+      "Speech that is always grammatically perfect",
+      "Speech that avoids all contractions and slang"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Stylized dialogue' in playwriting refers to:",
+    "o": [
+      "Heightened, non-naturalistic speech patterns that serve the play's aesthetic or thematic purposes",
+      "Dialogue written in a foreign language",
+      "Dialogue that is whispered throughout",
+      "Dialogue with no punctuation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, a 'monologue' differs from a 'soliloquy' primarily because:",
+    "o": [
+      "A monologue may be addressed to other characters present, while a soliloquy is spoken alone",
+      "A monologue is always longer than a soliloquy",
+      "A soliloquy is always comic while a monologue is tragic",
+      "There is no difference between the two terms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Cross-cutting' in playwriting (or scene structure) involves:",
+    "o": [
+      "Juxtaposing short scenes from different locations or time periods to suggest simultaneity or contrast",
+      "Cutting characters from the play entirely",
+      "Writing dialogue that crosses over itself",
+      "Removing the interval between acts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'obligatory scene' in playwriting refers to:",
+    "o": [
+      "A scene the audience expects and the playwright must deliver, often the confrontation the play has been building toward",
+      "A scene that is optional and can be cut",
+      "The opening scene of the play",
+      "A scene performed only for invited guests"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'theme-driven' playwriting?",
+    "o": [
+      "The playwright begins with a central idea and constructs the action to explore it",
+      "The playwright writes without any conscious idea",
+      "The play has no characters",
+      "The play is performed without a script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Character-driven' playwriting emphasizes:",
+    "o": [
+      "Plot events taking priority over character development",
+      "The psychological depth and motivations of characters as the engine of the drama",
+      "The exclusion of conflict from the play",
+      "The elimination of dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'objective' (as applied to character) refers to:",
+    "o": [
+      "What the character wants or is trying to achieve in a scene or the play overall",
+      "The director's goal for the production",
+      "The playwright's career ambition",
+      "The audience's expectation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'obstacle' in dramatic writing refers to:",
+    "o": [
+      "Something that stands in the way of a character achieving their objective",
+      "A physical prop placed on stage",
+      "The playwright's writer's block",
+      "A stage direction for actors to move slowly"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Tactic' in character-driven playwriting refers to:",
+    "o": [
+      "The method a character uses to try to overcome an obstacle and achieve their objective",
+      "The director's strategy for rehearsals",
+      "The playwright's plan for the play's marketing",
+      "The actor's approach to memorizing lines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'beats' refer to:",
+    "o": [
+      "The smallest units of dramatic action, marked by shifts in objective or tactic",
+      "The rhythmic sounds in the play's music",
+      "The number of lines each actor speaks",
+      "The pauses between scenes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the 'playwright's voice'?",
+    "o": [
+      "The distinctive style, concerns and perspective evident across a playwright's body of work",
+      "The volume at which the playwright speaks",
+      "The playwright's ability to sing",
+      "The number of plays the playwright has written"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of Nigerian playwriting, 'total theatre' refers to:",
+    "o": [
+      "A performance style integrating drama, music, dance, spectacle and audience participation",
+      "The complete elimination of music from theatre",
+      "A play written entirely in verse",
+      "A production with no director"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Hubert Ogunde's contribution to Nigerian playwriting and theatre includes:",
+    "o": [
+      "Pioneering popular travelling theatre that combined music, dance and drama",
+      "Writing exclusively in the style of Shakespeare",
+      "Founding the Theatre of the Absurd in Nigeria",
+      "Rejecting all indigenous performance traditions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'Onitsha market literature' tradition in Nigerian drama is significant because it:",
+    "o": [
+      "Produced popular, accessible plays addressing themes of love, morality and domestic life",
+      "Was exclusively performed in universities",
+      "Rejected all commercial considerations",
+      "Was written only in Yoruba"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'dramatic economy' means:",
+    "o": [
+      "Including only what is essential to character, plot and theme, avoiding unnecessary material",
+      "Writing plays with minimal budgets",
+      "Using only one actor in the play",
+      "Having no set or costumes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'rewrite' in playwriting practice refers to:",
+    "o": [
+      "The process of revising and refining the script based on readings, feedback and dramaturgical analysis",
+      "Writing the play a second time from memory",
+      "Translating the play into another language",
+      "Copying another playwright's work"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'staged reading' in play development is:",
+    "o": [
+      "A performance where actors read the script aloud, often without full staging, to test the play",
+      "The final performance of a fully produced play",
+      "A reading of the play by the audience",
+      "The playwright reading the play silently"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Dramaturgy' in relation to playwriting involves:",
+    "o": [
+      "The study and analysis of dramatic structure, text and production context",
+      "The construction of stage sets",
+      "The management of the box office",
+      "The design of costumes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, a 'pitch' refers to:",
+    "o": [
+      "A concise summary of the play's concept, characters and dramatic appeal presented to producers or theatres",
+      "The tone of voice used by actors",
+      "The speed of the play's dialogue",
+      "The physical throwing of a prop on stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key consideration when writing for a specific audience?",
+    "o": [
+      "Understanding the audience's expectations, values and cultural context to communicate effectively",
+      "Ignoring the audience entirely",
+      "Writing only for the playwright's personal satisfaction",
+      "Assuming all audiences are identical"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'universality' refers to:",
+    "o": [
+      "Themes and emotions that resonate across cultures and time periods, connecting with diverse audiences",
+      "The use of a universal language like Esperanto",
+      "Setting the play in outer space",
+      "Having a cast of characters from every country"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'spine' of a play (as used in dramatic analysis) refers to:",
+    "o": [
+      "The central action or through-line that unifies the play's events and characters",
+      "The physical structure of the stage",
+      "The play's running time",
+      "The binding of the script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'dramatic premise' in playwriting is:",
+    "o": [
+      "The foundational proposition or idea upon which the play's action is built",
+      "The theatre where the play is performed",
+      "The playwright's advance payment",
+      "The first line of dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'setting' includes:",
+    "o": [
+      "The time, place and social environment in which the play's action occurs",
+      "Only the physical set design",
+      "The actors' positions on stage",
+      "The playwright's desk"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'research' in playwriting?",
+    "o": [
+      "Gathering information about the play's subject, period or context to ensure authenticity and depth",
+      "Reading only other plays in the same genre",
+      "Avoiding all background information to preserve spontaneity",
+      "Interviewing only the actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Formatting' a play script correctly is important because:",
+    "o": [
+      "It enables directors, actors and designers to read and interpret the script efficiently",
+      "It guarantees the play will be successful",
+      "It replaces the need for stage directions",
+      "It is required by law"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In a standard play script format, character names are typically:",
+    "o": [
+      "Placed in the centre or left margin above their dialogue",
+      "Written in the stage directions only",
+      "Listed only at the end of the play",
+      "Embedded within the dialogue of other characters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'parenthetical' in a play script refers to:",
+    "o": [
+      "A brief direction indicating how a line should be delivered or an action performed",
+      "The title of the play",
+      "The list of characters",
+      "The playwright's biography"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Simultaneous action' in playwriting refers to:",
+    "o": [
+      "Events occurring at the same time in different locations, sometimes staged on different areas of the stage",
+      "Actors speaking at the same time",
+      "Two plays performed on the same night",
+      "The playwright writing two plays at once"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, a 'tableau' is:",
+    "o": [
+      "A frozen stage picture created by actors at a key moment",
+      "A type of table used in rehearsal",
+      "The play's programme notes",
+      "A scene performed on a table"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Chorus' in dramatic writing traditionally serves to:",
+    "o": [
+      "Comment on the action, provide background and guide the audience's response",
+      "Replace the protagonist",
+      "Perform all the action of the play",
+      "Design the set"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In modern playwriting, the chorus is often used to:",
+    "o": [
+      "Create a collective voice that comments on or frames the action",
+      "Eliminate the need for individual characters",
+      "Replace dialogue entirely",
+      "Perform only musical numbers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Narrative theatre' in playwriting refers to:",
+    "o": [
+      "Dramatic forms that incorporate storytelling and narration alongside or instead of conventional dialogue",
+      "Theatre performed without a script",
+      "Theatre that tells no story",
+      "Theatre performed only in narrative poems"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'fourth wall' convention in realistic playwriting implies that:",
+    "o": [
+      "Characters behave as though unaware of the audience, separated by an invisible wall",
+      "Characters speak directly to the audience throughout",
+      "The play has four acts",
+      "The stage has four walls"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Breaking the fourth wall in playwriting involves:",
+    "o": [
+      "Characters acknowledging the audience's presence and addressing them directly",
+      "Constructing a physical opening in the stage wall",
+      "Removing all dialogue from the play",
+      "Having the actors sit in the audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'genre' in playwriting?",
+    "o": [
+      "The category or type of play, such as tragedy, comedy, farce or history",
+      "The playwright's nationality",
+      "The length of the play",
+      "The number of characters in the play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Tragicomedy' as a dramatic genre:",
+    "o": [
+      "Blends elements of tragedy and comedy, often exploring serious themes with humour",
+      "Is exclusively comic",
+      "Is exclusively tragic",
+      "Has no characters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Farce' as a dramatic genre is characterized by:",
+    "o": [
+      "Exaggerated situations, improbable plots and physical humour",
+      "Serious meditation on death",
+      "Strict adherence to realistic conventions",
+      "The absence of conflict"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'history play' in dramatic writing:",
+    "o": [
+      "Dramatizes historical events and figures, often exploring their contemporary relevance",
+      "Can only be written by historians",
+      "Must be entirely fictional",
+      "Has no characters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "'Protest theatre' in playwriting aims to:",
+    "o": [
+      "Challenge injustice, expose oppression and advocate for social or political change",
+      "Support the status quo",
+      "Avoid all political content",
+      "Entertain without any message"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In playwriting, 'development hell' refers to:",
+    "o": [
+      "The prolonged period when a play undergoes repeated rewrites and readings before production",
+      "A play set in hell",
+      "The final rehearsal period",
+      "The playwright's writer's block only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between playwriting and directing?",
+    "o": [
+      "The playwright creates the blueprint; the director interprets and realizes it on stage",
+      "The director writes the play",
+      "The playwright directs every production of their play",
+      "There is no relationship between the two roles"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Nigerian university theatre practice, a student playwright is typically expected to:",
+    "o": [
+      "Demonstrate competence in dramatic structure, characterisation, dialogue and thematic development",
+      "Only study foreign plays without writing",
+      "Write exclusively in English without any indigenous influence",
+      "Avoid all political or social themes"
+    ],
+    "a": 0
+  }
+] 

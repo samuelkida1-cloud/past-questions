@@ -146,4 +146,20 @@ function result(c,mode,qs,ans){
   if(!ok)d.appendChild(h("small",null,"Correct answer: "+q.o.filter(function(o){return o.ok;})[0].t));
   if(q.e)d.appendChild(h("small",null,q.e));a.appendChild(d);});}
  </script>
+ <script>
+function faculty(a,f){
+ if(f.common)card(a,f.common.name,f.common.courses.length+" courses shared by the faculty",function(){go(function(x){list(x,f.common.courses);},f.common.name);},"hero");
+ if(!f.departments.length)a.appendChild(h("p","muted","Departments for this faculty are coming soon."));
+ f.departments.forEach(function(d){
+  var n=d.levels?d.levels.length:(f.levelCount||4);
+  card(a,d.name,n+" levels",function(){go(function(x){dept(x,d,f);},d.name);});});}
+function dept(a,d,f){
+ var ls=d.levels;
+ if(!ls){ls=[];for(var i=1;i<=(f.levelCount||4);i++)ls.push({level:i*100,courses:[]});}
+ ls.forEach(function(l){
+  card(a,l.level+" Level",l.courses.length?l.courses.length+" courses":"Courses coming soon",function(){go(function(x){list(x,l.courses);},d.name+" "+l.level+"L");});});}
+function list(a,cs){
+ if(!cs.length){a.appendChild(h("p","muted","Courses for this level are coming soon."));return;}
+ cs.forEach(function(c){card(a,c.code,c.title,function(){go(function(x){coursePage(x,c);},c.code);});});}
+</script>
 </body></html>

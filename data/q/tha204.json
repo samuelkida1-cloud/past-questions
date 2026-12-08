@@ -496,3 +496,539 @@
       "Providing enough curtains for scene changes",
       "Maintaining a single, fixed frontal composition",
       "Hiding the actors from the audience"
+    ],
+       "a": 0
+  },
+  {
+    "q": "A 'blackout' as a directorial device is used to:",
+    "o": [
+      "Remove actors from the stage permanently",
+      "Create a sudden darkness on stage to mark a scene change or dramatic pause",
+      "Signal the end of the rehearsal period",
+      "Cover up technical mistakes only"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'curtain call' in directing and performance refers to:",
+    "o": [
+      "The moment the director calls the cast for a final rehearsal",
+      "The return of the actors to the stage to acknowledge the audience's applause at the end",
+      "The closing of the theatre curtains at intermission",
+      "The signal for the technical crew to strike the set"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'pacing' a production means:",
+    "o": [
+      "The physical speed at which actors walk across the stage",
+      "Controlling the overall tempo and flow of the performance to sustain audience engagement",
+      "The arrangement of scenes in the programme booklet",
+      "Setting the time between ticket sales and curtain-up"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best explains why a director might use 'cross-cutting' between two stage areas?",
+    "o": [
+      "To confuse the audience about the plot",
+      "To suggest simultaneous action in two locations and direct attention between them",
+      "To reduce the number of actors needed for the play",
+      "To eliminate the need for a set"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The director's handling of 'entrances and exits' is important because they:",
+    "o": [
+      "Are purely technical matters with no dramatic significance",
+      "Control the flow of action, punctuate scenes and reveal character motivations and relationships",
+      "Must always occur from the same side of the stage",
+      "Should be eliminated in modern staging"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In stage directing, 'mime' differs from spoken drama primarily because it:",
+    "o": [
+      "Uses no words and relies on movement, gesture and facial expression to tell the story",
+      "Is performed only by children",
+      "Is a form of musical theatre",
+      "Requires no rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A director's decision to use a 'bare stage' with minimal design most likely aims to:",
+    "o": [
+      "Save money on production costs only",
+      "Focus attention on the actors' performance and the language of the text",
+      "Hide technical deficiencies in the crew",
+      "Reduce the running time of the play"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes 'sightlines' as a director's concern?",
+    "o": [
+      "The lines of dialogue the audience can hear clearly",
+      "The lines of sight from audience seating to the stage, ensuring all seats can see the action",
+      "The lines painted on the stage floor for blocking",
+      "The queue management lines at the box office"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In rehearsal, 'giving notes' to actors after a run-through means the director:",
+    "o": [
+      "Distributing the scripts for the next rehearsal",
+      "Providing feedback, corrections and adjustments to improve the actors' performance",
+      "Handing out the rehearsal schedule",
+      "Writing the programme notes for the audience"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'warm-up' in the rehearsal process refers to:",
+    "o": [
+      "Heating the theatre auditorium before the show",
+      "Physical and vocal exercises actors perform to prepare their bodies and voices",
+      "A review of the previous night's rehearsal",
+      "A brief meeting before the technical rehearsal"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A 'dress rehearsal' is significant in directing because it:",
+    "o": [
+      "Involves only the costume designer",
+      "Recreates performance conditions with costumes, makeup, set, props, lights and sound to test the full production",
+      "Replaces the need for a technical rehearsal",
+      "Is performed without the actors present"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'tech rehearsal' primarily focuses on:",
+    "o": [
+      "The actors' emotional preparation",
+      "Integrating and cueing the technical elements—lights, sound, set changes—with the performance",
+      "Auditioning understudies for the lead roles",
+      "Reviewing the play's themes with the cast"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the 'director's prompt copy' during the performance run?",
+    "o": [
+      "The script that is thrown away after opening night",
+      "The annotated script containing all cues and blocking, handed to the stage manager for the run",
+      "A copy of the play for sale to the audience",
+      "The director's personal notes on the playwright's biography"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The concept of the 'auteur director' suggests that the director is:",
+    "o": [
+      "A technician who merely executes the playwright's instructions",
+      "The primary creative author of the production, imprinting a distinctive vision on the staging",
+      "A manager who only handles logistics",
+      "A critic who reviews the play after performance"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In the theatre, 'blocking notation' is important because it:",
+    "o": [
+      "Records the actor's lines for the prompt book",
+      "Records the actors' movements and stage positions so they can be repeated consistently",
+      "Notes the costumes each actor wears in each scene",
+      "Lists the props needed for each act"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's 'research' before staging a play typically includes:",
+    "o": [
+      "Only reading the play once",
+      "Studying the play's context, themes, historical period and previous productions to inform interpretation",
+      "Reviewing the box office accounts",
+      "Interviewing only the lead actor"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a primary consideration when the director chooses a play for production?",
+    "o": [
+      "The director's personal travel plans",
+      "The suitability of the script for the available cast, audience and resources",
+      "The number of pages in the script",
+      "The colour of the play's cover"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The 'play within a play' device requires the director to:",
+    "o": [
+      "Direct two separate productions simultaneously",
+      "Handle two levels of reality—the inner performance and the outer dramatic world—clearly for the audience",
+      "Write an additional play for the production",
+      "Cast the audience as performers"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'symbolism' refers to:",
+    "o": [
+      "The use of realistic props and costumes",
+      "The use of objects, actions or images that represent deeper meanings beyond their literal function",
+      "The director's signature on the programme",
+      "The cast's list of awards"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes the term 'gestus' associated with Brechtian directing?",
+    "o": [
+      "A grand physical gesture used only in opera",
+      "An expressive physical action or attitude that reveals a character's social relationships and attitudes",
+      "The director's signal to the lighting operator",
+      "The curtain call gesture"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A 'director's cut' in filmmaking, as distinguished from stage directing, implies that:",
+    "o": [
+      "The film's editor has final creative control",
+      "The director assembles the final version of the film, unlike live theatre where each performance is fixed",
+      "The film is shown without sound",
+      "The director removes all dialogue scenes"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a key difference between stage directing and film directing?",
+    "o": [
+      "Stage directing involves live, unrepeatable performances; film directing involves recorded, editable takes",
+      "Stage directing requires no rehearsal; film directing requires extensive rehearsal",
+      "Stage directing has no use for blocking; film directing relies entirely on blocking",
+      "Stage directing cannot involve lighting; film directing always involves lighting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In directing, 'blocking rehearsals' differ from 'polishing rehearsals' in that blocking rehearsals focus on:",
+    "o": [
+      "Refining the emotional details of performance",
+      "Establishing the actors' movements and stage positions for the first time",
+      "Running the play at performance speed",
+      "Integrating the technical cues"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The role of 'dramaturg' in relation to the director is to:",
+    "o": [
+      "Handle the box office and ticket sales",
+      "Research and provide textual, historical and contextual support for the production",
+      "Direct the play when the director is unavailable",
+      "Design the lighting plot"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What is 'casting against type' in directing?",
+    "o": [
+      "Casting actors who fit the character's conventional physical and personality profile",
+      "Casting an actor in a role that contrasts with their usual persona to create new interpretive possibilities",
+      "Casting the same actor in every production",
+      "Casting only amateur actors"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In stage directing, the 'spine of the production' refers to:",
+    "o": [
+      "The physical support holding up the set",
+      "The central action or idea that unifies the entire production and all its elements",
+      "The main actor's posture",
+      "The line of curtains at the back of the stage"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's use of 'contrast' in staging might involve:",
+    "o": [
+      "Making every scene identical in tone and tempo",
+      "Juxtaposing loud and quiet, fast and slow, light and dark moments to create dramatic impact",
+      "Removing all variation from the performance",
+      "Using only one colour in the set"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The principle of 'emphasis' in directing is applied to:",
+    "o": [
+      "Highlighting every single moment equally",
+      "Drawing the audience's attention to the most significant action, line or character at a given time",
+      "Increasing the volume of the background music",
+      "Underlining all stage directions in the script"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What is 'proxemics' as it relates to stage directing?",
+    "o": [
+      "The study of the stage's acoustics",
+      "The use of spatial distance and proximity between actors to convey relationships and meaning",
+      "The timing of the play's interval",
+      "The design of the theatre's foyer"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'status transactions' between characters are often revealed through:",
+    "o": [
+      "The actors' salary levels",
+      "Blocking choices such as who stands, who sits, who occupies centre stage and who moves for whom",
+      "The number of lines each actor speaks",
+      "The order of the curtain call"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's 'rehearsal schedule' should primarily balance:",
+    "o": [
+      "The actors' personal hobbies and interests",
+      "Available time and resources against the needs of the script and cast to achieve a polished production",
+      "The director's social engagements",
+      "The number of publicity interviews"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing a play with a large cast, the director's effective use of 'crowd scenes' requires:",
+    "o": [
+      "Having every actor speak at once",
+      "Organising focused groupings and clear individual 'business' within the ensemble",
+      "Removing all movement from the crowd",
+      "Placing all actors in a single straight line"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes 'theatrical convention' as used by a director?",
+    "o": [
+      "An agreed-upon technique or practice that the audience accepts as representing reality, such as soliloquy or mime",
+      "A formal rule that must never be broken in theatre",
+      "The annual theatre festival in a university",
+      "The seating arrangement of the auditorium"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'director's interpretation' of a classic play often involves:",
+    "o": [
+      "Performing the play exactly as it was first staged",
+      "Re-imagining the play's setting, period or themes to speak meaningfully to a contemporary audience",
+      "Changing the playwright's name on the programme",
+      "Removing the play's original language entirely"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, the term 'blocking the transitions' refers to:",
+    "o": [
+      "Choreographing the movement between scenes so changes occur smoothly and in character",
+      "Preventing actors from changing costumes",
+      "Cutting the play's transitions entirely",
+      "Building walls between the stage areas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A director's collaboration with the costume designer primarily ensures that:",
+    "o": [
+      "Costumes are as expensive as possible",
+      "Costumes support characterisation, period, concept and practical movement needs",
+      "All actors wear identical costumes",
+      "Costumes are chosen only after opening night"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The director's use of sound design in a production can:",
+    "o": [
+      "Only distract the audience",
+      "Establish mood, period, location and atmosphere, and support the dramatic action",
+      "Replace the need for acting entirely",
+      "Be decided without any planning"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'lighting cues' are significant because lighting can:",
+    "o": [
+      "Only illuminate the stage uniformly",
+      "Create focus, mood, time of day, atmosphere and dramatic emphasis",
+      "Replace the actors on stage",
+      "Be left entirely to the actors"
+    ],
+    "a": 1
+  },
+  {
+    "q": "What is 'direct address' as a performance convention a director might employ?",
+    "o": [
+      "When actors speak directly to the audience, breaking the fourth wall",
+      "When the director speaks to the actors during a performance",
+      "When the audience is asked to leave the theatre",
+      "When actors face away from the audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The use of 'flashback' in a play requires the director to:",
+    "o": [
+      "Confuse the audience about the timeline",
+      "Establish clear theatrical signals that distinguish past action from present action",
+      "Remove all present action from the play",
+      "Performthe play backwards entirely"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes 'stylised' staging in directing?",
+    "o": [
+      "A strictly naturalistic reproduction of everyday life",
+      "A non-naturalistic, heightened theatrical form using abstraction, rhythm and visual convention",
+      "A staging with no deliberate design choices",
+      "A staging performed only in the street"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's responsibility to the audience includes:",
+    "o": [
+      "Ensuring the production communicates clearly and engages them meaningfully",
+      "Ignoring the audience's expectations entirely",
+      "Allowing the audience to direct the play",
+      "Selling tickets only to theatre students"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'rehearsal period' for a university production typically concludes with:",
+    "o": [
+      "The first read-through of the script",
+      "A series of technical rehearsals, dress rehearsals and a preview or opening performance",
+      "The audition process",
+      "The selection of the play"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing, 'the through-line of action' refers to:",
+    "o": [
+      "The physical line painted on the stage for actors to follow",
+      "The continuous thread of a character's or the production's driving action across the whole play",
+      "The sequence of scene changes",
+      "The main cable connecting the sound system"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes 'director's blocking symbols' in a prompt book?",
+    "o": [
+      "Musical notes for the orchestra",
+      "Standard abbreviations and diagrams marking actor positions, crosses and stage areas",
+      "Codes for the box office system",
+      "Colours assigned to costume changes"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A key question a director asks when analysing a scene's 'conflict' is:",
+    "o": [
+      "What are the costumes in this scene?",
+      "What opposing forces or desires create the dramatic tension in this scene?",
+      "How many pages does this scene occupy?",
+      "Who wrote the music for this scene?"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing a tragedy, the director must carefully manage:",
+    "o": [
+      "Only the comic relief scenes",
+      "The build of dramatic tension, emotional catharsis and the tragic hero's arc",
+      "The number of props on stage",
+      "The lighting budget exclusively"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In directing a comedy, the director must carefully manage:",
+    "o": [
+      "The timing, rhythm and precision of comic beats and reactions",
+      "Only the set changes",
+      "The actors' tragic expression",
+      "The serious themes only, ignoring humour"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'ensemble playing' in directing means:",
+    "o": [
+      "Casting only one actor in the entire play",
+      "Actors working together as a unified company, supporting one another rather than competing for focus",
+      "Performing without costumes",
+      "Rehearsing only the lead actors"
+    ],
+    "a": 1
+  },
+  {
+    "q": "A director's 'vision statement' serves to:",
+    "o": [
+      "List the production budget in detail",
+      "Articulate the director's central interpretation and concept for the production to collaborators",
+      "Record the actors' attendance at rehearsal",
+      "Provide the audience with a plot summary"
+    ],
+    "a": 1
+  },
+  {
+    "q": "In the context of directing, 'staging' a play means:",
+    "o": [
+      "Writing the play for publication",
+      "Putting the play into performable form through blocking, design and rehearsal",
+      "Critiquing the play in a newspaper",
+      "Building the theatre building"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best reflects the director's handling of 'stage space' in a scene of confrontation?",
+    "o": [
+      "Placing the actors far apart with physical distance to heighten tension",
+      "Keeping the actors in a single fixed position for the entire scene",
+      "Removing all furniture and properties from the stage",
+      "Having the actors whisper throughout the scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A director's use of 'silence' on stage is valuable because it:",
+    "o": [
+      "Indicates the actors have forgotten their lines",
+      "Creates tension, emphasis and space for the audience to absorb meaning",
+      "Wastes rehearsal time",
+      "Should never occur in a production"
+    ],
+    "a": 1
+  }
+]
+
+      

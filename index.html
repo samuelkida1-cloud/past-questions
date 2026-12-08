@@ -184,4 +184,44 @@ function list(a,cs){
   draw();});
 })();
  </script>
+ <script>
+(function(){
+ var st=document.createElement("style");
+ st.textContent=`
+#mode{width:42px;height:42px;padding:0;margin:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);font-size:20px;cursor:pointer}
+body.dark{color:#e8eefc;background:radial-gradient(circle at 18% 0%,rgba(0,112,209,.38) 0,transparent 45%),radial-gradient(circle at 92% 28%,rgba(96,64,220,.30) 0,transparent 42%),radial-gradient(circle at 28% 100%,rgba(0,168,225,.22) 0,transparent 50%),#070b16;background-attachment:fixed;background-size:150% 150%;animation:ambient 26s ease-in-out infinite alternate}
+@keyframes ambient{0%{background-position:0% 0%}100%{background-position:100% 100%}}
+body.dark #top{background:rgba(8,13,28,.62);border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 4px 24px rgba(0,0,0,.4)}
+body.dark #top b,body.dark h2,body.dark .big{color:#fff}
+body.dark #back,body.dark #mode{background:rgba(255,255,255,.10);color:#fff}
+body.dark .muted{color:#9fb0d0}
+body.dark .card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#e8eefc;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .18s,box-shadow .18s,border-color .18s}
+body.dark .card small{color:#9fb0d0}
+body.dark .card:active,body.dark .card:focus-visible{transform:scale(1.02);border-color:rgba(255,255,255,.9);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 12px 40px rgba(0,112,209,.5);outline:none}
+@media (hover:hover){body.dark .card:hover{transform:scale(1.02);border-color:rgba(255,255,255,.9);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 12px 40px rgba(0,112,209,.5)}}
+body.dark .hero{background:linear-gradient(135deg,#0070d1,#3a1fa8);border-color:rgba(255,255,255,.25);color:#fff}
+body.dark .hero small{color:#cfe0ff}
+body.dark .btn{background:linear-gradient(135deg,#0070d1,#2f9bff);box-shadow:0 6px 22px rgba(0,112,209,.5)}
+body.dark .opt{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#e8eefc}
+body.dark .opt.sel{border-color:#fff;background:rgba(0,112,209,.38)}
+body.dark .bar{background:rgba(255,255,255,.12)}
+body.dark .bar i{background:linear-gradient(90deg,#0070d1,#5cc0ff)}
+@media (prefers-reduced-motion:reduce){body.dark{animation:none}}
+`;
+ document.head.appendChild(st);
+ var b=document.createElement("button");b.id="mode";b.setAttribute("aria-label","Switch between dark and light mode");
+ $("top").insertBefore(b,$("timer"));
+ var m=document.querySelector('meta[name="theme-color"]');
+ if(!m){m=document.createElement("meta");m.name="theme-color";document.head.appendChild(m);}
+ function set(t,save){
+  document.body.classList.toggle("dark",t==="dark");
+  b.textContent=t==="dark"?"\u2600\uFE0F":"\uD83C\uDF19";
+  m.content=t==="dark"?"#070b16":"#eef3fb";
+  if(save){try{localStorage.setItem("theme",t);}catch(e){}}}
+ var t=null;try{t=localStorage.getItem("theme");}catch(e){}
+ if(!t)t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";
+ set(t,false);
+ b.onclick=function(){set(document.body.classList.contains("dark")?"light":"dark",true);};
+})();
+</script>
 </body></html>

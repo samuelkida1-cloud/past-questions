@@ -1,0 +1,1042 @@
+[
+  {
+    "q": "Which of the following best defines 'contemporary music' in the context of THA 216?",
+    "o": [
+      "Music composed strictly between 1900 and 1950",
+      "A broad range of musical styles and genres that have emerged and evolved from the mid-20th century to the present day",
+      "Only Western classical music written after 1945",
+      "Traditional indigenous music performed only in rural communities"
+    ],
+    "a": 1
+  },
+  {
+    "q": "The term 'genre' in contemporary music refers to:",
+    "o": [
+      "The key signature of a musical piece",
+      "A category or style of music characterized by shared conventions, forms and aesthetics",
+      "The tempo marking at the beginning of a score",
+      "The number of instruments in an ensemble"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a defining characteristic of 'Afrobeat' as pioneered by Fela Anikulapo-Kuti?",
+    "o": [
+      "Short, three-minute songs with simple repetitive choruses",
+      "Extended instrumental grooves combining West African highlife, jazz and funk with politically conscious lyrics",
+      "Exclusive use of acoustic instruments with no electric amplification",
+      "Strict adherence to European classical harmony and form"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Afrobeat should not be confused with 'Afrobeats' (with an 's'), which refers to:",
+    "o": [
+      "A 21st-century West African popular music genre blending Afropop, dancehall and hip-hop influences",
+      "The traditional drumming of the Yoruba people",
+      "A style of European jazz fusion",
+      "The music of the Ghanaian highlife tradition only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following Nigerian musicians is most closely associated with the development of Afrobeat?",
+    "o": [
+      "Fela Anikulapo-Kuti",
+      "King Sunny Ade",
+      "Burna Boy",
+      "Wizkid"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Highlife music, which influenced the development of Afrobeat, originated primarily in:",
+    "o": [
+      "Ghana and spread to Nigeria and other West African countries",
+      "South Africa during the apartheid era",
+      "The Caribbean islands",
+      "The United States"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which contemporary Nigerian genre is characterized by the fusion of Afropop, R&B, hip-hop and indigenous language lyrics, with artists like Wizkid and Davido as key figures?",
+    "o": [
+      "Afrobeats",
+      "Afrobeat",
+      "Highlife",
+      "Juju"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Juju music, associated with King Sunny Ade, is best described as:",
+    "o": [
+      "A Nigerian popular music genre featuring guitar-based melodies, talking drums and Yoruba lyrics",
+      "A form of Islamic religious chanting",
+      "A style of European chamber music",
+      "A genre of South African choral music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a distinguishing feature of hip-hop music?",
+    "o": [
+      "Rhythmic spoken delivery (rap) over a beat, often with sampling and turntablism",
+      "Exclusive use of acoustic piano and strings",
+      "Strict adherence to sonata form",
+      "Performance by a full symphony orchestra"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sampling' in contemporary music production refers to:",
+    "o": [
+      "Recording a live orchestra in a studio",
+      "Reusing a portion of an existing recording in a new composition",
+      "Testing the acoustics of a performance venue",
+      "Transcribing music by ear"
+    ],
+    "a": 1
+  },
+  {
+    "q": "Which of the following best describes 'R&B' (Rhythm and Blues) as a contemporary genre?",
+    "o": [
+      "A genre rooted in African-American musical traditions, characterized by soulful vocals, grooves and emotional expression",
+      "A form of European folk music",
+      "A style of traditional Japanese music",
+      "A genre exclusively performed by classical choirs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Reggae music, popularized globally by Bob Marley, originated in:",
+    "o": [
+      "Jamaica",
+      "Nigeria",
+      "The United States",
+      "Brazil"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key characteristic of reggae music?",
+    "o": [
+      "A slow, laid-back groove with offbeat accents and socially conscious lyrics",
+      "Fast-paced double bass drumming and distorted guitars",
+      "Exclusive use of orchestral strings",
+      "Strict twelve-tone serialism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'fusion' in contemporary music refers to:",
+    "o": [
+      "The blending of two or more musical genres or traditions to create a new hybrid style",
+      "The merging of two record labels",
+      "The physical joining of two instruments",
+      "The combination of two concert programmes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of a contemporary music genre that blends Western pop with Nigerian indigenous elements?",
+    "o": [
+      "Afrobeats",
+      "Baroque",
+      "Gregorian chant",
+      "Serialism"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'digital audio workstation' (DAW) refers to:",
+    "o": [
+      "A software platform for recording, editing and producing music",
+      "A physical instrument in an orchestra",
+      "A type of microphone used in live performance",
+      "A stage lighting controller"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the impact of technology on contemporary music styles?",
+    "o": [
+      "Technology has enabled new genres, production techniques and distribution methods, transforming how music is created and consumed",
+      "Technology has had no impact on music creation",
+      "Technology has only affected classical music",
+      "Technology has eliminated the need for musicians"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'electronic dance music' (EDM) encompasses styles such as:",
+    "o": [
+      "House, techno and dubstep",
+      "Opera and oratorio",
+      "Highlife and juju",
+      "Gospel and spirituals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'house music'?",
+    "o": [
+      "A steady four-on-the-floor beat, synthesized sounds and tempos typically between 120 and 130 BPM",
+      "Irregular time signatures and atonal melodies",
+      "Exclusive use of acoustic instruments",
+      "Strict adherence to sonata form"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'remix' in contemporary music refers to:",
+    "o": [
+      "A new version of an existing recording, altered or re-arranged by a producer or DJ",
+      "A live performance without amplification",
+      "The original recording of a song",
+      "A type of musical notation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'gospel music' in the contemporary context?",
+    "o": [
+      "Christian music expressing faith, hope and devotion, often blending traditional hymns with contemporary popular styles",
+      "A genre exclusively performed in nightclubs",
+      "A form of Islamic call to prayer",
+      "A style of traditional Japanese theatre music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'collaboration' in contemporary music production refers to:",
+    "o": [
+      "Artists, producers and songwriters working together to create a musical work",
+      "A solo artist performing alone",
+      "The competition between record labels",
+      "The duplication of a recording"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a distinguishing feature of 'pop music' as a contemporary genre?",
+    "o": [
+      "Catchy melodies, accessible structures and broad commercial appeal",
+      "Complex atonal harmonies and extended instrumental improvisation",
+      "Exclusive use of traditional folk instruments",
+      "Performance only in concert halls"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'indigenous music' in the Nigerian context refers to:",
+    "o": [
+      "Traditional music of Nigeria's ethnic groups, performed with local instruments and languages",
+      "Music imported from Europe",
+      "Music produced exclusively with electronic synthesizers",
+      "Music performed only in universities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following Nigerian traditional instruments is commonly used in contemporary music?",
+    "o": [
+      "Talking drum",
+      "Grand piano",
+      "Sitar",
+      "Bagpipes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The concept of 'globalization' in contemporary music refers to:",
+    "o": [
+      "The worldwide exchange and blending of musical styles, leading to hybrid genres and global audiences",
+      "The restriction of music to local communities",
+      "The banning of foreign music",
+      "The elimination of traditional instruments"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'rhythm' as an element of music?",
+    "o": [
+      "The arrangement of sounds and silences in time",
+      "The highness or lowness of a musical note",
+      "The loudness or softness of a sound",
+      "The quality of tone that distinguishes one instrument from another"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'melody' in music refers to:",
+    "o": [
+      "A sequence of musical notes perceived as a single entity, often the main tune",
+      "The combination of simultaneous notes",
+      "The speed of the music",
+      "The structure of a song"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'harmony' in music refers to:",
+    "o": [
+      "The combination of simultaneous pitches or chords",
+      "The main tune of a song",
+      "The rhythmic pattern of a piece",
+      "The volume of the performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of the 'producer' in contemporary music?",
+    "o": [
+      "Overseeing the recording process, shaping the sound and coordinating the creative and technical aspects of a project",
+      "Writing only the lyrics of songs",
+      "Performing all instruments on a recording",
+      "Managing the artist's social media accounts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'streaming' in contemporary music refers to:",
+    "o": [
+      "Delivering audio content over the internet for real-time listening",
+      "Performing music live on stage",
+      "Recording music onto physical cassettes",
+      "Broadcasting music only via radio"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key characteristic of 'hip-hop culture' beyond music?",
+    "o": [
+      "Elements including DJing, MCing (rapping), breakdancing and graffiti art",
+      "Exclusive focus on classical composition",
+      "Rejection of all forms of technology",
+      "Performance only in symphony halls"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'cover version' in contemporary music refers to:",
+    "o": [
+      "A new performance or recording of a song previously recorded by another artist",
+      "The artwork on an album sleeve",
+      "A song written for a film soundtrack",
+      "A live concert recording"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'alternative music' as a contemporary category?",
+    "o": [
+      "Music that exists outside mainstream commercial genres, often associated with independent and experimental approaches",
+      "Music performed only by classical orchestras",
+      "Traditional folk music of Europe",
+      "Music performed exclusively in churches"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'beat' in contemporary music production refers to:",
+    "o": [
+      "The rhythmic foundation of a track, often comprising drums, bass and harmonic elements",
+      "The main melody of a song",
+      "The lyrics of a song",
+      "The cover art of an album"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a Nigerian contemporary artist known for blending Afrobeats with other global genres?",
+    "o": [
+      "Burna Boy",
+      "Fela Anikulapo-Kuti",
+      "King Sunny Ade",
+      "Haruna Ishola"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'vernacular' in contemporary Nigerian music refers to:",
+    "o": [
+      "The use of indigenous languages and local expressions in lyrics",
+      "The use of Latin in choral music",
+      "The exclusive use of English in songs",
+      "The use of sign language in performances"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'Fela Anikulapo-Kuti' in contemporary music history?",
+    "o": [
+      "He pioneered Afrobeat and used music as a tool for political and social critique",
+      "He invented the piano",
+      "He founded the first record label in Europe",
+      "He was a classical composer who rejected African influences"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'cross-over' in contemporary music refers to:",
+    "o": [
+      "An artist or song achieving success across multiple genres or audiences",
+      "The physical movement of a musician from one stage to another",
+      "The translation of lyrics into another language",
+      "The merging of two record companies"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'dancehall' music?",
+    "o": [
+      "A Jamaican popular music style with fast, rhythmic beats and often explicit lyrics",
+      "A slow European waltz",
+      "A form of choral hymn singing",
+      "A genre of classical chamber music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'live performance' in contemporary music refers to:",
+    "o": [
+      "Music performed in real time before an audience, as opposed to recorded playback",
+      "Music recorded in a studio",
+      "Music streamed online",
+      "Music broadcast on television"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'social media' in contemporary music?",
+    "o": [
+      "It has become a major platform for music promotion, discovery and fan engagement",
+      "It has no impact on the music industry",
+      "It is used only by classical musicians",
+      "It has replaced live performances entirely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'mixtape' in contemporary music refers to:",
+    "o": [
+      "A compilation of songs, often released for free and used to showcase an artist's work",
+      "A physical cassette tape sold in stores",
+      "A live concert recording",
+      "A type of musical notation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a distinguishing feature of 'Afro-fusion' as a contemporary style?",
+    "o": [
+      "The blending of African musical elements with genres such as R&B, hip-hop and pop",
+      "Exclusive use of traditional drums only",
+      "Strict adherence to European classical forms",
+      "Rejection of all modern production techniques"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'vocal delivery' in contemporary music refers to:",
+    "o": [
+      "The manner in which a singer uses their voice, including tone, phrasing and expression",
+      "The lyrics of a song",
+      "The instrumental arrangement of a song",
+      "The stage lighting during a performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between music and technology in the contemporary period?",
+    "o": [
+      "Technology has enabled new forms of music creation, production and distribution, transforming the industry",
+      "Technology has had no effect on music",
+      "Technology has only benefited classical music",
+      "Technology has eliminated the need for musical talent"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'synthesizer' in contemporary music refers to:",
+    "o": [
+      "An electronic instrument that generates sounds, often used in pop, electronic and hip-hop music",
+      "A traditional acoustic drum",
+      "A type of microphone",
+      "A musical notation symbol"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'jazz' music that has influenced contemporary styles?",
+    "o": [
+      "Improvisation, syncopated rhythms and complex harmonies",
+      "Strict adherence to a fixed score with no improvisation",
+      "Exclusive use of electronic instruments",
+      "Performance only by large orchestras"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'indigenous contemporary music' in Nigeria refers to:",
+    "o": [
+      "Contemporary music that incorporates Nigerian indigenous languages, rhythms and instruments",
+      "Music imported exclusively from Europe",
+      "Music performed only in rural areas without technology",
+      "Music that rejects all Nigerian cultural elements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'King Sunny Ade' in contemporary Nigerian music?",
+    "o": [
+      "He is a globally recognized pioneer of juju music, blending traditional Yoruba sounds with modern instrumentation",
+      "He invented Afrobeat",
+      "He was a classical composer",
+      "He founded the first Nigerian film studio"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'reggae fusion' refers to:",
+    "o": [
+      "The blending of reggae with other genres such as pop, rock or hip-hop",
+      "The performance of reggae only in Jamaica",
+      "The rejection of all non-Jamaican influences",
+      "A form of classical music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key element of contemporary music criticism?",
+    "o": [
+      "Analysing the artistic, cultural and social significance of musical works and styles",
+      "Counting the number of instruments in a recording",
+      "Memorizing the lyrics of all songs",
+      "Measuring the exact tempo of a performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'audience reception' in contemporary music studies refers to:",
+    "o": [
+      "How listeners interpret, respond to and derive meaning from music",
+      "The number of people who attend a concert",
+      "The technical quality of a recording",
+      "The financial success of an album"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'popular music'?",
+    "o": [
+      "Music that appeals to a wide audience and is often commercially distributed",
+      "Music performed only by elite musicians",
+      "Music that is never recorded",
+      "Music composed exclusively for religious ceremonies"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'genre-bending' in contemporary music refers to:",
+    "o": [
+      "The deliberate blending or crossing of conventional genre boundaries",
+      "The rejection of all musical genres",
+      "The performance of only one genre throughout an artist's career",
+      "The transcription of music from one key to another"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following Nigerian contemporary artists is known for blending Afro-fusion with R&B and global pop sounds?",
+    "o": [
+      "Wizkid",
+      "Fela Anikulapo-Kuti",
+      "Haruna Ishola",
+      "King Sunny Ade"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'cultural identity' in contemporary music refers to:",
+    "o": [
+      "The ways in which music expresses and reflects the cultural background and heritage of its creators",
+      "The nationality of the record label",
+      "The language of the album title only",
+      "The number of musicians in a band"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the impact of Nigerian music on the global stage in the 21st century?",
+    "o": [
+      "Nigerian artists and genres like Afrobeats have achieved significant international recognition and collaboration",
+      "Nigerian music has remained entirely unknown outside Nigeria",
+      "Nigerian music has had no influence on global trends",
+      "Nigerian music is only performed in Nigeria"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'polyrhythm' in the context of African and contemporary music refers to:",
+    "o": [
+      "The simultaneous use of two or more contrasting rhythms in a musical texture",
+      "The use of only one rhythm throughout a piece",
+      "The absence of rhythm entirely",
+      "The slowing down of the tempo at the end of a song"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'call-and-response' as found in African and contemporary music?",
+    "o": [
+      "A leader's phrase is answered by a group or instrument, creating a musical dialogue",
+      "A single performer plays alone without any response",
+      "The audience is required to remain silent throughout",
+      "The music is performed only in a recording studio"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'groove' in contemporary music refers to:",
+    "o": [
+      "The sense of rhythmic momentum and feel that makes music compelling and danceable",
+      "The physical groove of a vinyl record",
+      "The lyrical content of a song",
+      "The melody of a chorus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key consideration in the study of contemporary music styles at university level?",
+    "o": [
+      "Understanding the historical, cultural, social and technological contexts in which musical styles emerge and evolve",
+      "Memorizing the names of all record labels",
+      "Learning to play every instrument in an orchestra",
+      "Studying only classical music from the 18th century"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'musical style' is best defined as:",
+    "o": [
+      "The characteristic ways in which musical elements are used within a particular genre, period or by a particular artist",
+      "The cost of producing a musical recording",
+      "The nationality of the composer",
+      "The length of a musical piece"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between 'tradition' and 'contemporary music' in Nigeria?",
+    "o": [
+      "Contemporary Nigerian music often draws on traditional rhythms, instruments and languages while incorporating modern elements",
+      "Contemporary Nigerian music rejects all traditional elements",
+      "Traditional music and contemporary music are completely unrelated",
+      "Traditional music no longer exists in Nigeria"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'highlife' is significant in the history of contemporary African music because it:",
+    "o": [
+      "Was one of the earliest popular music genres to blend African and Western elements, influencing later styles like Afrobeat",
+      "Was the first genre to use electronic synthesizers",
+      "Originated in South Africa",
+      "Was performed only by European musicians"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key element of 'Afrobeat' music associated with Fela?",
+    "o": [
+      "Long instrumental sections with horn arrangements, polyrhythmic drumming and politically charged lyrics",
+      "Short, repetitive choruses with no instrumental sections",
+      "Exclusive use of acoustic guitar and vocals",
+      "Strict adherence to Western pop song structures"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'Afropop' in contemporary music refers to:",
+    "o": [
+      "Popular music from Africa that blends local styles with global pop influences",
+      "Traditional African music performed only in villages",
+      "A form of European classical music",
+      "Music performed only by African Americans"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'music in theatre' as related to contemporary styles?",
+    "o": [
+      "Music enhances mood, atmosphere, narrative and emotional impact in theatrical productions",
+      "Music is irrelevant to theatre",
+      "Music can only be used in musicals",
+      "Music replaces the need for dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound design' in contemporary music and theatre refers to:",
+    "o": [
+      "The creation and manipulation of audio elements to serve a performance or production",
+      "The design of musical instruments",
+      "The writing of song lyrics",
+      "The arrangement of notes on a page"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'electronic music'?",
+    "o": [
+      "Music created primarily using electronic instruments and technology such as synthesizers and computers",
+      "Music performed exclusively by acoustic instruments",
+      "Music that is never recorded",
+      "Music composed only for film"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'musical fusion' in the Nigerian context often involves the blending of:",
+    "o": [
+      "Indigenous Nigerian rhythms and languages with contemporary global genres",
+      "Only European classical and Baroque styles",
+      "Only traditional Nigerian instruments without modern influences",
+      "Only American hip-hop with no local elements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'Burna Boy' in contemporary Nigerian music?",
+    "o": [
+      "He is a globally recognized artist known for blending Afro-fusion with dancehall, reggae and pop",
+      "He invented the talking drum",
+      "He was a classical composer",
+      "He founded the first Nigerian record label"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'viral hit' in contemporary music refers to:",
+    "o": [
+      "A song that achieves rapid and widespread popularity through social media and online sharing",
+      "A song performed only in live concerts",
+      "A song that is never recorded",
+      "A song written for a film soundtrack"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key question in the critical study of contemporary music styles?",
+    "o": [
+      "How do social, political and technological factors shape the emergence and evolution of musical styles?",
+      "How many notes are in a scale?",
+      "What is the cost of a concert ticket?",
+      "How many albums has an artist released?"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'remix culture' in contemporary music refers to:",
+    "o": [
+      "The widespread practice of reworking, sampling and reinterpreting existing musical works",
+      "The rejection of all existing music",
+      "The performance of only original compositions",
+      "The prohibition of sampling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'music criticism' as an aspect of contemporary music study?",
+    "o": [
+      "The evaluation and interpretation of music, considering artistic, cultural and social dimensions",
+      "The commercial promotion of music",
+      "The performance of music",
+      "The recording of music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'authenticity' in contemporary music discourse refers to:",
+    "o": [
+      "Debates about whether music genuinely expresses cultural identity or artistic integrity",
+      "The accuracy of musical notation",
+      "The volume of a recording",
+      "The number of instruments used"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'neo-soul' as a contemporary genre?",
+    "o": [
+      "A blend of soul, R&B, jazz and hip-hop with emphasis on vocal expression and live instrumentation",
+      "A form of European classical music",
+      "A genre performed only by orchestras",
+      "A style of traditional Japanese music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'underground music' in contemporary contexts refers to:",
+    "o": [
+      "Music produced outside mainstream commercial channels, often associated with independent and experimental scenes",
+      "Music performed only in basements",
+      "Music that is never heard by anyone",
+      "Music performed only by classical musicians"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'music festivals' in contemporary music culture?",
+    "o": [
+      "They provide platforms for live performance, artist exposure and audience engagement with diverse styles",
+      "They are only for classical music",
+      "They have no impact on music culture",
+      "They are only held in Europe"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'music production' encompasses:",
+    "o": [
+      "The entire process of creating a recorded musical work, from songwriting to mixing and mastering",
+      "Only the performance of music on stage",
+      "Only the writing of lyrics",
+      "Only the distribution of music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key element of 'Afrobeats' as a 21st-century genre?",
+    "o": [
+      "Blending Afropop, dancehall, hip-hop and R&B with Nigerian languages and rhythms",
+      "Strict adherence to European classical forms",
+      "Exclusive use of traditional acoustic instruments",
+      "Rejection of all modern production techniques"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'vocal sampling' in contemporary music production refers to:",
+    "o": [
+      "Using a recorded vocal sound as an instrument or texture in a new composition",
+      "Recording a choir live",
+      "Testing a singer's vocal range",
+      "Writing lyrics for a song"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between 'music' and 'identity' in contemporary contexts?",
+    "o": [
+      "Music serves as a powerful medium for expressing individual, cultural and national identity",
+      "Music has no connection to identity",
+      "Music can only express one type of identity",
+      "Identity is irrelevant to music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sub-genre' in contemporary music refers to:",
+    "o": [
+      "A more specific category within a broader genre, sharing core characteristics but with distinct features",
+      "A genre that no longer exists",
+      "A genre performed only by one artist",
+      "A genre with no audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'Amapiano', a contemporary South African genre that has gained global popularity?",
+    "o": [
+      "A blend of deep house, kwaito and jazz with distinctive piano melodies and log drum basslines",
+      "A form of European opera",
+      "A style of traditional Japanese music",
+      "A genre performed only by classical orchestras"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'collaboration' in the context of contemporary music often results in:",
+    "o": [
+      "Cross-genre and cross-cultural musical fusions that expand artistic boundaries",
+      "The elimination of individual artistic identity",
+      "The rejection of all traditional elements",
+      "The reduction of musical diversity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'music theory' as applied to the study of contemporary styles?",
+    "o": [
+      "The analysis of musical elements, structures and conventions that characterize different styles",
+      "The study of musical instrument construction only",
+      "The history of music only",
+      "The business of music only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'vernacular music' in the Nigerian context often refers to music that:",
+    "o": [
+      "Uses local languages and reflects the everyday experiences of ordinary people",
+      "Is performed only in English",
+      "Is imported exclusively from Europe",
+      "Is performed only in universities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key feature of 'Afro-house' as a contemporary genre?",
+    "o": [
+      "A fusion of African rhythms and vocals with house music production techniques",
+      "A form of classical chamber music",
+      "A genre performed only by acoustic instruments",
+      "A style of traditional Japanese music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'music industry' in contemporary contexts refers to:",
+    "o": [
+      "The network of businesses, professionals and institutions involved in the creation, production, distribution and promotion of music",
+      "Only the performance of music",
+      "Only the writing of music",
+      "Only the recording of music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'music videos' in contemporary music culture?",
+    "o": [
+      "They provide visual interpretations of songs and serve as major promotional and artistic platforms",
+      "They have no impact on music consumption",
+      "They are only for classical music",
+      "They replace the need for audio recordings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'music journalism' refers to:",
+    "o": [
+      "The reporting, analysis and criticism of music, artists and the music industry",
+      "The writing of song lyrics",
+      "The recording of music",
+      "The performance of music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key consideration in the academic study of contemporary music styles?",
+    "o": [
+      "Examining music within its social, cultural, political and economic contexts",
+      "Only analyzing musical scores",
+      "Only listening to music without analysis",
+      "Only studying Western classical music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'musical aesthetics' in contemporary music study refers to:",
+    "o": [
+      "The philosophical inquiry into the nature of beauty, meaning and value in music",
+      "The technical specifications of instruments",
+      "The business of music distribution",
+      "The history of music notation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the impact of 'global digital platforms' on Nigerian contemporary music?",
+    "o": [
+      "They have enabled Nigerian artists to reach global audiences and participate in international music markets",
+      "They have isolated Nigerian music from the world",
+      "They have had no impact on Nigerian music",
+      "They have eliminated the need for local music scenes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'musical arrangement' refers to:",
+    "o": [
+      "The adaptation of a musical composition for performance by a particular ensemble or in a particular style",
+      "The writing of original lyrics",
+      "The recording of music in a studio",
+      "The criticism of a musical work"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a characteristic of 'gospel highlife' or contemporary Nigerian gospel music?",
+    "o": [
+      "The fusion of Christian lyrics with highlife, Afrobeat and other popular Nigerian musical styles",
+      "Exclusive use of European hymns",
+      "Rejection of all indigenous instruments",
+      "Performance only in Latin"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'music education' in the context of contemporary styles involves:",
+    "o": [
+      "Teaching and learning about music, including performance, theory, history and appreciation of diverse styles",
+      "Only teaching classical music",
+      "Only teaching traditional music",
+      "Only teaching music business"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'Fela's Afrobeat' for contemporary Nigerian music?",
+    "o": [
+      "It established a template for using music as social critique and inspired generations of Nigerian artists",
+      "It had no influence on later musicians",
+      "It was exclusively for entertainment",
+      "It rejected all African musical elements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'musical influence' in the study of contemporary styles refers to:",
+    "o": [
+      "The impact of one artist, genre or tradition on the development of another",
+      "The volume of a recording",
+      "The cost of a concert ticket",
+      "The number of musicians in a band"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key aspect of 'music and politics' in contemporary African music?",
+    "o": [
+      "The use of music to critique power, advocate for social justice and mobilise communities",
+      "The complete separation of music from politics",
+      "The exclusive use of music for state propaganda",
+      "The prohibition of political content in music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'musical innovation' in contemporary contexts refers to:",
+    "o": [
+      "The introduction of new sounds, techniques, technologies or forms in music",
+      "The repetition of established formulas",
+      "The rejection of all technology",
+      "The performance of only traditional music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the contribution of Nigerian contemporary music to global culture?",
+    "o": [
+      "Nigerian genres like Afrobeats have influenced global pop, fashion and dance, shaping international music trends",
+      "Nigerian music has had no global influence",
+      "Nigerian music is only consumed within Nigeria",
+      "Nigerian music has only influenced other African countries"
+    ],
+    "a": 0
+  }
+]

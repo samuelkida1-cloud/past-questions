@@ -1,0 +1,1012 @@
+[
+  {
+    "q": "According to the NUC CCMAS curriculum, FAC 201 Digital Humanities: Application of Computer to the Arts is designed to develop students' ability to:",
+    "o": [
+      "Apply computer knowledge to the Arts discipline in Nigeria and beyond",
+      "Replace all traditional Arts disciplines with computer science",
+      "Study only the hardware components of computers",
+      "Focus exclusively on programming languages"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best defines Digital Humanities as introduced in FAC 201?",
+    "o": [
+      "An interdisciplinary field that brings digital technologies and computational methods into the study, interpretation, preservation and communication of human culture",
+      "The exclusive study of computer hardware and software engineering",
+      "A branch of mathematics concerned with digital calculations",
+      "The digitisation of library catalogues only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "FAC 201 emphasizes that digital tools in the Humanities should be used alongside:",
+    "o": [
+      "Disciplinary knowledge, critical interpretation and ethical responsibility",
+      "Only technical skills without any critical thinking",
+      "The complete abandonment of traditional Humanities methods",
+      "Exclusive reliance on artificial intelligence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following disciplines is specifically mentioned in the FAC 201 curriculum as benefiting from computing applications?",
+    "o": [
+      "Literature, Linguistics, History, Philosophy, Music, Theatre and Visual Arts",
+      "Only Mathematics and Physics",
+      "Only Medicine and Engineering",
+      "Only Law and Accounting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The FAC 201 curriculum places particular attention on the application of digital technologies to:",
+    "o": [
+      "The documentation, preservation, promotion and development of Nigerian languages and cultures",
+      "The complete replacement of Nigerian languages with English",
+      "The exclusive study of European cultural heritage",
+      "The abandonment of indigenous knowledge systems"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the course content, one way a literary scholar might use computing in Digital Humanities is to:",
+    "o": [
+      "Compare digital editions of a play or search and compare texts across large collections",
+      "Write the play using only pen and paper",
+      "Perform the play without any digital technology",
+      "Read the play aloud without any analysis"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of Digital Humanities, a historian might use computing to:",
+    "o": [
+      "Map events, build timelines and compare newspaper reports",
+      "Memorise dates without any digital aid",
+      "Write history using only oral tradition",
+      "Ignore all documentary evidence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A linguist applying Digital Humanities methods might:",
+    "o": [
+      "Build a searchable corpus of texts for analysis",
+      "Refuse to use any technology in language study",
+      "Rely solely on intuition without data",
+      "Study only spoken language without recording it"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of computers in the Arts as presented in FAC 201?",
+    "o": [
+      "Computers function as tools, creative media and environments for research and cultural expression",
+      "Computers are only useful for administrative tasks",
+      "Computers replace the need for human creativity entirely",
+      "Computers have no role in the Arts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The FAC 201 curriculum states that sound Digital Humanities work combines technical competence with:",
+    "o": [
+      "Contextual understanding, critical interpretation and ethical responsibility",
+      "Only technical skills without any interpretation",
+      "The rejection of all traditional Humanities methods",
+      "The exclusive use of artificial intelligence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key learning outcome of FAC 201?",
+    "o": [
+      "Explaining what Digital Humanities means and appraising its techniques and tools for data analysis",
+      "Memorising the entire history of computer hardware",
+      "Writing computer programs from scratch in machine language",
+      "Building a computer from individual components"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The relationship between computing and the Arts in Digital Humanities is best described as:",
+    "o": [
+      "An interface where digital devices and software serve as instruments for research, media for artistic production and platforms for performance and publication",
+      "A complete separation with no interaction",
+      "The replacement of Arts disciplines by computer science",
+      "A one-way process where the Arts have no influence on computing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to FAC 201, digital technologies in the Humanities provide additional ways of:",
+    "o": [
+      "Asking questions, working with evidence, identifying patterns, preserving materials and sharing knowledge",
+      "Replacing all human thought with algorithms",
+      "Eliminating the need for critical analysis",
+      "Discarding traditional research methods entirely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'new media' in the context of Digital Humanities?",
+    "o": [
+      "Digital platforms and technologies such as websites, social media and multimedia that enable new forms of communication and cultural expression",
+      "Traditional print newspapers and books only",
+      "Radio and television broadcasts only",
+      "Oral storytelling traditions only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In FAC 201, the study of 'techniques of data analysis related to digital humanities' involves:",
+    "o": [
+      "Using computational methods to analyse and interpret humanities data",
+      "Memorising statistical formulas without application",
+      "Ignoring all data in favour of intuition",
+      "Analysing only numerical data from the sciences"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The FAC 201 curriculum includes the use of digital technologies in:",
+    "o": [
+      "Entrepreneurship, research, publishing and networking",
+      "Only academic research without any practical application",
+      "Only entertainment and gaming",
+      "Only social media consumption"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relevance of Digital Humanities to Nigerian cultural heritage?",
+    "o": [
+      "It offers opportunities for the documentation, preservation and promotion of Nigerian languages and cultures",
+      "It has no relevance to Nigerian culture",
+      "It should be avoided to protect indigenous knowledge",
+      "It is only relevant to European cultural heritage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A musician applying Digital Humanities methods might:",
+    "o": [
+      "Record, mix and analyse performances using digital audio tools",
+      "Refuse to use any recording technology",
+      "Perform only without any digital documentation",
+      "Ignore all forms of music technology"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A theatre practitioner using digital technologies in the context of FAC 201 might:",
+    "o": [
+      "Design digital scenery or use multimedia elements in performance",
+      "Reject all technology in theatrical production",
+      "Perform only in traditional venues without any digital aids",
+      "Avoid documenting performances digitally"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The Digital Humanities approach to cultural documentation and preservation involves:",
+    "o": [
+      "Using digital tools to create, document, preserve, present and distribute artistic and cultural materials",
+      "Ignoring cultural materials entirely",
+      "Preserving only physical artefacts without any digital copies",
+      "Discarding all cultural documentation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to FAC 201, which of the following best describes the relationship between digital tools and humanistic thinking?",
+    "o": [
+      "Digital tools do not replace humanistic thinking but provide additional ways of working with evidence and sharing knowledge",
+      "Digital tools completely replace the need for humanistic thinking",
+      "Humanistic thinking is obsolete in the digital age",
+      "Digital tools and humanistic thinking are completely unrelated"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'interface between computers and humanity disciplines' in FAC 201 refers to:",
+    "o": [
+      "The ways in which computing and digital technologies interact with and support humanistic inquiry and creative practice",
+      "The physical connection between a computer and a monitor",
+      "The boundary between the Arts faculty and the computer science faculty",
+      "The separation of technology from the Humanities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a methodological consideration in Digital Humanities as covered in FAC 201?",
+    "o": [
+      "The choice of digital tools and methods must be informed by the research question and disciplinary context",
+      "Any digital tool can be applied without consideration of context",
+      "Methods are irrelevant to Digital Humanities research",
+      "Only one method exists for all Digital Humanities projects"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of FAC 201, 'digital storytelling' refers to:",
+    "o": [
+      "Using digital media tools to create and share narratives",
+      "Reading stories from printed books only",
+      "Telling stories without any digital element",
+      "Writing stories in longhand"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of FAC 201 for students of the Arts?",
+    "o": [
+      "It equips students with digital skills necessary to participate meaningfully in the digital transformation of the Arts and Humanities",
+      "It replaces all traditional Arts courses",
+      "It is only relevant for computer science students",
+      "It has no practical relevance to Arts disciplines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The course content of FAC 201 includes the study of:",
+    "o": [
+      "The new media in global context",
+      "Only traditional print media",
+      "Only face-to-face communication",
+      "Only handwritten correspondence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the curriculum, Digital Humanities is described as:",
+    "o": [
+      "An important interdisciplinary field of study",
+      "A purely technical discipline unrelated to the Arts",
+      "A branch of engineering",
+      "A form of computer hardware maintenance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the application of computers in Visual Arts within the Digital Humanities framework?",
+    "o": [
+      "Creating, exhibiting and analysing digital images and artworks",
+      "Only viewing traditional paintings without any digital involvement",
+      "Refusing to use any digital tools in art creation",
+      "Rejecting digital art as a valid form of expression"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The study of data analysis techniques in FAC 201 is intended to build students' capacity to:",
+    "o": [
+      "Engage computer in interdisciplinary research and data analysis",
+      "Avoid using computers in research",
+      "Rely solely on manual methods of analysis",
+      "Ignore data in favour of opinion"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of a Digital Humanities project in the Arts?",
+    "o": [
+      "A digital archive of Nigerian oral literature with searchable transcripts",
+      "A handwritten manuscript with no digital version",
+      "A physical exhibition with no digital documentation",
+      "A traditional performance that is never recorded"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In FAC 201, students are encouraged to recognise the potential of digital technologies for:",
+    "o": [
+      "Innovation, entrepreneurship, cultural preservation and the advancement of indigenous knowledge systems",
+      "Replacing all traditional knowledge with digital data",
+      "Abandoning indigenous languages",
+      "Eliminating cultural diversity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'digital divide' in the context of Digital Humanities refers to:",
+    "o": [
+      "The gap between those who have access to digital technologies and those who do not",
+      "The separation between hardware and software",
+      "The distinction between digital and analogue clocks",
+      "The division between different computer brands"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of critical thinking in Digital Humanities?",
+    "o": [
+      "Critical thinking is essential to interpret digital evidence, question technological choices and assess the implications of digital methods",
+      "Critical thinking is unnecessary because computers provide objective answers",
+      "Critical thinking should be replaced by algorithmic processing",
+      "Critical thinking has no place in Digital Humanities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to FAC 201, digital technologies in the Humanities can support:",
+    "o": [
+      "Research, teaching, cultural preservation and public engagement",
+      "Only administrative tasks",
+      "Only commercial activities",
+      "Only entertainment"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The ethical considerations associated with Digital Humanities include:",
+    "o": [
+      "Questions of data privacy, copyright, cultural sensitivity and the responsible use of technology",
+      "Only technical questions about hardware performance",
+      "Only financial questions about equipment costs",
+      "No ethical considerations at all"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between FAC 201 and the broader CCMAS curriculum for the Arts?",
+    "o": [
+      "FAC 201 is a core course designed to ensure Arts graduates have digital literacy and the ability to apply computer knowledge to their discipline",
+      "FAC 201 is an optional elective with no relevance to other courses",
+      "FAC 201 replaces all other Arts courses",
+      "FAC 201 is only for students who intend to become computer scientists"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'digital preservation' in Digital Humanities refers to:",
+    "o": [
+      "The process of maintaining and protecting digital materials over time to ensure continued access",
+      "The physical storage of paper documents",
+      "The deletion of digital files after a period",
+      "The conversion of digital files to paper only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of FAC 201, 'multimedia production' involves:",
+    "o": [
+      "Combining text, audio, images and video using digital tools",
+      "Using only one medium at a time",
+      "Avoiding all digital tools",
+      "Producing only printed materials"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a practical digital skill students are expected to develop in FAC 201?",
+    "o": [
+      "Using digital tools for data analysis, research and creative production",
+      "Only typing speed without analytical skills",
+      "Only social media browsing",
+      "Only playing computer games"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to the course description, Digital Humanities emerged as a result of:",
+    "o": [
+      "The rapid advancement of digital technologies and their engagement with Humanities disciplines",
+      "The decline of computer technology",
+      "The rejection of technology by Humanities scholars",
+      "The isolation of the Arts from other disciplines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'computational turn' in the Humanities?",
+    "o": [
+      "The increasing use of computational methods and digital tools in Humanities research and scholarship",
+      "The complete abandonment of computers in the Humanities",
+      "A physical rotation of computer equipment",
+      "A mathematical formula used in the Arts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The FAC 201 curriculum includes the study of digital tools and their applications in Humanities. This implies that students will:",
+    "o": [
+      "Learn to identify and use relevant digital tools for Humanities tasks",
+      "Only read about tools without any practical application",
+      "Avoid using any digital tools",
+      "Use tools without understanding their purpose"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'networking' in the context of FAC 201?",
+    "o": [
+      "Using digital platforms to connect, collaborate and share knowledge with others in the Arts and Humanities",
+      "Connecting physical computers with cables only",
+      "Socialising without any academic or professional purpose",
+      "Avoiding all forms of digital communication"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the Digital Humanities context, 'online publishing' refers to:",
+    "o": [
+      "Disseminating scholarly and creative work through digital platforms and the internet",
+      "Only printing books on paper",
+      "Publishing only in traditional academic journals",
+      "Avoiding all forms of publication"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'interdisciplinary' in relation to Digital Humanities?",
+    "o": [
+      "It draws on methods and perspectives from multiple disciplines, including the Arts, computer science and information studies",
+      "It is confined to a single discipline",
+      "It rejects all disciplinary knowledge",
+      "It is only concerned with one method of inquiry"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to FAC 201, digital technologies offer opportunities for the development of:",
+    "o": [
+      "Nigerian languages and cultures through documentation, preservation and promotion",
+      "Only European languages",
+      "Only English language content",
+      "The abandonment of indigenous languages"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'digital archive' in Digital Humanities refers to:",
+    "o": [
+      "A collection of digital materials organised and preserved for access and research",
+      "A physical room storing paper documents only",
+      "A database with no organisation",
+      "A collection of hardware components"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the relationship between FAC 201 and the development of practical digital skills?",
+    "o": [
+      "The course is intended to support classroom instruction, independent learning, academic research and the development of practical digital skills",
+      "The course is purely theoretical with no practical component",
+      "The course focuses only on memorisation of facts",
+      "The course has no connection to practical skills"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of FAC 201, what is the significance of 'critical examination of opportunities and challenges' associated with digital technologies?",
+    "o": [
+      "Students should recognise both the potential benefits and the limitations or risks of digital tools in the Arts",
+      "Students should accept all technology without question",
+      "Students should reject all digital technologies",
+      "Students should ignore the challenges of technology"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a challenge associated with the application of digital technologies in the Arts, as acknowledged in FAC 201?",
+    "o": [
+      "Issues of access, cost, technical skills and ethical considerations",
+      "There are no challenges at all",
+      "Digital technologies are always free and accessible to everyone",
+      "Technology always improves all aspects of the Arts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The FAC 201 curriculum encourages students to experiment with relevant digital tools and:",
+    "o": [
+      "Critically examine the opportunities and challenges associated with technological developments",
+      "Accept all technology without question",
+      "Reject all forms of digital technology",
+      "Ignore the limitations of technology"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Digital Humanities is best described as a field that sits at the intersection of:",
+    "o": [
+      "Computing, information technology and the traditional Humanities disciplines",
+      "Engineering, medicine and law",
+      "Agriculture, commerce and industry",
+      "Physics, chemistry and biology"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best explains why the Humanities need digital tools in the contemporary period?",
+    "o": [
+      "To manage, analyse and disseminate large amounts of cultural and textual data efficiently",
+      "To replace the need for reading and interpretation",
+      "To eliminate traditional research methods entirely",
+      "To convert all Arts disciplines into computer science"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'digitisation' in the context of the Arts refers to:",
+    "o": [
+      "Converting analogue materials such as books, photographs and recordings into digital formats",
+      "Deleting analogue materials permanently",
+      "Repairing physical books and manuscripts",
+      "Printing digital files on paper"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of a digital tool used in textual analysis in the Humanities?",
+    "o": [
+      "Concordance software that lists occurrences of words in a text",
+      "A printing press",
+      "A typewriter",
+      "A handloom"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'corpus' in Digital Humanities refers to:",
+    "o": [
+      "A structured collection of texts assembled for analysis",
+      "A type of computer virus",
+      "A physical body of water",
+      "A musical instrument"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'text mining' in the Humanities?",
+    "o": [
+      "Using computational techniques to extract patterns, themes and information from large collections of text",
+      "Copying and pasting text manually",
+      "Reading a single book from cover to cover",
+      "Printing text from a computer"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Metadata in the context of Digital Humanities refers to:",
+    "o": [
+      "Data that describes other data, such as author, date and subject of a digital object",
+      "The main content of a digital file",
+      "A type of computer hardware",
+      "A programming language"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best explains the significance of metadata for digital archives?",
+    "o": [
+      "It enables the organisation, searching and retrieval of digital objects",
+      "It increases the file size of digital objects only",
+      "It replaces the need for the actual content",
+      "It is irrelevant to digital archiving"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A Geographic Information System (GIS) may be used in Digital Humanities to:",
+    "o": [
+      "Map and analyse spatial relationships in historical or cultural data",
+      "Write poetry automatically",
+      "Translate languages without human input",
+      "Compose music without instruments"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'data visualisation' in Digital Humanities?",
+    "o": [
+      "Representing data graphically through charts, maps or diagrams to reveal patterns and insights",
+      "Storing data in a hidden folder",
+      "Deleting data after analysis",
+      "Encrypting data for security"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The use of timelines in Digital Humanities projects helps to:",
+    "o": [
+      "Show the chronological sequence and relationships of events visually",
+      "Replace the need for historical research",
+      "Eliminate all uncertainty in historical dating",
+      "Store files in chronological order"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a challenge of digitisation in the Humanities?",
+    "o": [
+      "The cost of equipment, training and ongoing digital preservation",
+      "The complete absence of any digital materials",
+      "The refusal of all students to use computers",
+      "The lack of any cultural materials to digitise"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Digital Humanities, 'open access' refers to:",
+    "o": [
+      "Making scholarly and cultural resources freely available online to all users",
+      "Restricting access to only wealthy institutions",
+      "Keeping all research secret",
+      "Charging high fees for digital content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'user interface' in digital applications?",
+    "o": [
+      "The point of interaction between the user and a digital device or software",
+      "The physical casing of a computer",
+      "The internal wiring of a machine",
+      "The programming code behind a website"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'digital literacy' refers to:",
+    "o": [
+      "The ability to find, evaluate, create and communicate information using digital technologies",
+      "The ability to read printed books only",
+      "The ability to repair computer hardware",
+      "The ability to write computer programs in assembly language"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of social media in the promotion of the Arts?",
+    "o": [
+      "It provides platforms for artists to reach wider audiences, share work and engage with communities",
+      "It has no relevance to the Arts",
+      "It replaces the need for artistic creation",
+      "It is only used for personal communication"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of FAC 201, 'entrepreneurship' through digital technologies in the Arts may involve:",
+    "o": [
+      "Using digital platforms to market, distribute and monetise creative works",
+      "Refusing to engage with any commercial activity",
+      "Avoiding all digital platforms",
+      "Relying only on traditional methods of selling art"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of digital technology supporting language documentation?",
+    "o": [
+      "Recording and transcribing endangered languages using audio and software tools",
+      "Speaking a language without recording it",
+      "Writing a language only on paper",
+      "Forgetting a language entirely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'cloud computing' in the context of the Arts refers to:",
+    "o": [
+      "Using remote servers over the internet to store, manage and process data",
+      "Computing in the sky without any devices",
+      "A type of painting technique",
+      "A form of stage lighting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of cloud storage for Digital Humanities projects?",
+    "o": [
+      "It enables collaboration, backup and access to data from anywhere with an internet connection",
+      "It eliminates the need for data backup",
+      "It restricts access to a single location",
+      "It increases the risk of total data loss with no recovery"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'artificial intelligence' (AI) in Digital Humanities may be applied to:",
+    "o": [
+      "Tasks such as text recognition, translation, pattern identification and content generation",
+      "Replacing all human scholars entirely",
+      "Eliminating the need for critical thinking",
+      "Destroying cultural heritage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the ethical concern of AI in the Arts and Humanities?",
+    "o": [
+      "Questions of originality, authorship, bias in algorithms and the potential displacement of human creativity",
+      "The complete lack of any ethical issues",
+      "The certainty that AI has no impact on creativity",
+      "The impossibility of using AI in the Arts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Digital Humanities, 'data curation' refers to:",
+    "o": [
+      "Selecting, organising, maintaining and preserving digital data for research and use",
+      "Deleting all data after collection",
+      "Copying data without any organisation",
+      "Ignoring data quality entirely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'interactive media' in the Arts?",
+    "o": [
+      "Digital media that allow users to engage actively with content, such as interactive installations or games",
+      "Media that cannot be interacted with",
+      "Traditional printed books",
+      "Radio broadcasts only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'virtual reality' (VR) in the context of the Arts refers to:",
+    "o": [
+      "Computer-generated environments that simulate physical presence and allow immersive interaction",
+      "A type of physical stage set",
+      "A traditional storytelling method",
+      "A form of printed illustration"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a potential application of VR in theatre and performance?",
+    "o": [
+      "Creating immersive digital environments for audiences to experience performances",
+      "Replacing all live actors permanently",
+      "Eliminating the need for scripts",
+      "Removing the audience from the theatre entirely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'digital divide' is significant in the context of Nigerian Digital Humanities because:",
+    "o": [
+      "Unequal access to digital technologies can exclude some communities from digital cultural participation",
+      "All Nigerians have equal access to digital technologies",
+      "Digital technologies are only used by the government",
+      "The divide only affects European countries"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'digital repatriation' in cultural heritage?",
+    "o": [
+      "Using digital technologies to return or make accessible cultural materials to their communities of origin",
+      "Physically transporting cultural objects to museums abroad",
+      "Destroying cultural materials in digital form",
+      "Selling cultural heritage online"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the context of FAC 201, 'e-learning' in the Arts refers to:",
+    "o": [
+      "Using digital technologies to support teaching and learning in Arts disciplines",
+      "Learning only from printed textbooks",
+      "Attending only face-to-face lectures",
+      "Avoiding all forms of technology in education"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a benefit of digital publishing for scholars in the Humanities?",
+    "o": [
+      "Faster dissemination, wider reach and the ability to include multimedia content",
+      "Slower publication processes",
+      "Restricted access to a small audience",
+      "The inability to include images or audio"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'hypertext' in Digital Humanities refers to:",
+    "o": [
+      "Text that contains links to other texts, allowing non-linear navigation",
+      "Text written in a straight line without links",
+      "A type of physical bookmark",
+      "A form of oral storytelling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'databases' in Digital Humanities research?",
+    "o": [
+      "Storing, organising and retrieving structured information for analysis",
+      "Storing only images without any text",
+      "Replacing the need for any research",
+      "Deleting all information after use"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'digital storytelling' as used in FAC 201?",
+    "o": [
+      "The use of digital media to create and share narratives that combine text, images, audio and video",
+      "Reading stories from printed books only",
+      "Telling stories without any digital element",
+      "Writing stories in longhand"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'content creation' in the digital Arts?",
+    "o": [
+      "Producing original digital material such as text, images, audio or video for creative or informational purposes",
+      "Copying existing works without alteration",
+      "Deleting digital content",
+      "Avoiding all creative activity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of how music can be created with computers?",
+    "o": [
+      "Using digital audio workstations to compose, record and produce music",
+      "Refusing to use any digital tools in music",
+      "Performing only acoustic instruments without recording",
+      "Listening to music without creating it"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'sound design' in digital theatre production?",
+    "o": [
+      "The creation and manipulation of audio elements to support a theatrical performance",
+      "The design of musical instruments",
+      "The writing of song lyrics",
+      "The arrangement of notes on a page"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a way computing can support research in literature?",
+    "o": [
+      "Searching and comparing texts across large digital collections",
+      "Reading texts without any analysis",
+      "Ignoring textual evidence entirely",
+      "Relying only on memory"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'digital edition' in literary studies?",
+    "o": [
+      "An electronic version of a text, often with annotations, searchability and multimedia features",
+      "A handwritten manuscript only",
+      "A printed book with no digital features",
+      "An oral performance of a text"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'data-driven research' in the Humanities?",
+    "o": [
+      "Research that uses quantitative or computational analysis of data to draw conclusions",
+      "Research based solely on personal opinion",
+      "Research that ignores all data",
+      "Research that relies only on intuition"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a potential risk of relying too heavily on digital tools in the Humanities?",
+    "o": [
+      "The risk of losing critical thinking and interpretive skills if technology is used uncritically",
+      "The complete elimination of all challenges",
+      "The certainty that all digital tools are flawless",
+      "The guaranteed improvement of all research outcomes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'digital infrastructure' in the context of the Arts?",
+    "o": [
+      "The hardware, software, networks and systems that support digital activities",
+      "The physical building of a theatre",
+      "The costumes worn by actors",
+      "The scripts used in performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'copyright' in digital creative work?",
+    "o": [
+      "The legal right of creators to control the use and distribution of their digital works",
+      "The right to copy any digital work without permission",
+      "The freedom to use any digital content without licence",
+      "The automatic transfer of ownership to the government"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the significance of 'Creative Commons' licences in Digital Humanities?",
+    "o": [
+      "They allow creators to share their work with specified permissions while retaining certain rights",
+      "They remove all copyright protections",
+      "They prevent anyone from using the work",
+      "They are only for commercial music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of 'digital curation' in museums and galleries?",
+    "o": [
+      "Managing, organising and presenting digital collections for public access and education",
+      "Storing physical artefacts only",
+      "Deleting digital records of collections",
+      "Preventing public access to collections"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a way digital technologies can enhance audience engagement in the Arts?",
+    "o": [
+      "Interactive websites, social media and mobile applications that connect audiences with artworks and performances",
+      "Restricting access to live performances only",
+      "Avoiding all forms of online communication",
+      "Refusing to engage with audiences digitally"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'online exhibition' in the Arts?",
+    "o": [
+      "A display of artworks or cultural materials presented on a digital platform",
+      "A physical exhibition in a gallery only",
+      "A private collection not shown to anyone",
+      "A live performance in a theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'digital activism' in the Arts and Humanities?",
+    "o": [
+      "Using digital platforms to advocate for social, political or cultural change",
+      "Using technology only for entertainment",
+      "Avoiding all forms of advocacy",
+      "Promoting only commercial interests"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a way that digital technologies can support the preservation of Nigerian cultural heritage?",
+    "o": [
+      "Creating digital archives of oral histories, languages, music and performances",
+      "Allowing cultural heritage to be lost without documentation",
+      "Refusing to use any digital tools for preservation",
+      "Destroying physical artefacts after digitisation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'digital citizenship' in the context of Digital Humanities?",
+    "o": [
+      "Responsible and ethical participation in digital society, including respect for others, privacy and copyright",
+      "The right to use digital technologies without any responsibility",
+      "The exclusion of certain groups from digital participation",
+      "The ownership of all digital content by one person"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to FAC 201, the successful application of digital technologies in the Arts requires:",
+    "o": [
+      "Balancing technical skills with ethical responsibility, disciplinary knowledge and critical interpretation",
+      "Technical skills only, without any ethical consideration",
+      "Ethical responsibility only, without any technical skills",
+      "Neither technical skills nor ethical responsibility"
+    ],
+    "a": 0
+  }
+]

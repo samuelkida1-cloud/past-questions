@@ -162,4 +162,26 @@ function list(a,cs){
  if(!cs.length){a.appendChild(h("p","muted","Courses for this level are coming soon."));return;}
  cs.forEach(function(c){card(a,c.code,c.title,function(){go(function(x){coursePage(x,c);},c.code);});});}
 </script>
+ <script>
+(function(){
+ var qa=false;
+ history.replaceState({d:1},"");
+ go=function(view,title){stack.push({view:view,title:title});history.pushState({d:stack.length},"");draw();};
+ $("back").onclick=function(){history.back();};
+ var _q=quiz;
+ quiz=function(c,mode,qs){
+  if(history.state&&history.state.q)history.replaceState({q:1},"");else history.pushState({q:1},"");
+  qa=true;_q(c,mode,qs);};
+ var _r=result;
+ result=function(){qa=false;_r.apply(null,arguments);};
+ window.addEventListener("popstate",function(e){
+  if(qa){
+   if(confirm("Leave this test? Your answers will not be saved.")){qa=false;stopTimer();draw();}
+   else history.pushState({q:1},"");
+   return;}
+  var d=(e.state&&e.state.d)||1;
+  while(stack.length>d)stack.pop();
+  draw();});
+})();
+ </script>
 </body></html>

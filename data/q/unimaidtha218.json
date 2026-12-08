@@ -1,0 +1,1012 @@
+[
+  {
+    "q": "The term 'scenography' in theatre is best defined as:",
+    "o": [
+      "The design and creation of the visual and spatial environment of a performance, including set, costume, lighting and sound",
+      "The writing of the script for a stage play",
+      "The management of the box office and ticket sales",
+      "The direction of actors during rehearsals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, the 'set design' primarily involves:",
+    "o": [
+      "Creating the physical environment in which the action of the play takes place",
+      "Selecting the cast for the production",
+      "Writing the musical score for the play",
+      "Managing the backstage crew"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'ground plan' in set design is:",
+    "o": [
+      "A bird's-eye view diagram showing the layout of the set, furniture and entrances on the stage floor",
+      "A drawing of the theatre's exterior",
+      "The schedule of the construction crew",
+      "A list of the props needed for the production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, a 'scale model' of a set is used to:",
+    "o": [
+      "Give the director and production team a three-dimensional preview of the set design",
+      "Measure the height of the actors",
+      "Calculate the ticket prices for the production",
+      "Test the acoustics of the theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'rendering' in set design refers to:",
+    "o": [
+      "A detailed, often coloured illustration of the set showing how it will appear in performance",
+      "The construction of the actual set on stage",
+      "The dismantling of the set after the final performance",
+      "The painting of the theatre walls"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a type of stage configuration relevant to set design?",
+    "o": [
+      "Proscenium arch, thrust and arena",
+      "Comedy, tragedy and farce",
+      "Act I, Act II and Act III",
+      "Matinee, evening and midnight"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In a proscenium arch theatre, the audience is positioned:",
+    "o": [
+      "On one side of the stage, viewing the action through a framed opening",
+      "On all four sides of the stage",
+      "On three sides of the stage",
+      "Behind the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'flats' in set construction refers to:",
+    "o": [
+      "Flat wooden or canvas panels used to build walls and scenery on stage",
+      "The shoes worn by actors",
+      "The horizontal sections of the lighting rig",
+      "The musical notes in the score"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'cyclorama' (cyc) in stage design is:",
+    "o": [
+      "A large, curved backdrop at the rear of the stage used for lighting effects and establishing sky or background",
+      "A rotating platform for scene changes",
+      "A type of stage curtain",
+      "A movable set piece representing furniture"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'fly system' in a theatre refers to:",
+    "o": [
+      "The rigging system of ropes and pulleys used to raise and lower scenery, curtains and lighting equipment above the stage",
+      "The system of fans used to cool the auditorium",
+      "The transport system for moving the audience",
+      "The method of distributing programmes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In set design, 'sightlines' are important because they:",
+    "o": [
+      "Determine what the audience can see from all seating positions",
+      "Measure the distance between the stage and the back wall",
+      "Indicate the direction of the stage lights",
+      "Show where the actors should stand"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'masking' in stage design refers to:",
+    "o": [
+      "Using scenery, curtains or drapes to hide backstage areas and technical equipment from the audience",
+      "Applying makeup to the actors",
+      "Covering the stage floor with a protective layer",
+      "Concealing the identity of the playwright"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'properties' (props) in theatre production?",
+    "o": [
+      "Objects used by actors on stage during a performance",
+      "The physical building of the theatre",
+      "The lighting and sound equipment",
+      "The costumes worn by the actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'set dressing' refers to:",
+    "o": [
+      "The small decorative items added to a set to make it look realistic and lived-in",
+      "The costumes worn by the actors",
+      "The lighting cues for a scene",
+      "The music played during scene changes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage lighting, the 'lighting plot' is:",
+    "o": [
+      "A detailed plan showing the position, type and focus of all lighting instruments for a production",
+      "The schedule of the lighting crew",
+      "The script of the play",
+      "The list of sound effects required"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'focusing' in stage lighting refers to:",
+    "o": [
+      "Adjusting and aiming lighting instruments to illuminate specific areas or performers",
+      "Writing the lighting cues into the script",
+      "Cleaning the lighting equipment",
+      "Purchasing new lighting instruments"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'lighting cue' in theatre is:",
+    "o": [
+      "A signal for a specific lighting change or effect to occur during the performance",
+      "A queue of people waiting to enter the theatre",
+      "A prompt for the actors to enter the stage",
+      "A note about the costumes in the programme"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'lighting designer' in theatre is responsible for:",
+    "o": [
+      "Creating the lighting concept and design that supports the production's mood, focus and visibility",
+      "Operating the sound system during the performance",
+      "Building the physical set",
+      "Writing the play's script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a function of stage lighting?",
+    "o": [
+      "Providing visibility, creating mood and atmosphere, and focusing attention",
+      "Cooling the actors during the performance",
+      "Amplifying the actors' voices",
+      "Projecting subtitles for the audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'wash' in stage lighting refers to:",
+    "o": [
+      "A broad, even coverage of light over a stage area",
+      "The cleaning of lighting equipment",
+      "A quick blackout between scenes",
+      "The sound of water effects"
+    ],
+    "a": 0
+  },
+  {
+    "q": "A 'spotlight' in stage lighting is used to:",
+    "o": [
+      "Isolate and highlight a specific performer or area on stage",
+      "Illuminate the entire stage evenly",
+      "Light the audience seating area",
+      "Create sound effects"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'gel' in stage lighting refers to:",
+    "o": [
+      "A coloured transparent filter placed in front of a lighting instrument to change the colour of the light",
+      "A type of stage adhesive",
+      "The gel used in the actors' hair",
+      "A sound-absorbing panel"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'gobo' in stage lighting is:",
+    "o": [
+      "A patterned template placed in a lighting instrument to project a design or texture",
+      "The control board for the sound system",
+      "A type of stage curtain",
+      "A microphone used for recording"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'fresnel' as a type of stage lighting instrument?",
+    "o": [
+      "A soft-edged spotlight commonly used for general stage washes",
+      "A hard-edged spotlight used for precise focusing",
+      "A strobe light used for special effects",
+      "A follow spot used to track performers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'profile spot' (or 'ellipsoidal reflector spotlight') in stage lighting refers to:",
+    "o": [
+      "A hard-edged spotlight capable of precise focusing and projecting gobos",
+      "A broad floodlight for general illumination",
+      "A strobe light for special effects",
+      "A strip light for lighting the cyclorama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'dimmer' in stage lighting is:",
+    "o": [
+      "A device that controls the brightness of lighting instruments",
+      "A tool for focusing lighting instruments",
+      "A gel used to colour light",
+      "A microphone for sound effects"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage lighting, 'blackout' refers to:",
+    "o": [
+      "A complete extinguishing of all stage lights, often to mark a scene change or dramatic pause",
+      "A power failure in the theatre",
+      "The painting of the stage floor black",
+      "A stage curtain of black colour"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'crossfade' in lighting and sound refers to:",
+    "o": [
+      "Simultaneously fading out one cue while fading in another",
+      "An abrupt change from one cue to another",
+      "The complete removal of all lighting",
+      "The mixing of two different colours"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a common colour used in stage lighting gels to create a warm, daytime or intimate atmosphere?",
+    "o": [
+      "Amber or warm tones",
+      "Blue or cool tones",
+      "Green",
+      "White"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound effects' in theatre production refers to:",
+    "o": [
+      "Sound elements created or reproduced to enhance the action, mood or realism of a scene",
+      "The music played during the interval",
+      "The actors' voices amplified by microphones",
+      "The applause of the audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'sound designer' in theatre is responsible for:",
+    "o": [
+      "Creating the soundscape, including music, effects and amplification, to support the production",
+      "Operating the curtain",
+      "Building the stage set",
+      "Writing the script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'soundscape' in theatre refers to:",
+    "o": [
+      "The total sound environment of a production, including dialogue, music, effects and ambient sounds",
+      "The landscape painted on the backdrop",
+      "The seating arrangement in the auditorium",
+      "The acoustic design of the theatre building"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'fade in' in sound production refers to:",
+    "o": [
+      "Gradually increasing the volume of a sound from silence to full level",
+      "Abruptly starting a sound at full volume",
+      "Gradually decreasing the volume of a sound to silence",
+      "Removing a sound entirely from the mix"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'fade out' in sound production refers to:",
+    "o": [
+      "Gradually decreasing the volume of a sound until it is no longer heard",
+      "Abruptly stopping a sound",
+      "Increasing the volume of a sound",
+      "Recording a sound effect for the first time"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre, 'live sound' refers to:",
+    "o": [
+      "Sound produced in real time by performers or musicians during the performance",
+      "Sound played from a recorded source",
+      "Sound effects created in the studio",
+      "The sound of the audience's applause"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'pre-recorded sound' in theatre refers to:",
+    "o": [
+      "Sound effects or music that are recorded in advance and played back during the performance",
+      "Sound produced by live musicians on stage",
+      "The actors' spoken dialogue",
+      "The sound of stage machinery"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'radio microphone' (lavalier) in theatre is used to:",
+    "o": [
+      "Amplify the actor's voice without the restriction of cables",
+      "Light the actor's face",
+      "Record the audience's reactions",
+      "Control the stage machinery"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'feedback' in sound production refers to:",
+    "o": [
+      "A high-pitched squeal caused by a microphone picking up sound from its own speaker",
+      "The audience's applause at the end of the show",
+      "The actors' reactions to each other",
+      "The sound of the stage curtain closing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'mixing' in sound production refers to:",
+    "o": [
+      "Balancing and combining multiple audio sources to create the final sound output",
+      "Recording sound on location",
+      "Writing the musical score",
+      "Building the soundproofing of the theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the role of the 'sound operator' in a theatre production?",
+    "o": [
+      "To execute the sound cues and manage the sound system during performances",
+      "To design the set and costumes",
+      "To direct the actors on stage",
+      "To write the play's script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound reinforcement' in theatre refers to:",
+    "o": [
+      "The amplification of live sound so that it is clearly heard by the entire audience",
+      "The strengthening of the theatre building's walls",
+      "The reinforcement of the actors' costumes",
+      "The use of sound to reinforce the stage floor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a type of sound effect commonly used in theatre?",
+    "o": [
+      "Thunder, rain, doorbells and footsteps",
+      "Gel, gobo and fresnel",
+      "Flats, cyclorama and battens",
+      "Cues, plots and renderings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, the term 'concept' refers to:",
+    "o": [
+      "The unifying idea or vision that guides the design of the production",
+      "The final construction of the set",
+      "The list of props required for the production",
+      "The schedule of the technical crew"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'cue-to-cue rehearsal' in technical theatre is:",
+    "o": [
+      "A rehearsal that focuses on technical cues, often skipping dialogue to perfect the timing of lighting and sound changes",
+      "A full rehearsal of the entire play from beginning to end",
+      "A rehearsal where actors learn their lines for the first time",
+      "A rehearsal exclusively for the musicians"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'technical rehearsal' (tech rehearsal) in theatre is important because it:",
+    "o": [
+      "Integrates all technical elements—lighting, sound, set changes and cues—with the performance",
+      "Replaces the need for dress rehearsals",
+      "Is performed without the actors present",
+      "Is only for the lighting crew"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, the 'stage picture' refers to:",
+    "o": [
+      "The visual composition of actors, sets and objects as seen by the audience at any given moment",
+      "The photographs taken during the performance",
+      "The painting displayed in the theatre lobby",
+      "The design of the programme cover"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'atmosphere' in scenography refers to:",
+    "o": [
+      "The mood or emotional quality created by the visual and auditory design of a scene",
+      "The air quality in the theatre",
+      "The altitude of the theatre building",
+      "The temperature of the stage lighting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'focus' in lighting design refers to:",
+    "o": [
+      "Directing the audience's attention to a particular area, actor or action on stage",
+      "The clarity of the actors' speech",
+      "The sharpness of the stage's painted backdrop",
+      "The centre of the stage floor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In lighting design, 'colour temperature' is important because it:",
+    "o": [
+      "Affects the mood and perceived warmth or coolness of the lighting",
+      "Determines the brightness of the lights",
+      "Controls the sound effects",
+      "Changes the colour of the actors' costumes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'mood lighting' in theatre?",
+    "o": [
+      "Lighting used to create a specific emotional atmosphere, such as romance, tension or melancholy",
+      "Lighting that illuminates the auditorium for the audience",
+      "Lighting used only during scene changes",
+      "Lighting that is entirely white and neutral"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound plot' in theatre refers to:",
+    "o": [
+      "A plan listing all sound cues and effects required for the production",
+      "The physical layout of the sound equipment",
+      "The script for the sound designer",
+      "The musical score of the play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'ambient sound' in theatre production refers to:",
+    "o": [
+      "Background sound that creates the atmosphere of the scene's location",
+      "The sound of the actors' footsteps",
+      "The musical score played during the performance",
+      "The sound of the audience settling into their seats"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound effects operator' in a theatre production is responsible for:",
+    "o": [
+      "Playing the pre-recorded sound effects at the correct cues during the performance",
+      "Designing the sound plot",
+      "Writing the musical score",
+      "Building the soundproofing of the theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, the term 'collaboration' is important because:",
+    "o": [
+      "Set, costume, lighting and sound designers must work together to create a unified production concept",
+      "Each designer works in complete isolation",
+      "The director has no role in design decisions",
+      "The actors design all the technical elements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'production meeting' in theatre is:",
+    "o": [
+      "A meeting where the director and design team discuss and coordinate the visual, lighting, sound and staging elements",
+      "A meeting of the actors to rehearse lines",
+      "A meeting of the audience before the show",
+      "A meeting of the box office staff"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of a 'special effect' used in lighting?",
+    "o": [
+      "Strobe lighting or lightning effects",
+      "A standard wash of light",
+      "A spotlight on a single actor",
+      "General stage illumination"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'practical' in theatre production often refers to:",
+    "o": [
+      "A prop or set element that functions as it would in real life, such as a working lamp or a running tap",
+      "A rehearsal without technical elements",
+      "A theoretical discussion about the play",
+      "A performance without an audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'sound cue sheet' in a theatre production is:",
+    "o": [
+      "A document listing each sound cue, its timing and the required audio element",
+      "A list of the sound crew's names",
+      "The schedule of the sound rehearsals",
+      "The purchase order for sound equipment"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In lighting design, the 'front light' refers to:",
+    "o": [
+      "Lighting positioned in front of the stage, illuminating the actors' faces from the audience's perspective",
+      "Lighting positioned at the back of the stage",
+      "Lighting from directly above the stage",
+      "Lighting from below the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'backlight' in lighting design refers to:",
+    "o": [
+      "Lighting from behind the subject, creating separation from the background",
+      "Lighting from the front of the stage",
+      "Lighting the audience area",
+      "Lighting from directly above the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sidelight' in lighting design refers to:",
+    "o": [
+      "Lighting coming from the sides of the stage, often used for modelling and creating depth",
+      "Lighting from the front of the stage",
+      "Lighting from behind the subject",
+      "Lighting from the ceiling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'top light' in lighting design refers to:",
+    "o": [
+      "Lighting positioned directly above the stage, often used for general illumination and special effects",
+      "Lighting from the front of the stage",
+      "Lighting from behind the subject",
+      "Lighting from the sides"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, 'scale' and 'proportion' are important because:",
+    "o": [
+      "They ensure that the set and objects relate convincingly to the actors and the stage space",
+      "They determine the number of actors in the play",
+      "They measure the loudness of the sound effects",
+      "They establish the ticket prices for the production"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'texture' in set design refers to:",
+    "o": [
+      "The surface quality of materials used in the set, affecting its visual and tactile appearance",
+      "The speed of the scene changes",
+      "The volume of the sound effects",
+      "The colour of the lighting gels"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'atmospheric sound' in theatre?",
+    "o": [
+      "Sound used to create the environment and mood of a scene, such as wind, rain or city noise",
+      "The actors' spoken dialogue",
+      "The music played during the interval",
+      "The sound of the audience's applause"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound bridge' in theatre and film refers to:",
+    "o": [
+      "Audio that continues across a transition between scenes, linking them together",
+      "A physical bridge built for the actors to walk on",
+      "A device for connecting microphones",
+      "The interval between two acts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre production, the 'sound system' includes:",
+    "o": [
+      "Microphones, speakers, amplifiers, mixing consoles and playback devices",
+      "The seating arrangement of the auditorium",
+      "The lighting instruments and dimmers",
+      "The set and props"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'equalisation' (EQ) in sound production refers to:",
+    "o": [
+      "Adjusting the balance of different frequencies in an audio signal",
+      "Balancing the volume of the stage lights",
+      "Equalising the actors' costumes",
+      "Setting the ticket prices equally"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'sound design for theatre' as a creative practice?",
+    "o": [
+      "Conceptualising and creating an audio environment that supports the narrative, mood and themes of the production",
+      "Only operating the sound equipment during performances",
+      "Only recording the actors' lines",
+      "Only selecting background music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'proscenium opening' in a theatre refers to:",
+    "o": [
+      "The framed opening through which the audience views the stage",
+      "The backstage area where the actors wait",
+      "The area where the orchestra sits",
+      "The entrance to the auditorium"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'wings' in a proscenium theatre refers to:",
+    "o": [
+      "The offstage areas to the left and right of the stage, hidden from the audience",
+      "The decorative features on the front curtain",
+      "The lighting rigs above the stage",
+      "The seating areas on the sides of the auditorium"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes a 'set change' in theatre?",
+    "o": [
+      "The process of changing the scenery, props and stage arrangement between scenes or acts",
+      "The change of actors' costumes between scenes",
+      "The change of lighting cues during a performance",
+      "The change in ticket prices for different performances"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'fly crew' in theatre refers to:",
+    "o": [
+      "The technicians responsible for operating the fly system to raise and lower scenery",
+      "The actors who perform aerial stunts",
+      "The musicians in the orchestra pit",
+      "The front-of-house staff"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, 'research' before design is important because it:",
+    "o": [
+      "Informs the design with accurate period, historical or contextual details",
+      "Replaces the need for any design work",
+      "Is only required for lighting design",
+      "Determines the actors' salaries"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'maquette' in set design refers to:",
+    "o": [
+      "A scale model of the set used for presentation and planning",
+      "A type of stage curtain",
+      "A lighting instrument",
+      "A sound effect"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key function of sound effects in a theatre production?",
+    "o": [
+      "To enhance realism, create atmosphere and support the emotional impact of the action",
+      "To replace the actors' dialogue",
+      "To light the stage",
+      "To manage the audience's movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre production, the 'cuing' of lighting and sound is typically the responsibility of:",
+    "o": [
+      "The stage manager and the relevant technical operators",
+      "The actors on stage",
+      "The audience",
+      "The box office staff"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound effect' can be produced by:",
+    "o": [
+      "Live performance, recorded playback or digital synthesis",
+      "Only live musicians",
+      "Only the actors' voices",
+      "Only the lighting crew"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The 'colour wheel' in lighting design is used to:",
+    "o": [
+      "Understand how colours mix and complement each other when selecting lighting gels",
+      "Measure the temperature of the stage",
+      "Determine the volume of the sound effects",
+      "Calculate the dimensions of the set"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the term 'warmth' in lighting design?",
+    "o": [
+      "The use of amber and red tones to create a cosy or intimate atmosphere",
+      "The physical temperature of the lighting instruments",
+      "The brightness of the lighting",
+      "The speed of the lighting changes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'coolness' in lighting design refers to:",
+    "o": [
+      "The use of blue and green tones to create a cold, distant or eerie atmosphere",
+      "The temperature of the theatre's air conditioning",
+      "The dimness of the lighting",
+      "The speed of the scene changes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre production, 'sound balance' refers to:",
+    "o": [
+      "Ensuring that all audio elements are at appropriate levels relative to one another",
+      "Balancing the sound equipment on the stage",
+      "The equal distribution of sound effects throughout the play",
+      "The cost of the sound equipment"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound designer's plot' or 'sound plot' includes:",
+    "o": [
+      "A list of all sound cues, their content, timing and playback requirements",
+      "The budget for the sound equipment",
+      "The names of the sound crew",
+      "The schedule of the sound rehearsals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'pitch' in sound refers to:",
+    "o": [
+      "The highness or lowness of a sound, determined by its frequency",
+      "The volume of the sound",
+      "The duration of the sound",
+      "The location of the sound source"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, the term 'environmental design' refers to:",
+    "o": [
+      "Designing the entire performance space, including the stage and sometimes the audience area",
+      "Designing the costumes only",
+      "Designing the lighting only",
+      "Designing the sound only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'strike' in theatre production refers to:",
+    "o": [
+      "The dismantling and removal of the set and technical equipment after the final performance",
+      "The actors' first entrance on stage",
+      "The lighting cue for the final scene",
+      "The sound effect for a thunderstorm"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes 'rehearsal props'?",
+    "o": [
+      "Substitute props used during rehearsals before the actual performance props are available",
+      "Props used only during the performance",
+      "Props that are never used in the production",
+      "Props designed by the actors themselves"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre, 'technical elements' typically include:",
+    "o": [
+      "Set, lighting, sound, costumes and props",
+      "Only the actors and director",
+      "Only the script and the playwright",
+      "Only the audience and the box office"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'design concept presentation' in scenography refers to:",
+    "o": [
+      "The formal presentation of design ideas, renderings and models to the director and production team",
+      "The final performance of the production",
+      "The construction of the set",
+      "The strike of the set"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is an example of 'sound reinforcement' in a large theatre?",
+    "o": [
+      "Using microphones and speakers to amplify the actors' voices so they can be heard throughout the auditorium",
+      "Building acoustic panels to absorb sound",
+      "Using a megaphone to address the audience",
+      "Playing pre-recorded applause"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound design' in theatre differs from 'sound engineering' because sound design:",
+    "o": [
+      "Focuses on the creative and conceptual use of sound in the production",
+      "Only involves technical operation of equipment",
+      "Is only concerned with repairing sound equipment",
+      "Is only about recording dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, the term 'atmospheric perspective' in set design refers to:",
+    "o": [
+      "Creating an illusion of depth by using colour and texture that becomes lighter and less detailed in the distance",
+      "The use of perspective drawing in the script",
+      "The arrangement of the audience seating",
+      "The acoustic design of the theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'lighting state' in stage lighting refers to:",
+    "o": [
+      "A specific combination of lighting levels and colours used for a particular moment in the performance",
+      "The condition of the lighting equipment",
+      "The location of the lighting console",
+      "The political state of the theatre company"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following best describes the 'role of sound in creating tension' in a theatrical performance?",
+    "o": [
+      "Sound can build suspense through increasing volume, dissonant tones or unsettling effects",
+      "Sound has no effect on the audience's emotions",
+      "Sound should always be loud and cheerful",
+      "Sound should be eliminated during tense scenes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'stage machinery' in theatre refers to:",
+    "o": [
+      "Mechanical systems used to move scenery, revolve the stage or create special effects",
+      "The tools used by the actors",
+      "The lighting equipment",
+      "The sound equipment"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenography, the term 'colour palette' refers to:",
+    "o": [
+      "The range of colours selected and used consistently in the design of a production",
+      "The artist's paint box",
+      "The lighting gels available in stock",
+      "The actors' costume colours only"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sound dramaturgy' in theatre refers to:",
+    "o": [
+      "The dramaturgical analysis and integration of sound elements into the narrative and thematic structure of a production",
+      "The writing of the sound effects script",
+      "The repair of sound equipment",
+      "The management of the sound crew"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'sight and sound' in theatre production emphasises:",
+    "o": [
+      "The integrated use of visual and auditory elements to create a cohesive theatrical experience",
+      "The separation of visual and auditory elements",
+      "The use of only visual elements",
+      "The use of only sound elements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre production, 'sound effects cues' are documented in the:",
+    "o": [
+      "Prompt book, alongside lighting cues and other technical notes",
+      "Actors' scripts only",
+      "The audience programme",
+      "The box office records"
+    ],
+    "a": 0
+  },
+  {
+    "q": "The term 'soundscape composition' in theatre refers to:",
+    "o": [
+      "The creative assembly of sound elements to form a coherent audio environment for the production",
+      "The writing of a musical score",
+      "The construction of acoustic panels",
+      "The operation of the mixing console"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a key consideration when designing sound for a theatre production?",
+    "o": [
+      "The acoustic properties of the venue and the audibility of sound for all audience members",
+      "The cost of the sound equipment only",
+      "The colour of the sound equipment",
+      "The number of sound crew members"
+    ],
+    "a": 0
+  }
+]

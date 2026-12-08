@@ -7,13 +7,16 @@
 {"code":"ENT211","title":"Entrepreneurship and Innovation"},
 {"code":"ENT311","title":"Venture Creation"}]},
 "faculties":[
-{"id":"arts","name":"Faculty of Arts",
+{"name":"Faculty of Arts","levelCount":4,
 "common":{"name":"Faculty courses (FAC)","courses":[
 {"code":"FAC201","title":"Digital Humanities: Application of Computer to the Arts"},
 {"code":"FAC202","title":"The Arts and Other Disciplines"},
 {"code":"FAC301","title":"Research Methods in the Arts"},
 {"code":"FAC302","title":"Theories in the Humanities"}]},
-"departments":[{"id":"theatre","name":"Theatre Arts","levels":[
+"departments":[
+{"name":"Arabic Studies"},{"name":"English and Literary Studies"},{"name":"French"},{"name":"Hausa"},
+{"name":"History and Strategic Studies"},{"name":"Islamic Studies"},{"name":"Kanuri"},{"name":"Language and Linguistics"},
+{"name":"Theatre Arts","levels":[
 {"level":100,"courses":[
 {"code":"THA101","title":"Theatre Arts Workshop I"},
 {"code":"THA102","title":"History of the Theatre I"},
@@ -48,9 +51,46 @@
 {"code":"THA306","title":"Theatre Entrepreneurship"},
 {"code":"UNIMAID-THA356","title":"Digital Musical Production"},
 {"code":"UNIMAID-THA357","title":"Design & Theatre Technology"},
-{"code":"UNIMAID-THA358","title":"Film & TV Directing"}]}]}]},
-{"id":"law","name":"Faculty of Law","departments":[]},
-{"id":"education","name":"Faculty of Education","departments":[]},
-{"id":"science","name":"Faculty of Science","departments":[]},
-{"id":"social","name":"Faculty of Social Sciences","departments":[]}
+{"code":"UNIMAID-THA358","title":"Film & TV Directing"}]},
+{"level":400,"courses":[]}]}]},
+{"name":"Faculty of Agricultural Science","levelCount":5,"departments":[
+{"name":"Agricultural Economics"},{"name":"Agricultural Extension Services"},{"name":"Animal Science"},{"name":"Crop Production"},
+{"name":"Crop Protection"},{"name":"Fisheries"},{"name":"Forestry and Wildlife"},{"name":"Soil Science"}]},
+{"name":"Faculty of Communications and Media Studies","levelCount":4,"departments":[
+{"name":"Journalism"},{"name":"Broadcasting"},{"name":"Film"},{"name":"Mass Communication"}]},
+{"name":"Faculty of Education","levelCount":4,"departments":[
+{"name":"Education (subject combinations)"},{"name":"Adult Education"},{"name":"Library and Information Science"},
+{"name":"Physical and Health Education"},{"name":"Continuing Education and Extension Services"}]},
+{"name":"Faculty of Engineering","levelCount":5,"departments":[
+{"name":"Agricultural and Environmental Resources Engineering"},{"name":"Chemical Engineering"},
+{"name":"Civil and Water Resources Engineering"},{"name":"Computer Engineering"},
+{"name":"Electrical and Electronics Engineering"},{"name":"Mechanical Engineering"},
+{"name":"Petroleum and Gas Engineering"},{"name":"Food Science and Technology"}]},
+{"name":"Faculty of Environmental Studies","levelCount":5,"departments":[
+{"name":"Architecture"},{"name":"Building"},{"name":"Industrial Design"},{"name":"Surveying and Geomatics"},
+{"name":"Urban and Regional Planning"},{"name":"Fine Arts"}]},
+{"name":"Faculty of Law","levelCount":5,"departments":[
+{"name":"Private Law"},{"name":"Public Law"},{"name":"Sharia Law"}]},
+{"name":"Faculty of Life Sciences","levelCount":4,"departments":[
+{"name":"Biochemistry"},{"name":"Biology"},{"name":"Biotechnology"},{"name":"Botany"},
+{"name":"Environmental Biology"},{"name":"Microbiology"},{"name":"Zoology"}]},
+{"name":"Faculty of Management Sciences","levelCount":4,"departments":[
+{"name":"Accountancy"},{"name":"Banking and Finance"},{"name":"Business Administration"},
+{"name":"Entrepreneurship"},{"name":"Marketing"},{"name":"Public Administration"}]},
+{"name":"Faculty of Pharmacy","levelCount":5,"departments":[
+{"name":"Pharmaceutics and Pharmaceutical Microbiology"},{"name":"Pharmacology and Toxicology"},{"name":"Pharmacognosy"},
+{"name":"Pharmaceutical Chemistry"},{"name":"Clinical Pharmacy and Pharmacy Administration"}]},
+{"name":"Faculty of Physical Sciences","levelCount":4,"departments":[
+{"name":"Chemistry"},{"name":"Physics"},{"name":"Mathematics"},{"name":"Statistics"}]},
+{"name":"Faculty of Social Sciences","levelCount":4,"departments":[
+{"name":"Economics"},{"name":"Geography"},{"name":"Mass Communication"},{"name":"Political Science"},
+{"name":"Psychology"},{"name":"Sociology and Anthropology"}]},
+{"name":"Faculty of Veterinary Medicine","levelCount":6,"departments":[
+{"name":"Veterinary Anatomy"},{"name":"Veterinary Pathology"},{"name":"Veterinary Physiology, Pharmacology and Biochemistry"},
+{"name":"Veterinary Microbiology and Parasitology"},{"name":"Veterinary Public Health and Preventive Medicine"},
+{"name":"Veterinary Surgery and Theriogenology"}]},
+{"name":"College of Medical Sciences","levelCount":6,"departments":[
+{"name":"Medicine and Surgery (MBBS)"},{"name":"Dentistry (BDS)"},{"name":"Nursing Science"},{"name":"Medical Laboratory Science"},
+{"name":"Medical Radiography"},{"name":"Medical Rehabilitation (Physiotherapy)"},{"name":"Human Anatomy"},
+{"name":"Human Physiology"},{"name":"Nutrition and Dietetics"},{"name":"Ear, Nose and Throat Surgery"}]}
 ]}

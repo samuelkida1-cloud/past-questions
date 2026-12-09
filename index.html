@@ -58,6 +58,10 @@ h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font
 .level-pill:active{transform:scale(0.96);}
 .level-pill small{display:block;font-size:12px;font-weight:600;color:#667;margin-top:4px;}
 
+/* Ad Space on Levels Screen */
+.ad-spot-levels { width: 100%; display: flex; justify-content: center; margin-bottom: 15px; }
+.ad-spot-levels iframe { width: 300px; height: 250px; border: none; border-radius: 16px; background: rgba(255,255,255,0.4); box-shadow: 0 4px 12px rgba(0,0,0,.05); }
+
 /* Modal & Drawer styles */
 #menuBtn{width:42px;height:42px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);color:#1a73e8;font-size:22px;font-weight:bold;cursor:pointer;display:flex;align-items:center;justify-content:center;}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);z-index:50;opacity:0;pointer-events:none;transition:opacity .3s;}
@@ -143,6 +147,7 @@ body.dark .level-pill small{color:#9fb0d0;}
 body.dark .avatar-preview{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2);}
 body.dark .ad-box{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1);}
 body.dark #bottomAdSpace{background:rgba(18,26,46,.95);border-top:1px solid rgba(255,255,255,.1);}
+body.dark .ad-spot-levels iframe{background:rgba(255,255,255,.05);}
 @media (prefers-reduced-motion:reduce){body.dark{animation:none}}
 </style></head>
 <body>
@@ -649,9 +654,33 @@ function faculty(a,f){
  a.appendChild(grid);
 }
 
-/* --- BEAUTIFUL LEVEL SCREEN --- */
+/* --- BEAUTIFUL LEVEL SCREEN (WITH SECOND PROVIDER AD) --- */
 function dept(a,d,f){
  a.appendChild(h("h2", null, d.name + " Levels"));
+
+ // =========================================================
+ // 🔥 AD SPACE FOR SECOND PROVIDER (Monetag Vignette)
+ // =========================================================
+ var adContainer = h("div", "ad-spot-levels");
+ var iframe = document.createElement('iframe');
+ adContainer.appendChild(iframe);
+ a.appendChild(adContainer);
+
+ var doc = iframe.contentWindow.document;
+ doc.open();
+ doc.write(`
+   <html>
+     <head>
+       <style>body { margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; height: 100vh; background: transparent; }</style>
+     </head>
+     <body>
+       <script>(function(s){s.dataset.zone='12458123',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))<\/script>
+     </body>
+   </html>
+ `);
+ doc.close();
+ // =========================================================
+
  var ls = d.levels;
  if(!ls){ ls=[]; for(var i=1;i<=(f.levelCount||4);i++) ls.push({level:i*100,courses:[]}); }
  

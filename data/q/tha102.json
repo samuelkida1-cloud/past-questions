@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "In classical Greek theatre history, what was the 'theatron'?",
+    "o": [
+      "The tiered seating area where spectators sat to watch performances, literally meaning 'seeing place'",
+      "The circular dancing and singing floor at the center of the performance space",
+      "The backstage dressing room used for changing masks and robes",
+      "The raised wooden altar placed outside the city gates"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which term describes the circular or semi-circular performance space at the heart of a classical Greek theatre where the chorus sang and danced?",
+    "o": [
+      "Orchestra",
+      "Parodos",
+      "Proscenium",
+      "Vomitorium"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre architecture, what was the 'skene'?",
+    "o": [
+      "A rectangular building behind the orchestra used for entrances/exits, costume changes, and a visual backdrop",
+      "A portable cart pulled through streets during winter festivals",
+      "The front-row stone bench reserved exclusively for visiting ambassadors",
+      "A rope-and-pulley system used only in modern arena stages"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is traditionally credited in Greek theatrical legend as the first actor to step out from the dithyrambic chorus and engage in dialogue?",
+    "o": [
+      "Thespis",
+      "Vitruvius",
+      "Molière",
+      "Stanislavski"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did Roman theatre staging and entertainment generally differ from classical Greek theatre?",
+    "o": [
+      "Roman theatre often combined freestanding stone/wood structures, elaborate spectacle, gladiatorial/arena events, mimes, and stock-character comedy and tragedy",
+      "Roman theatre strictly banned all scenery, music, and comic plays",
+      "Roman theatre was performed exclusively inside private bedrooms without audiences",
+      "Roman theatre eliminated all dialogue in favor of silent gymnastics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Medieval European theatre history, what were 'mystery plays' (or cycle plays)?",
+    "o": [
+      "Dramatic enactments depicting biblical stories—from Creation and the Fall to the Last Judgment—often staged by trade guilds",
+      "Secular court masquerades performed solely in Latin by university professors",
+      "Silent sword dances performed inside castles without religious themes",
+      "Modern radio dramas broadcast during political elections"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguished Medieval 'morality plays' (such as 'Everyman') from mystery plays?",
+    "o": [
+      "Morality plays used allegorical figures—such as Virtue, Vice, Fellowship, and Good Deeds—to dramatize moral temptation, repentance, and salvation",
+      "Morality plays retold ancient Roman military battles using real chariots",
+      "Morality plays were written exclusively for children's birthday parties",
+      "Morality plays banned all moral lessons and focused on kitchen recipes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Italian Renaissance theatrical innovation introduced perspective-painted scenic flats and wings angled to create an illusion of depth on stage?",
+    "o": [
+      "Perspective scenery and wing-and-groove staging",
+      "The medieval pageant wagon",
+      "The open Elizabethan courtyard pit",
+      "The classical Greek dithyramb"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was 'Commedia dell'arte', which flourished in Italy from the sixteenth century and influenced European theatre?",
+    "o": [
+      "A form of improvised or scenario-guided comedy performed by professional troupes using recurring stock characters (such as Arlecchino and Pantalone) and masks",
+      "A solemn tragedy written in strict ancient Greek without humor or improvisation",
+      "A silent architectural blueprint for building opera houses",
+      "A liturgical chant sung solely by monks in monasteries"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How was a typical public playhouse of the Elizabethan/Jacobean era (such as the Globe in London) spatially organized?",
+    "o": [
+      "Around a thrust stage projecting into an unroofed yard for standing groundlings, surrounded by multi-tiered galleries and a tiring house behind",
+      "Around a sunken orchestra pit hidden behind a heavy velvet proscenium curtain",
+      "Inside a darkened modern black-box room with movable digital screens",
+      "Along a single straight line of benches facing away from the actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In English Restoration theatre (post-1660), what major shift occurred in stage performance compared to the Elizabethan era?",
+    "o": [
+      "Women were permitted to appear professionally as actresses on public stages, alongside indoor proscenium theatres, movable painted scenery, and comedy of manners",
+      "All indoor theatres were demolished in favor of open-air medieval pageant wagons",
+      "Plays were performed exclusively in ancient Latin by boys' choir schools",
+      "Lighting, scenery, and costumes were legally abolished by royal decree"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'proscenium arch' stage, which became standard across European theatres from the Renaissance into the 19th century?",
+    "o": [
+      "A framed architectural opening separating the stage from the auditorium, creating a 'picture-frame' illusion for painted scenery and stage action",
+      "A circular stone pit where spectators stood around a central altar",
+      "A mobile wooden cart pushed through town squares during religious festivals",
+      "A backstage storeroom for holding swords and shields"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Japanese theatre history, what distinguishes 'Noh' drama from 'Kabuki'?",
+    "o": [
+      "Noh is a stylized, aristocratic, masked musical dance-drama rooted in Zen aesthetics and slow ritual movement, whereas Kabuki is a vibrant, popular theatre known for bold makeup (kumadori), spectacle, and dynamic acting",
+      "Noh uses modern electric guitars and slapstick comedy, whereas Kabuki is performed in complete silence",
+      "Noh was invented in twentieth-century New York, whereas Kabuki began in ancient Greece",
+      "Both forms strictly forbid music, dance, and stylized movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'Bunraku' in traditional Japanese theatre history?",
+    "o": [
+      "A classical puppet theatre form in which large, intricate puppets are manipulated in full view by three black-robed puppeteers accompanied by a chanter (tayu) and shamisen music",
+      "An outdoor acrobatic circus performed on horseback",
+      "A silent shadow play projected through colored glass lanterns",
+      "A medieval court debate conducted without props or music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Indian theatre history, what is the 'Natyashastra' (attributed to Bharata Muni)?",
+    "o": [
+      "An encyclopedic Sanskrit treatise on drama, acting, stage architecture, music, dance, and the aesthetic theory of 'rasa' (emotional essence)",
+      "A Roman architectural manual for building aqueducts",
+      "A medieval English guild register for mystery play carpenters",
+      "A nineteenth-century French manifest on naturalistic stage lighting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did pre-colonial African performance traditions (such as festival drama, masquerades, ritual enactments, and griot/oral storytelling) function in society?",
+    "o": [
+      "As communal, participatory art integrating music, dance, mask, poetry, and enactment for social cohesion, historical memory, spiritual expression, and moral instruction",
+      "As silent commercial plays performed behind velvet curtains for ticket-buying elites only",
+      "As written five-act scripts printed on paper before any European or Arabic contact",
+      "As solitary reading exercises forbidden in public spaces"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval European staging, what were 'mansions' and 'platea' in simultaneous staging?",
+    "o": [
+      "Mansions were scenic booths or structures representing specific locations (such as Heaven, Hell, or Jerusalem), while the platea was the open neutral playing area in front of them",
+      "Mansions were VIP ticket offices, while the platea was the dressing room for musicians",
+      "Mansions were trapdoors under the floor, while the platea was the theatre roof",
+      "Mansions were printed scripts, while the platea was the rehearsal hall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was a 'pageant wagon' in medieval English cycle plays?",
+    "o": [
+      "A mobile, multi-level wheeled stage pulled along a procession route to perform sequential biblical episodes at designated stations in a town",
+      "A luxury carriage used to transport kings to indoor opera houses",
+      "A wooden rack for drying painted canvas backdrops",
+      "A small hand-held puppet booth carried by a single street performer"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which nineteenth-century theatrical movement reacted against romantic melodrama by demanding everyday settings, contemporary social issues, lifelike dialogue, and psychological plausibility?",
+    "o": [
+      "Realism",
+      "Medieval liturgical drama",
+      "Classical Greek dithyramb",
+      "Italian Renaissance intermezzi"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who is widely regarded as the 'Father of Modern Realism' in theatre history for plays such as 'A Doll's House' and 'Ghosts'?",
+    "o": [
+      "Henrik Ibsen",
+      "Aeschylus",
+      "Plautus",
+      "Ben Jonson"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre history, which early twentieth-century Russian director and co-founder of the Moscow Art Theatre developed a systematic approach to realistic acting based on 'given circumstances', 'magic if', and 'public solitude'?",
+    "o": [
+      "Konstantin Stanislavski",
+      "Gordon Craig",
+      "Vsevolod Meyerhold",
+      "Antonin Artaud"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was Vsevolod Meyerhold's 'Biomechanics' in early Soviet Russian theatre history?",
+    "o": [
+      "An anti-naturalistic actor training and staging system emphasizing physical precision, rhythm, acrobatic balance, and theatricality over psychological realism",
+      "A medical manual for treating stage fright with herbal teas",
+      "A method for painting perspective backdrops on linen canvas",
+      "A silent reading technique used in Victorian drawing rooms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which visionary twentieth-century theorist proposed the 'Theatre of Cruelty', calling for ritualistic, visceral sensory performance that shocks spectators out of complacency rather than relying solely on literary dialogue?",
+    "o": [
+      "Antonin Artaud",
+      "Eugène Scribe",
+      "David Garrick",
+      "Richard Brinsley Sheridan"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In nineteenth-century European theatre history, how did the Duke of Saxe-Meiningen (Georg II) transform stage directing?",
+    "o": [
+      "By pioneering unified directorial control, historically accurate costumes and sets, ensemble acting without star ego, and dynamic, individualized crowd scenes",
+      "By abolishing rehearsals and letting actors improvise every tragedy",
+      "By replacing all human performers with clockwork automata",
+      "By restricting plays to single-actor readings behind a closed curtain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which theatre historian and practitioner founded the 'Théâtre Libre' (Free Theatre) in Paris in 1887, championing Naturalism and the 'fourth wall' convention?",
+    "o": [
+      "André Antoine",
+      "Jean-Baptiste Poquelin (Molière)",
+      "Pierre Corneille",
+      "Denis Diderot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Greek theatre, what were the 'eccyclema' and the 'mechane'?",
+    "o": [
+      "The eccyclema was a wheeled platform rolled out to reveal interior scenes or corpses, while the mechane was a crane used to lower or suspend gods in mid-air",
+      "The eccyclema was a trumpet used for fanfare, while the mechane was a wooden mask",
+      "The eccyclema was a seating section for priests, while the mechane was a ticket booth",
+      "The eccyclema was a choral dance step, while the mechane was a drinking cup"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who were the three great surviving tragic playwrights of classical fifth-century BCE Athens?",
+    "o": [
+      "Aeschylus, Sophocles, and Euripides",
+      "Aristophanes, Menander, and Plautus",
+      "Seneca, Terence, and Horace",
+      "Shakespeare, Marlowe, and Jonson"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Greek comedy history, how did 'Old Comedy' (represented by Aristophanes) differ from 'New Comedy' (represented by Menander)?",
+    "o": [
+      "Old Comedy featured bold political satire, fantasy, parabasis, and topical caricature, whereas New Comedy focused on domestic situations, romantic misunderstandings, and everyday stock types",
+      "Old Comedy was performed in Latin prose, whereas New Comedy was sung entirely in Sanskrit",
+      "Old Comedy banned all humor and masks, whereas New Comedy was pure tragedy",
+      "Old Comedy had no chorus, whereas New Comedy used a chorus of five hundred singers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'Theatre of the Absurd' (coined by critic Martin Esslin) in post-World War II European theatre history?",
+    "o": [
+      "A mid-twentieth-century movement—including Samuel Beckett, Eugène Ionesco, and Harold Pinter—using cyclical plots, fractured language, and illogical situations to dramatize existential meaninglessness",
+      "A nineteenth-century movement celebrating industrial progress through optimistic musical comedies",
+      "A medieval guild tradition staging biblical stories on horse-drawn carts",
+      "A classical Roman circus dedicated exclusively to chariot racing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In modern Nigerian theatre history, how did Hubert Ogunde's 'African Music Research Party' (founded in 1944) reshape theatrical development?",
+    "o": [
+      "It launched the modern Yoruba travelling theatre movement, blending indigenous music, dance, folklore, and topical political/social commentary into professional touring productions",
+      "It restricted Nigerian drama strictly to silent translations of ancient Greek tragedies",
+      "It abolished indigenous drumming and chanting from all stage performances",
+      "It operated exclusively as an academic publishing house without live actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Egyptian performance history, what was the 'Abydos Passion Play'?",
+    "o": [
+      "An annual ritual enactment commemorating the death, dismemberment, and resurrection of the deity Osiris",
+      "A comic street farce mocking Roman tax collectors",
+      "A musical opera staged inside the Colosseum in Rome",
+      "A medieval European mystery play performed on pageant wagons"
+    ],
+    "a": 0
+  },
+  {
+    "q": "During the English Interregnum (1642–1660), what happened to public theatres under Puritan rule?",
+    "o": [
+      "Parliament closed public playhouses and banned stage plays, though short underground entertainments called 'drolls' survived secretly",
+      "Hundreds of new royal opera houses were built across London",
+      "Women became the majority of theatre managers and playwrights",
+      "Every church was converted into a commercial comedy venue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek dramatic festivals such as the City Dionysia, what was a 'satyr play'?",
+    "o": [
+      "A comic, bawdy mythological afterpiece featuring a chorus of satyrs (half-man, half-goat) performed after a tragic trilogy to lighten the mood",
+      "A solemn funeral speech delivered before any tragedy began",
+      "A silent architectural contest between scenic painters",
+      "A political debate held without actors or costumes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which two twentieth-century stage designers revolutionized modern scenic design by rejecting painted flat realism in favor of sculptural levels, dynamic lighting, and symbolic space?",
+    "o": [
+      "Adolphe Appia and Edward Gordon Craig",
+      "Sophocles and Euripides",
+      "Plautus and Terence",
+      "Ben Jonson and Thomas Kyd"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was 'Romanticism' in late eighteenth- and early nineteenth-century European theatre history?",
+    "o": [
+      "A movement that rejected strict Neoclassical rules (like the three unities), celebrating individual passion, nature, historical rebellion, and emotional freedom",
+      "A strict code requiring every play to take place in a single room within twenty-four hours",
+      "A style focused purely on clinical scientific experiments on stage",
+      "A silent puppet tradition restricted to royal courts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In nineteenth-century popular theatre, what characterized 'Melodrama'?",
+    "o": [
+      "Clear moral polarization between virtuous heroes and scheming villains, heightened emotion, sensational plot twists, and musical accompaniment underscoring action",
+      "Minimalist philosophical dialogue with zero plot or emotional stakes",
+      "Improvised political satire without music or scenery",
+      "Classical Greek choral odes chanted in ancient Doric dialect"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Spanish Golden Age theatre history (Siglo de Oro), what were 'corrales'?",
+    "o": [
+      "Open-air public theatres built inside rectangular courtyards between existing town houses, resembling Elizabethan public playhouses in spatial spirit",
+      "Underground stone vaults used exclusively for storing stage props",
+      "Royal barges floating down rivers during winter festivals",
+      "Private seminary classrooms where only Latin grammar was recited"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who were the two towering playwrights of Spain's Golden Age (Siglo de Oro) theatre?",
+    "o": [
+      "Lope de Vega and Pedro Calderón de la Barca",
+      "Jean Racine and Pierre Corneille",
+      "Henrik Ibsen and August Strindberg",
+      "Wole Soyinka and Ola Rotimi"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In seventeenth-century French Neoclassical theatre, what were the 'Three Unities' enforced by critics and the Académie Française?",
+    "o": [
+      "Unity of Time (within 24 hours), Unity of Place (a single location), and Unity of Action (one main plot without unrelated subplots)",
+      "Unity of Costume, Unity of Ticket Price, and Unity of Curtain Color",
+      "Unity of Dance, Unity of Acrobatics, and Unity of Puppetry",
+      "Unity of Prologue, Unity of Intermission, and Unity of Applause"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Nigerian theatre history, what landmark 1960 production by Wole Soyinka and the 1960 Masks celebrated Nigeria's independence while offering a critical allegory of history and leadership?",
+    "o": [
+      "A Dance of the Forests",
+      "The Lion and the Jewel",
+      "The Gods Are Not to Blame",
+      "Kurunmi"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Roman theatre architecture, how did the Roman theatre building differ structurally from the classical Greek theatre?",
+    "o": [
+      "Roman theatres were typically built as freestanding, enclosed structures on level ground using concrete arches, with a semicircular orchestra and a tall, ornate scaenae frons",
+      "Roman theatres were always carved exclusively into natural mountain slopes with no stone walls",
+      "Roman theatres eliminated all seating and forced audiences to stand in open fields",
+      "Roman theatres replaced the stage with a floating wooden raft on lakes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who was the first-century BCE Roman architect whose treatise 'De Architectura' recorded classical Greek and Roman theatre design principles that later inspired Renaissance theatre builders?",
+    "o": [
+      "Vitruvius",
+      "Aristotle",
+      "Seneca",
+      "Horace"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Medieval European theatre history, what was the 'Quem Quaeritis' ('Whom do you seek?') trope?",
+    "o": [
+      "A short tenth-century Easter liturgical dialogue sung between priests at the church altar representing the angels and the three Marys at Christ's tomb, widely seen as the seed of medieval church drama",
+      "A secular drinking song performed by Roman soldiers in taverns",
+      "A Renaissance architectural blueprint for perspective stage wings",
+      "A nineteenth-century realist manifesto written in Paris"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Italian Renaissance theatre history, what is the 'Teatro Olimpico' in Vicenza (completed in 1585, designed by Andrea Palladio and Vincenzo Scamozzi) famous for?",
+    "o": [
+      "Being the oldest surviving indoor Renaissance theatre, featuring a classical Roman-style facade with permanent three-dimensional perspective street vistas behind its openings",
+      "Being the first modern theatre powered entirely by electric stage spotlights",
+      "Being a floating wooden amphitheatre built on the canals of Venice",
+      "Being a medieval church altar converted into a puppet booth"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Theatre of Parnassus/Italian Renaissance venue (built in Parma in 1618) is widely recognized as the earliest surviving permanent theatre with a true proscenium arch?",
+    "o": [
+      "Teatro Farnese",
+      "The Globe Theatre",
+      "Theatre of Dionysus",
+      "Moscow Art Theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Chinese theatre history, what distinguishes 'Peking Opera' (Jingju) as a performance form?",
+    "o": [
+      "A total performance art synthesizing stylized singing, rhythmic speech, symbolic gesture, martial acrobatics, elaborate face painting (lianpu), and minimal symbolic props",
+      "A naturalistic spoken drama performed in dark modern business suits with realistic kitchen sets",
+      "A silent shadow play performed exclusively behind paper screens without music",
+      "A Western-style spoken tragedy translated from ancient Latin"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In modern theatre history, how did 'Symbolism' (late nineteenth century, associated with Maurice Maeterlinck and Paul Fort) react against Realism and Naturalism?",
+    "o": [
+      "By rejecting photographic everyday detail in favor of poetic suggestion, dreamlike atmosphere, mysticism, and inner spiritual truth",
+      "By demanding real meat, running water, and dirt on stage in every scene",
+      "By restricting plays strictly to political statistics and newspaper headlines",
+      "By eliminating lighting and costumes in favor of bare gymnasium exercises"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was Jerzy Grotowski's 'Poor Theatre' in twentieth-century experimental theatre history?",
+    "o": [
+      "A theatre aesthetic stripping away non-essential spectacle—elaborate sets, lighting effects, makeup, and recorded sound—to focus on the intense physical and spiritual encounter between actor and spectator",
+      "A commercial Broadway musical style built around million-dollar mechanical sets",
+      "A government tax imposed on rural street performers in medieval Europe",
+      "A radio drama format designed for listeners without television sets"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Nigerian theatre history, which pioneering theatre figure is celebrated as the 'Father of Nigerian Theatre' (or Yoruba Travelling Theatre) for founding the African Music Research Party in 1944?",
+    "o": [
+      "Hubert Ogunde",
+      "Kola Ogunmola",
+      "Duro Ladipo",
+      "Moses Olaiya (Baba Sala)"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did Duro Ladipo contribute distinctively to the development of modern Nigerian theatre history?",
+    "o": [
+      "By elevating Yoruba historical and mythological tragedies—such as 'Oba Koso'—through traditional bata and dundun drumming, poetry, ritual aesthetics, and the Mbari Mbayo cultural center in Osogbo",
+      "By banning indigenous Yoruba instruments and chants from all Nigerian stages",
+      "By writing exclusively silent pantomimes in French for European audiences",
+      "By converting all Nigerian university theatres into cinema-only halls"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatrical festivals, what was the 'City Dionysia' (Great Dionysia)?",
+    "o": [
+      "An annual spring festival held in Athens honoring Dionysus, featuring civic processions, dithyrambic contests, and major competitions in tragedy, satyr plays, and comedy",
+      "A private winter banquet where Roman emperors banned all stage performances",
+      "A medieval guild parade celebrating textile merchants in northern England",
+      "A nineteenth-century Parisian exhibition of electric stage spotlights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Roman comedy, who were the two major surviving comic playwrights whose adaptations of Greek New Comedy shaped later European comedy?",
+    "o": [
+      "Plautus and Terence",
+      "Aeschylus and Sophocles",
+      "Racine and Corneille",
+      "Marlowe and Webster"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did Seneca's Roman tragedies influence Elizabethan and Jacobean English drama (such as Shakespeare and Thomas Kyd)?",
+    "o": [
+      "Through five-act structure, revenge motifs, ghosts, rhetorical declamation, and sensational scenes of violence and blood",
+      "Through strict avoidance of violence, ghosts, and moral conflict",
+      "Through improvised musical slapstick performed without scripts",
+      "Through silent shadow puppetry projected onto linen screens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In English Renaissance theatre history, what distinguished 'public theatres' (like the Globe or Rose) from 'private theatres' (like the Blackfriars)?",
+    "o": [
+      "Public theatres were large, open-air venues relying on afternoon daylight and lower admission prices, whereas private theatres were smaller, roofed indoor halls using artificial lighting and higher ticket prices",
+      "Public theatres were free of charge and open only to foreign diplomats, whereas private theatres seated fifty thousand people outdoors",
+      "Public theatres banned actors from speaking, whereas private theatres banned audiences from sitting",
+      "There was no architectural or economic difference between public and private theatres"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What were 'Court Masques' in Jacobean and Caroline England (notably created by Ben Jonson and designer Inigo Jones)?",
+    "o": [
+      "Lavish, allegorical aristocratic entertainments combining poetry, music, dance, elaborate costumes, and Italian-style perspective scenery and stage machinery",
+      "Low-budget street comedies performed on wooden barrels by traveling clowns",
+      "Puritan sermons condemning theatre inside London churches",
+      "Silent boxing matches staged in suburban bear-baiting arenas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In eighteenth-century theatre history, what was 'Sentimental Comedy' (and 'Comédie larmoyante' in France)?",
+    "o": [
+      "A dramatic form reacting against Restoration wit by emphasizing moral virtue, middle-class sympathy, noble tears, and emotional reconciliation over cynical satire",
+      "A brutal slapstick farce built entirely around physical pratfalls and insults",
+      "A classical Greek tragedy staged with stone masks and choral odes",
+      "An avant-garde movement abolishing all human emotion from the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which German Enlightenment dramatist and critic challenged rigid French Neoclassicism in his 'Hamburg Dramaturgy' (1767–1769), championing Shakespeare and middle-class tragedy?",
+    "o": [
+      "Gotthold Ephraim Lessing",
+      "Jean-Baptiste Racine",
+      "Ben Jonson",
+      "Filippo Tommaso Marinetti"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In early twentieth-century avant-garde theatre history, what was 'Futurism' (led by Filippo Tommaso Marinetti)?",
+    "o": [
+      "An Italian movement glorifying speed, technology, modern machinery, and 'sintesi' (ultra-brief, anti-traditional variety-style performances) while rejecting museum-like past traditions",
+      "A movement dedicated to reconstructing ancient Greek temples exactly as they stood",
+      "A rural folk-dance revival avoiding all modern industrial themes",
+      "A method for staging six-hour historical tragedies in Latin"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'Epic Theatre'—developed by Erwin Piscator and Bertolt Brecht in Weimar Germany—transform twentieth-century theatre history?",
+    "o": [
+      "By using episodic scenes, projections, placards, songs, and the alienation effect (Verfremdungseffekt) to provoke critical socio-political reflection rather than passive emotional immersion",
+      "By concealing all stage lights and asking actors to whisper inside dark rooms",
+      "By banning political topics and limiting plays to aristocratic love triangles",
+      "By eliminating actors in favor of automatic slide projectors alone"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In modern Nigerian theatre history, how did Kola Ogunmola distinguish his work within the Yoruba travelling theatre tradition?",
+    "o": [
+      "Through refined acting, musicality, intimate psychological characterization, and acclaimed adaptations such as Amos Tutuola's 'The Palmwine Drinkard'",
+      "By refusing to perform in Yoruba or use indigenous drumming",
+      "By writing strictly silent architectural treatises in Latin",
+      "By staging plays only inside foreign embassies without Nigerian audiences"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre history, what was the 'choregus' (or choregos)?",
+    "o": [
+      "A wealthy Athenian citizen appointed as a civic duty to finance, train, and outfit a dramatic or dithyrambic chorus for a state festival",
+      "The lead tragic actor who played all principal royal roles",
+      "The stone cutter responsible for carving theatre seats into hillsides",
+      "A masked messenger who delivered news from distant battlefields"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did actors in classical Greek tragedy and comedy wear large painted masks ('prosopon')?",
+    "o": [
+      "To project facial expressions and vocal resonance across huge open-air amphitheatres, enable one actor to play multiple roles, and signify character types",
+      "To hide actors' identities from Roman tax collectors in the audience",
+      "To protect performers from rainstorms inside indoor roofed halls",
+      "To prevent actors from speaking dialogue during choral odes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval European theatre history, what was the 'Master of Secrets'?",
+    "o": [
+      "The stage technician or machinist responsible for operating complex special effects—such as flying angels, trapdoors, hellmouth smoke, and thunder—during cycle plays",
+      "The town mayor who censored all biblical scripts before Easter",
+      "The lead choirboy who memorized Latin hymns for church services",
+      "The ticket collector stationed outside a Renaissance opera house"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Italian Renaissance theatre architecture, what were 'periaktoi' (adapted from ancient Greek descriptions by Vitruvius)?",
+    "o": [
+      "Three-sided revolving prisms painted with different scenic backgrounds on each face, rotated to change stage settings quickly",
+      "Elevated wooden benches reserved for visiting noblewomen",
+      "Heavy velvet front curtains lowered only at the end of a five-act tragedy",
+      "Underground water channels used for mock naval battles in Rome"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who was Molière (Jean-Baptiste Poquelin) in seventeenth-century French theatre history?",
+    "o": [
+      "France's foremost comic playwright, actor, and troupe leader whose satirical comedies of character and manners (such as 'Tartuffe' and 'The Miser') exposed social hypocrisy",
+      "The chief architect who designed the open-air Globe Theatre in London",
+      "A German Romantic poet who abolished comedy from European stages",
+      "An ancient Roman general who outlawed theatre across Gaul"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In nineteenth-century theatre history, how did 'Naturalism' (championed by Émile Zola) extend beyond Realism?",
+    "o": [
+      "By treating drama like a scientific case study, arguing that human behavior is strictly determined by heredity and environment, and demanding extreme 'slice-of-life' photographic staging",
+      "By replacing everyday settings with fairy-tale castles and mythological gods",
+      "By requiring all actors to speak in rhyming heroic couplets",
+      "By eliminating stage props and scenery in favor of bare geometric cubes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'Well-Made Play' ('pièce bien faite'), popularized in nineteenth-century France by Eugène Scribe and Victorien Sardou?",
+    "o": [
+      "A tightly engineered plot formula built around withheld secrets, misplaced letters, rising suspense, a climactic obligatory scene, and a neat logical resolution",
+      "An improvised street performance with no plot, characters, or ending",
+      "A ritual dance drama performed silently around a village bonfire",
+      "A fragmented surrealist collage rejecting cause-and-effect storytelling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In twentieth-century African theatre history, how did the 'Theatre for Development' (TfD) movement (pioneered in Nigeria at institutions like Ahmadu Bello University, Zaria) operate?",
+    "o": [
+      "By collaborating directly with rural and urban communities to research local issues, improvise participatory dramas in local languages, and spark collective dialogue and social action",
+      "By importing European opera troupes to perform exclusively in royal palaces",
+      "By restricting African drama to written exams with zero live community participation",
+      "By banning indigenous languages and storytelling methods from stage productions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which foundational Nigerian university theatre school, established in 1962/1963 (initially as the School of Drama), played a decisive role in training modern Nigerian dramatists, directors, and scholars?",
+    "o": [
+      "University of Ibadan",
+      "University of Oxford",
+      "University of Paris",
+      "University of Athens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In modern Nigerian dramatic history, how did playwrights like Ola Rotimi (e.g., 'The Gods Are Not to Blame', 'Kurunmi') shape Nigerian stage aesthetics?",
+    "o": [
+      "By blending traditional Nigerian proverbs, festival rhythms, communal choreography, and historical/mythic themes with dynamic arena and thrust-style stagecraft",
+      "By eliminating African oral traditions and copying Victorian drawing-room etiquette",
+      "By refusing to stage plays with music, dance, or crowd movement",
+      "By writing exclusively one-character radio monologues without live theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre architecture, what were the 'parodoi' (singular: parodos)?",
+    "o": [
+      "The two side passageways between the skene and the theatron through which the chorus and some characters entered and exited the orchestra",
+      "The elevated wooden platforms reserved for tragic playwrights during voting",
+      "The painted stone columns supporting the roof of a Roman amphitheatre",
+      "The clay amphorae placed beneath seats to amplify vocal acoustics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did Euripides innovate within fifth-century BCE Athenian tragedy compared to Aeschylus and Sophocles?",
+    "o": [
+      "By portraying psychologically complex, humanized characters—including marginalized women and captives—questioning traditional myths and relying frequently on the 'deus ex machina'",
+      "By eliminating all female characters and reducing tragedy to silent military drills",
+      "By banning music, prologues, and emotional conflict from every play",
+      "By writing exclusively slapstick political comedies mocking Athenian jurors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman entertainment history, what were 'naumachiae'?",
+    "o": [
+      "Elaborate staged naval battles held in flooded amphitheatres or specially excavated basins using real ships and combatants",
+      "Quiet philosophical dialogues recited in Roman libraries after sunset",
+      "Portable wooden puppet booths carried by street entertainers",
+      "Religious hymns chanted by priests before Senate meetings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What were 'Intermezzi' in Italian Renaissance court entertainment history?",
+    "o": [
+      "Lavish mythological musical, dance, and scenic spectacles performed between the acts of regular plays, which helped pave the way for the birth of opera",
+      "Short comedic commercials read aloud by ticket sellers during intermissions",
+      "Strict religious sermons delivered before medieval guild plays",
+      "Minimalist rehearsal exercises performed in bare practice rooms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which English Renaissance playwright—author of 'Doctor Faustus' and 'Tamburlaine'—pioneered the 'mighty line' of blank verse (unrhymed iambic pentameter) in Elizabethan tragedy?",
+    "o": [
+      "Christopher Marlowe",
+      "William Congreve",
+      "Richard Brinsley Sheridan",
+      "Oliver Goldsmith"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In seventeenth-century French Neoclassical tragedy, who were the two greatest rival dramatists representing heroic grandeur (e.g., 'Le Cid') and psychological tragic passion (e.g., 'Phèdre')?",
+    "o": [
+      "Pierre Corneille and Jean Racine",
+      "Molière and Beaumarchais",
+      "Lope de Vega and Tirso de Molina",
+      "Carlo Goldoni and Carlo Gozzi"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In eighteenth-century Italian theatre history, how did Carlo Goldoni reform 'Commedia dell'arte'?",
+    "o": [
+      "By replacing improvised stock scenarios and masks with fully written, realistic character comedies grounded in everyday Venetian middle-class life",
+      "By abolishing all written scripts and banning actors from speaking words",
+      "By merging Italian comedy with ancient Sanskrit temple rituals",
+      "By restricting performances solely to silent equestrian circus acts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was 'Expressionism' in early twentieth-century German theatre history (associated with Georg Kaiser and Ernst Toller)?",
+    "o": [
+      "An anti-realistic style projecting a protagonist's inner anguish, alienation, and spiritual crisis onto the outer world through distorted scenery, stark lighting, and telegraphic dialogue",
+      "A photographic historical style reconstructing nineteenth-century royal bedrooms down to real silverware",
+      "A lighthearted musical comedy tradition celebrating factory assembly lines",
+      "A classical French movement enforcing strict adherence to Aristotle's unities"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In modern Nigerian theatre history, how did Moses Olaiya Adejumo (popularly known as 'Baba Sala') expand the Yoruba travelling theatre tradition?",
+    "o": [
+      "By pioneering modern Nigerian comic theatre and farce through his Alawada Group, blending sharp social satire, outlandish costume, slapstick, and Yoruba wordplay",
+      "By restricting Yoruba theatre exclusively to solemn mythological tragedies in verse",
+      "By banning humor, music, and popular audiences from all stage venues",
+      "By translating only ancient Greek tragedies into classical Latin"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What role did the 'Mbari Club' (founded in Ibadan in 1961) and 'Mbari Mbayo' (in Osogbo) play in post-independence Nigerian theatre and arts history?",
+    "o": [
+      "They served as vibrant multidisciplinary workshops and performance hubs nurturing playwrights, actors, visual artists, and musicians—bridging university drama and indigenous popular theatre",
+      "They functioned strictly as colonial censorship boards banning Nigerian plays",
+      "They operated exclusively as foreign banking institutions with no arts programming",
+      "They limited membership solely to European opera singers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre history, what structural innovation is traditionally attributed to Aeschylus?",
+    "o": [
+      "Introducing a second actor (deuteragonist), which made dramatic dialogue and direct conflict between characters possible alongside the chorus",
+      "Abolishing the tragic chorus completely from Athenian festivals",
+      "Inventing the indoor velvet proscenium curtain",
+      "Introducing three-dimensional perspective painted wings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What structural innovation in classical Greek tragedy is traditionally credited to Sophocles?",
+    "o": [
+      "Introducing a third actor (tritagonist), expanding the chorus from twelve to fifteen members, and introducing painted scenery (skenographia)",
+      "Replacing all tragic masks with modern realistic stage makeup",
+      "Eliminating spoken dialogue in favor of silent acrobatic mime",
+      "Moving Athenian theatre performances inside underground stone vaults"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what were 'Atellan Farces' (Fabulae Atellanae)?",
+    "o": [
+      "Short, improvised, masked comic farces featuring recurring rustic stock characters (such as Maccus and Bucco) that originated in southern Italy and influenced later comedy",
+      "Solemn funeral tragedies performed exclusively for Roman emperors",
+      "Naval combat spectacles staged inside flooded colosseums",
+      "Sacred Vedic chants recited in Sanskrit temples"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval European theatre history, how did 'Miracle Plays' differ from 'Mystery Plays'?",
+    "o": [
+      "Miracle plays dramatized the lives, martyrdoms, and miraculous deeds of Christian saints, whereas mystery plays dramatized episodes from the Bible",
+      "Miracle plays were performed only in ancient Greek, whereas mystery plays were performed in Chinese",
+      "Miracle plays banned all religious subjects, whereas mystery plays were detective stories",
+      "Miracle plays were silent puppet shows, whereas mystery plays were opera ballets"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In English Renaissance theatre history, who were the 'University Wits' (such as Christopher Marlowe, Robert Greene, Thomas Kyd, and John Lyly)?",
+    "o": [
+      "Oxford- and Cambridge-educated playwrights of the late sixteenth century who bridged classical learning and popular London stagecraft, paving the way for William Shakespeare",
+      "A group of Puritan lawmakers who closed all English playhouses in 1642",
+      "Royal scenic painters who designed nineteenth-century gaslit opera houses",
+      "Medieval guild carpenters who built wheeled pageant wagons in York"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In eighteenth-century English theatre history, what was 'Ballad Opera'—exemplified by John Gay's 'The Beggar's Opera' (1728)?",
+    "o": [
+      "A satirical, comic theatrical form combining spoken dialogue with lyrics set to familiar popular tunes and folk ballads to mock Italian opera and political corruption",
+      "A silent tragic ballet performed without music or spoken words",
+      "A five-hour religious passion play staged outside cathedrals",
+      "A naturalist tragedy written in strict French alexandrine verse"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did Richard Wagner's nineteenth-century concept of 'Gesamtkunstwerk' ('total work of art') influence modern theatre architecture and staging?",
+    "o": [
+      "It sought to unify drama, music, poetry, visual design, and lighting into one seamless artistic whole, realized at his Bayreuth Festspielhaus with a darkened auditorium and sunken orchestra pit",
+      "It demanded that actors perform under bright house lights while vendors sold food in the aisles",
+      "It abolished music, lighting, and scenery from European stages permanently",
+      "It restricted stage performances to single-actor readings without costumes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In twentieth-century African theatre history, what characterized the 'Concert Party' tradition in West Africa (notably in Ghana and Togo)?",
+    "o": [
+      "A popular itinerant variety theatre blending highlife music, comic sketches, tap dance, stock characters, and moral storytelling in local languages and Pidgin",
+      "A strict European chamber music recital performed exclusively for colonial governors",
+      "A silent architectural exhibition of traditional mud-brick granaries",
+      "A classical Greek tragedy performed in ancient Attic dialect"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Nigerian theatre history, how did Femi Osofisan's dramaturgy (from the 1970s onward, e.g., 'Once Upon Four Robbers', 'Morountodun') mark a major historical shift?",
+    "o": [
+      "By subverting traditional myths and history from a radical, materialist, and collective perspective—incorporating storytelling, song, audience participation, and open-ended social debate",
+      "By rejecting Nigerian folklore and copying nineteenth-century British aristocratic drawing-room comedies",
+      "By banning music, riddles, and indigenous performance forms from university stages",
+      "By writing exclusively silent screenplays with zero dialogue or political engagement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In modern Nigerian dramatic history, how did Zulu Sofola (widely recognized as Nigeria's first published female playwright, e.g., 'Wedlock of the Gods', 'King Emene') contribute to theatrical development?",
+    "o": [
+      "By pioneering female authorship and directing in modern Nigerian theatre, exploring clashes between indigenous ritual/tradition and individual desire",
+      "By abolishing all traditional African themes from Nigerian university curricula",
+      "By restricting Nigerian theatre strictly to imported European ballet",
+      "By refusing to stage plays in live theatre spaces"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre history, what was the 'dithyramb'?",
+    "o": [
+      "An ecstatic choral hymn and dance performed in honor of Dionysus, from which Aristotle traced the origins of Greek tragedy",
+      "A wooden crane used to lower gods onto the Roman stage",
+      "A comic mask worn by wealthy Athenian jurors",
+      "A stone seating block reserved for foreign ambassadors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Greek tragedy, what was the 'deus ex machina' ('god from the machine')?",
+    "o": [
+      "The theatrical device of lowering a deity onto the stage via crane (mechane) to resolve an otherwise intractable human conflict at the end of a play",
+      "A revolving three-sided prism used to change painted landscapes",
+      "The opening choral song chanted while entering the orchestra",
+      "A ticket token stamped with the emblem of Athens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what was 'Pantomime' (Roman pantomimus)?",
+    "o": [
+      "A solo virtuoso dance-drama in which a masked performer enacted mythological stories through expressive movement and gesture, accompanied by a chorus and musicians",
+      "A silent architectural blueprint for building public baths",
+      "A satirical political debate spoken in prose by four senators",
+      "A medieval mystery play staged on a horse-drawn wagon"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did theatre in medieval Europe gradually move out of church interiors ('liturgical drama') into town squares and streets ('vernacular religious drama')?",
+    "o": [
+      "As plays grew longer, incorporated more secular humor and elaborate spectacle, and shifted from Latin into local vernacular languages, trade guilds and civic bodies took over production",
+      "Because European churches were completely demolished during the tenth century",
+      "Because priests banned all biblical stories from being told anywhere in Europe",
+      "Because indoor electric spotlights overheated medieval stone cathedrals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In English Renaissance theatre history, who were the 'groundlings'?",
+    "o": [
+      "Spectators who paid the lowest admission price (typically one penny) to stand in the open-air yard directly around the thrust stage",
+      "Aristocratic patrons who sat in private cushioned boxes above the stage",
+      "Backstage stagehands who operated trapdoors beneath the floor",
+      "Boy apprentices who painted heraldic banners for royal processions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In seventeenth-century English Restoration comedy ('Comedy of Manners', e.g., William Congreve's 'The Way of the World'), what was the primary dramatic focus?",
+    "o": [
+      "Witty verbal sparring, aristocratic courtship intrigues, social affectation, and satirical exposure of fashionable society's hypocrisy",
+      "Biblical salvation history performed by trade guilds on pageant wagons",
+      "Solemn mythic ritual tragedies chanted in ancient Doric Greek",
+      "Working-class factory strikes dramatized through documentary projections"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In nineteenth-century theatre technology history, how did the introduction of gas lighting and later incandescent electric lighting change stage practice?",
+    "o": [
+      "It enabled directors and designers to dim the auditorium, control mood, focus audience attention selectively, and create unified atmospheric illusionism",
+      "It forced all theatres to abolish indoor performances and return to afternoon sunlight",
+      "It eliminated scenic painting and costumes from European stages",
+      "It required spectators to carry burning torches throughout every act"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In twentieth-century world theatre history, what was 'Postmodern' or 'Devised' theatre characterized by?",
+    "o": [
+      "Collaborative creation without a single pre-written dramatic text, fragmented non-linear structure, intertextual pastiche, multimedia integration, and blurred boundaries between performer and spectator",
+      "Strict adherence to French Neoclassical unities and rhyming alexandrine verse",
+      "Exclusive reliance on painted perspective wings and gas footlights",
+      "Mandatory five-act plots centered on aristocratic inheritance disputes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Nigerian theatre history, how did the 'Alarinjo' theatre tradition (originating in the Old Oyo Empire around the sixteenth/seventeenth century) function?",
+    "o": [
+      "As a professional itinerant Yoruba masquerade-theatre guild emerging from Egungun ritual, performing satirical sketches, acrobatic dance, music, and social commentary across communities",
+      "As a colonial European opera company established in Lagos in 1955",
+      "As a silent shadow-puppet court entertainment imported from ancient Rome",
+      "As a modern television sitcom broadcast exclusively in English"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is studying the history of the theatre essential for contemporary theatre artists and scholars?",
+    "o": [
+      "It reveals how performance spaces, acting conventions, technologies, and dramatic forms evolve in dialogue with society—equipping practitioners to innovate consciously rather than imitate blindly",
+      "It restricts modern directors to copying ancient Greek amphitheatres brick for brick",
+      "It proves that theatre stopped developing after the nineteenth century",
+      "It replaces practical rehearsal and creative experimentation with memorizing dates alone"
+    ],
+    "a": 0
+  }
+]

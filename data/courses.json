@@ -5,6 +5,7 @@
       { "code": "GST112", "title": "Nigerian Peoples and Culture" },
       { "code": "GST212", "title": "Philosophy, Logic and Human Existence" },
       { "code": "GST312", "title": "Peace and Conflict Resolution" },
+      { "code": "GST331", "title": "Introduction to Entrepreneurial Skills" },
       { "code": "ENT211", "title": "Entrepreneurship and Innovation" },
       { "code": "ENT311", "title": "Venture Creation" },
       { "code": "ENT312", "title": "Venture Creation" }
@@ -24,7 +25,57 @@
         ]
       },
       "departments": [
-        { "name": "Arabic Studies" },
+        {
+          "name": "Arabic Studies",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "ARA 101", "title": "Arabic Course" },
+                { "code": "ARA 103", "title": "Arabic Course" },
+                { "code": "ARA 105", "title": "Arabic Course" },
+                { "code": "ARA 107", "title": "Arabic Course" },
+                { "code": "ARA 109", "title": "Arabic Course" },
+                { "code": "ARA 110", "title": "Arabic Course" },
+                { "code": "ARA 111", "title": "Arabic Course" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "ARA 201", "title": "Arabic Course" },
+                { "code": "ARA 203", "title": "Arabic Course" },
+                { "code": "ARA 205", "title": "Arabic Course" },
+                { "code": "ARA 207", "title": "Arabic Course" },
+                { "code": "ARA 211", "title": "Arabic Course" },
+                { "code": "ARA 217", "title": "Arabic Course" },
+                { "code": "ARB 215", "title": "Arabic Course" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "ARB 301", "title": "Arabic Course" },
+                { "code": "ARB 303", "title": "Arabic Course" },
+                { "code": "ARB 313", "title": "Arabic Course" },
+                { "code": "ARB 317", "title": "Arabic Course" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "ARB 401", "title": "Arabic Course" },
+                { "code": "ARB 403", "title": "Arabic Course" },
+                { "code": "ARB 405", "title": "Arabic Course" },
+                { "code": "ARB 407", "title": "Arabic Course" },
+                { "code": "ARB 417", "title": "Arabic Course" },
+                { "code": "ARB 421", "title": "Arabic Course" },
+                { "code": "ARB 423", "title": "Arabic Course" },
+                { "code": "ARB 425", "title": "Arabic Course" }
+              ]
+            }
+          ]
+        },
         {
           "name": "English and Literary Studies",
           "levels": [
@@ -34,10 +85,19 @@
                 { "code": "ENG101", "title": "A Survey of the English Language" },
                 { "code": "ENG102", "title": "Introduction to English Grammar and Composition" },
                 { "code": "ENG103", "title": "Spoken English (Practical)" },
+                { "code": "ENG 105", "title": "English Course" },
+                { "code": "ENG 107", "title": "English Course" },
+                { "code": "ENG 109", "title": "English Course" },
+                { "code": "ENG 111", "title": "English Course" },
                 { "code": "LIT104", "title": "Introduction to Poetry" },
                 { "code": "LIT105", "title": "Introduction to Prose Literature" },
                 { "code": "LIT106", "title": "Introduction to Drama" },
                 { "code": "LIT107", "title": "Introduction to Creative Writing I (Practical)" },
+                { "code": "LIT 101", "title": "Literature Course" },
+                { "code": "LIT 105", "title": "Literature Course" },
+                { "code": "LIT 107", "title": "Literature Course" },
+                { "code": "LIT 109", "title": "Literature Course" },
+                { "code": "LIT 111", "title": "Literature Course" },
                 { "code": "UNIMAID-ENG100", "title": "Language and Culture in North Eastern Nigeria" },
                 { "code": "UNIMAID-ENG108", "title": "English in Business Communication" },
                 { "code": "UNIMAID-LIT109", "title": "Introduction to Nigerian Literature in English" },
@@ -50,13 +110,40 @@
               "courses": [
                 { "code": "ENG201", "title": "An Introduction to Morphology and Syntax" },
                 { "code": "ENG207", "title": "Varieties of English Language (Including English-based Pidgins and Creoles)" },
-                { "code": "LIT201", "title": "A Survey of English Literature from Anglo-Saxon to the Elizabethan Period" }
+                { "code": "ENG 200", "title": "English Course" },
+                { "code": "ENG 203", "title": "English Course" },
+                { "code": "ENG 205", "title": "English Course" },
+                { "code": "ENG 209", "title": "English Course" },
+                { "code": "ENG 210", "title": "English Course" },
+                { "code": "ENG 213", "title": "English Course" },
+                { "code": "LIT201", "title": "A Survey of English Literature from Anglo-Saxon to the Elizabethan Period" },
+                { "code": "LIT 201", "title": "Literature Course" },
+                { "code": "LIT 202", "title": "Literature Course" },
+                { "code": "LIT 203", "title": "Literature Course" },
+                { "code": "LIT 204", "title": "Literature Course" },
+                { "code": "LIT 205", "title": "Literature Course" },
+                { "code": "LIT 207", "title": "Literature Course" },
+                { "code": "LIT 208", "title": "Literature Course" },
+                { "code": "LIT 210", "title": "Literature Course" },
+                { "code": "LIT 211", "title": "Literature Course" },
+                { "code": "LIT 212", "title": "Literature Course" },
+                { "code": "LIT 213", "title": "Literature Course" },
+                { "code": "LIT 214", "title": "Literature Course" }
               ]
             },
             {
               "level": 300,
               "courses": [
                 { "code": "ENG302", "title": "Phonology of English" },
+                { "code": "ENG 305", "title": "English Course" },
+                { "code": "ENG 307", "title": "English Course" },
+                { "code": "ENG 311", "title": "English Course" },
+                { "code": "ENG 330", "title": "English Course" },
+                { "code": "ENG 331", "title": "English Course" },
+                { "code": "ENG 333", "title": "English Course" },
+                { "code": "ENG 334", "title": "English Course" },
+                { "code": "ENG 335", "title": "English Course" },
+                { "code": "ENG 336", "title": "English Course" },
                 { "code": "LIT301", "title": "Folklore in African Literature I" },
                 { "code": "LIT302", "title": "Modern African Literature" }
               ]
@@ -68,13 +155,89 @@
                 { "code": "ENG402", "title": "Pragmatics" },
                 { "code": "ENG403", "title": "Discourse Studies" },
                 { "code": "ENG403/LIN408", "title": "Psycholinguistics" },
-                { "code": "ENG404/LIN403", "title": "Multilingualism" }
+                { "code": "ENG404/LIN403", "title": "Multilingualism" },
+                { "code": "ENG 406", "title": "English Course" },
+                { "code": "ENG 408", "title": "English Course" },
+                { "code": "ENG 421", "title": "English Course" },
+                { "code": "ENG 423", "title": "English Course" },
+                { "code": "ENG 424", "title": "English Course" },
+                { "code": "ENG 432", "title": "English Course" },
+                { "code": "ENG 433", "title": "English Course" },
+                { "code": "ENG 434", "title": "English Course" },
+                { "code": "ENG 438", "title": "English Course" },
+                { "code": "ENG 444", "title": "English Course" }
               ]
             }
           ]
         },
-        { "name": "French" },
-        { "name": "Hausa" },
+        {
+          "name": "French",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "FRN 101", "title": "French Course" },
+                { "code": "FRN 103", "title": "French Course" },
+                { "code": "FRN 105", "title": "French Course" },
+                { "code": "FRN 107", "title": "French Course" },
+                { "code": "FRN 109", "title": "French Course" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "FRE 201", "title": "French Course" },
+                { "code": "FRE 203", "title": "French Course" },
+                { "code": "FRE 205", "title": "French Course" },
+                { "code": "FRE 207", "title": "French Course" },
+                { "code": "FRE 209", "title": "French Course" }
+              ]
+            },
+            { "level": 300, "courses": [] },
+            { "level": 400, "courses": [] }
+          ]
+        },
+        {
+          "name": "Hausa",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "HAU 101", "title": "Hausa Course" },
+                { "code": "HAU 103", "title": "Hausa Course" },
+                { "code": "HAU 105", "title": "Hausa Course" },
+                { "code": "HAU 107", "title": "Hausa Course" },
+                { "code": "HAU 109", "title": "Hausa Course" },
+                { "code": "HAU 111", "title": "Hausa Course" },
+                { "code": "FUL 101", "title": "Fulfulde Course" },
+                { "code": "FUL 103", "title": "Fulfulde Course" },
+                { "code": "FUL 105", "title": "Fulfulde Course" },
+                { "code": "FUL 107", "title": "Fulfulde Course" },
+                { "code": "FUL 109", "title": "Fulfulde Course" },
+                { "code": "FUL 111", "title": "Fulfulde Course" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "HAU 201", "title": "Hausa Course" },
+                { "code": "HAU 203", "title": "Hausa Course" },
+                { "code": "HAU 205", "title": "Hausa Course" },
+                { "code": "HAU 207", "title": "Hausa Course" },
+                { "code": "HAU 209", "title": "Hausa Course" },
+                { "code": "HAU 211", "title": "Hausa Course" },
+                { "code": "FUL 201", "title": "Fulfulde Course" },
+                { "code": "FUL 203", "title": "Fulfulde Course" },
+                { "code": "FUL 205", "title": "Fulfulde Course" },
+                { "code": "FUL 207", "title": "Fulfulde Course" },
+                { "code": "FUL 209", "title": "Fulfulde Course" },
+                { "code": "FUL 211", "title": "Fulfulde Course" }
+              ]
+            },
+            { "level": 300, "courses": [] },
+            { "level": 400, "courses": [] }
+          ]
+        },
         {
           "name": "History and Strategic Studies",
           "levels": [
@@ -85,7 +248,11 @@
                 { "code": "HIS102", "title": "Introduction to Archaeology of Africa" },
                 { "code": "HIS103", "title": "History of Human Evolution / Introduction to History" },
                 { "code": "HIS104", "title": "Nigeria up to 1800" },
-                { "code": "HIS105", "title": "Major World Civilizations" }
+                { "code": "HIS105", "title": "Major World Civilizations" },
+                { "code": "HIS 107", "title": "History Course" },
+                { "code": "HIS 109", "title": "History Course" },
+                { "code": "HIS 111", "title": "History Course" },
+                { "code": "HIS 113", "title": "History Course" }
               ]
             },
             {
@@ -94,7 +261,12 @@
                 { "code": "HIS201", "title": "Nigeria from 1000 – 1900" },
                 { "code": "HIS202", "title": "Economic History of Nigeria in the 19th Century" },
                 { "code": "HIS203", "title": "Global History of Slavery and the Slave Trade" },
-                { "code": "HIS204", "title": "History of Islam and Christianity in West Africa from 1500 to 1900" }
+                { "code": "HIS204", "title": "History of Islam and Christianity in West Africa from 1500 to 1900" },
+                { "code": "HIS 205", "title": "History Course" },
+                { "code": "HIS 208", "title": "History Course" },
+                { "code": "HIS 213", "title": "History Course" },
+                { "code": "HIS 216", "title": "History Course" },
+                { "code": "HIS 218", "title": "History Course" }
               ]
             },
             {
@@ -103,7 +275,12 @@
                 { "code": "HIS302", "title": "History Research Methods, Script Writing and Digital History Workshop" },
                 { "code": "HIS314", "title": "Africa and European Imperialism up to 1960" },
                 { "code": "HIS315", "title": "African Political Thought" },
-                { "code": "HIS316", "title": "International Relations and Diplomacy of the Major Powers" }
+                { "code": "HIS316", "title": "International Relations and Diplomacy of the Major Powers" },
+                { "code": "HIS 301", "title": "History Course" },
+                { "code": "HIS 305", "title": "History Course" },
+                { "code": "HIS 307", "title": "History Course" },
+                { "code": "HIS 318", "title": "History Course" },
+                { "code": "HIS 319", "title": "History Course" }
               ]
             },
             {
@@ -114,14 +291,185 @@
                 { "code": "HIS403", "title": "Learning from the Past: Applied History, Critical Thinking and Decision Making / Nigeria Since 1960" },
                 { "code": "HIS405", "title": "Special Paper (Local History)" },
                 { "code": "HIS406", "title": "Introduction to Contemporary Strategic Studies" },
-                { "code": "HIS410", "title": "Research Project / Long Essay" }
+                { "code": "HIS410", "title": "Research Project / Long Essay" },
+                { "code": "HIS 408", "title": "History Course" },
+                { "code": "HIS 412", "title": "History Course" },
+                { "code": "HIS 413", "title": "History Course" },
+                { "code": "HIS 417", "title": "History Course" },
+                { "code": "HIS 418", "title": "History Course" },
+                { "code": "HIS 419", "title": "History Course" }
               ]
             }
           ]
         },
-        { "name": "Islamic Studies" },
-        { "name": "Kanuri" },
-        { "name": "Language and Linguistics" },
+        {
+          "name": "Islamic Studies",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "ISS 101", "title": "Islamic Studies Course" },
+                { "code": "ISS 103", "title": "Islamic Studies Course" },
+                { "code": "ISS 105", "title": "Islamic Studies Course" },
+                { "code": "ISS 107", "title": "Islamic Studies Course" },
+                { "code": "ISS 127", "title": "Islamic Studies Course" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "ISS 201", "title": "Islamic Studies Course" },
+                { "code": "ISS 203", "title": "Islamic Studies Course" },
+                { "code": "ISS 205", "title": "Islamic Studies Course" },
+                { "code": "ISS 207", "title": "Islamic Studies Course" },
+                { "code": "ISS 209", "title": "Islamic Studies Course" },
+                { "code": "ISS 211", "title": "Islamic Studies Course" },
+                { "code": "ISS 231", "title": "Islamic Studies Course" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "ISL 305", "title": "Islamic Studies Course" },
+                { "code": "ISL 307", "title": "Islamic Studies Course" },
+                { "code": "ISL 309", "title": "Islamic Studies Course" },
+                { "code": "ISL 311", "title": "Islamic Studies Course" },
+                { "code": "ISL 313", "title": "Islamic Studies Course" },
+                { "code": "ISL 317", "title": "Islamic Studies Course" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "ISL 401", "title": "Islamic Studies Course" },
+                { "code": "ISL 403", "title": "Islamic Studies Course" },
+                { "code": "ISL 405", "title": "Islamic Studies Course" },
+                { "code": "ISL 409", "title": "Islamic Studies Course" },
+                { "code": "ISL 411", "title": "Islamic Studies Course" },
+                { "code": "ISL 413", "title": "Islamic Studies Course" },
+                { "code": "ISL 415", "title": "Islamic Studies Course" },
+                { "code": "ISL 417", "title": "Islamic Studies Course" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kanuri",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "KNR 101", "title": "Kanuri Course" },
+                { "code": "KNR 103", "title": "Kanuri Course" },
+                { "code": "KNR 107", "title": "Kanuri Course" },
+                { "code": "KNR 109", "title": "Kanuri Course" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "KNR 201", "title": "Kanuri Course" },
+                { "code": "KNR 203", "title": "Kanuri Course" },
+                { "code": "KNR 205", "title": "Kanuri Course" },
+                { "code": "KNR 207", "title": "Kanuri Course" }
+              ]
+            },
+            { "level": 300, "courses": [] },
+            { "level": 400, "courses": [] }
+          ]
+        },
+        {
+          "name": "Language and Linguistics",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "LIN 101", "title": "Linguistics Course" },
+                { "code": "LIN 109", "title": "Linguistics Course" },
+                { "code": "LUN 103", "title": "Language Course" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "LIN 203", "title": "Linguistics Course" },
+                { "code": "LIN 207", "title": "Linguistics Course" },
+                { "code": "LIN 209", "title": "Linguistics Course" },
+                { "code": "LL 242", "title": "Language/Literature Course" },
+                { "code": "LL 251", "title": "Language/Literature Course" },
+                { "code": "LLH 306", "title": "Language/Literature Course" },
+                { "code": "LLH 309", "title": "Language/Literature Course" },
+                { "code": "LLH 311", "title": "Language/Literature Course" },
+                { "code": "LLH 324", "title": "Language/Literature Course" },
+                { "code": "LLH 325", "title": "Language/Literature Course" },
+                { "code": "LLK 325", "title": "Language/Literature Course" },
+                { "code": "LLP 224", "title": "Language/Literature Course" },
+                { "code": "LUN 201", "title": "Language Course" },
+                { "code": "LUN 205", "title": "Language Course" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "LIN 301", "title": "Linguistics Course" },
+                { "code": "LIN 303", "title": "Linguistics Course" },
+                { "code": "LL 331", "title": "Language/Literature Course" },
+                { "code": "LLH 331", "title": "Language/Literature Course" },
+                { "code": "LLH 340", "title": "Language/Literature Course" },
+                { "code": "LLH 350", "title": "Language/Literature Course" },
+                { "code": "LLH 369", "title": "Language/Literature Course" },
+                { "code": "LLH 380", "title": "Language/Literature Course" },
+                { "code": "LLK 326", "title": "Language/Literature Course" },
+                { "code": "LLK 331", "title": "Language/Literature Course" },
+                { "code": "LLK 332", "title": "Language/Literature Course" },
+                { "code": "LLK 333", "title": "Language/Literature Course" },
+                { "code": "LLK 350", "title": "Language/Literature Course" },
+                { "code": "LLK 371", "title": "Language/Literature Course" },
+                { "code": "LLP 309", "title": "Language/Literature Course" },
+                { "code": "LLP 311", "title": "Language/Literature Course" },
+                { "code": "LLP 325", "title": "Language/Literature Course" },
+                { "code": "LLP 340", "title": "Language/Literature Course" },
+                { "code": "LLP 343", "title": "Language/Literature Course" },
+                { "code": "LLP 345", "title": "Language/Literature Course" },
+                { "code": "LLP 354", "title": "Language/Literature Course" },
+                { "code": "LLP 362", "title": "Language/Literature Course" },
+                { "code": "LLP 370", "title": "Language/Literature Course" },
+                { "code": "LLP 375", "title": "Language/Literature Course" },
+                { "code": "LLP 377", "title": "Language/Literature Course" },
+                { "code": "LLP 389", "title": "Language/Literature Course" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "LL 420", "title": "Language/Literature Course" },
+                { "code": "LL 422", "title": "Language/Literature Course" },
+                { "code": "LL 451", "title": "Language/Literature Course" },
+                { "code": "LLF 406", "title": "Language/Literature Course" },
+                { "code": "LLF 410", "title": "Language/Literature Course" },
+                { "code": "LLF 424", "title": "Language/Literature Course" },
+                { "code": "LLF 436", "title": "Language/Literature Course" },
+                { "code": "LLF 455", "title": "Language/Literature Course" },
+                { "code": "LLF 464", "title": "Language/Literature Course" },
+                { "code": "LLH 426", "title": "Language/Literature Course" },
+                { "code": "LLH 436", "title": "Language/Literature Course" },
+                { "code": "LLH 453", "title": "Language/Literature Course" },
+                { "code": "LLH 464", "title": "Language/Literature Course" },
+                { "code": "LLH 465", "title": "Language/Literature Course" },
+                { "code": "LLH 467", "title": "Language/Literature Course" },
+                { "code": "LLH 480", "title": "Language/Literature Course" },
+                { "code": "LLH 489", "title": "Language/Literature Course" },
+                { "code": "LLK 451", "title": "Language/Literature Course" },
+                { "code": "LLK 480", "title": "Language/Literature Course" },
+                { "code": "LLK 482", "title": "Language/Literature Course" },
+                { "code": "LLK 483", "title": "Language/Literature Course" },
+                { "code": "LLP 428", "title": "Language/Literature Course" },
+                { "code": "LLP 436", "title": "Language/Literature Course" },
+                { "code": "LLP 442", "title": "Language/Literature Course" }
+              ]
+            }
+          ]
+        },
         {
           "name": "Theatre Arts",
           "levels": [
@@ -134,6 +482,7 @@
                 { "code": "THA104", "title": "History of Drama and Theatre from Beginning to Medieval Period" },
                 { "code": "THA105", "title": "African Performing Arts" },
                 { "code": "THA106", "title": "Basic Communication Procedures" },
+                { "code": "THA 111", "title": "Theatre Arts Course" },
                 { "code": "UNIMAID-THA113", "title": "Introduction to Music in Peace Building" },
                 { "code": "UNIMAID-THA114", "title": "Fundamentals of Dance" },
                 { "code": "UNIMAID-THA115", "title": "Human Anatomy & Physiology for the Performing Arts" }
@@ -167,6 +516,8 @@
                 { "code": "THA304", "title": "Basic Choreography and Kinaesthetics" },
                 { "code": "THA305", "title": "SIWES" },
                 { "code": "THA306", "title": "Theatre Entrepreneurship" },
+                { "code": "THA 311", "title": "Theatre Arts Course" },
+                { "code": "THA 351", "title": "Theatre Arts Course" },
                 { "code": "UNIMAID-THA356", "title": "Digital Musical Production" },
                 { "code": "UNIMAID-THA357", "title": "Design & Theatre Technology" },
                 { "code": "UNIMAID-THA358", "title": "Film & TV Directing" }
@@ -663,8 +1014,30 @@
                 { "code": "UNIMAID-MCB214", "title": "Mushroom Cultivation" }
               ]
             },
-            { "level": 300, "courses": [] },
-            { "level": 400, "courses": [] }
+            {
+              "level": 300,
+              "courses": [
+                { "code": "MCB301", "title": "Microbial Physiology & Metabolism" },
+                { "code": "MCB303", "title": "Pharmaceutical Microbiology" },
+                { "code": "MCB305", "title": "Immunology & Immunochemistry" },
+                { "code": "MCB307", "title": "Pathogenic Mycology" },
+                { "code": "MCB309", "title": "Microbial Genetics & Molecular Biology" },
+                { "code": "MCB311", "title": "Soil Microbiology" },
+                { "code": "MCB313", "title": "Microbial Ecology" },
+                { "code": "MCB315", "title": "Research Methods in Microbiology" },
+                { "code": "MCB390", "title": "Industrial Training" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "MCB401", "title": "Advanced Microbiology (4 Units)" },
+                { "code": "MCB403", "title": "Advanced Microbiology (4 Units)" },
+                { "code": "MCB405", "title": "Advanced Microbiology (4 Units)" },
+                { "code": "MCB407", "title": "Advanced Microbiology (4 Units)" },
+                { "code": "MCB413", "title": "Advanced Microbiology (4 Units)" }
+              ]
+            }
           ]
         },
         { "name": "Zoology" }

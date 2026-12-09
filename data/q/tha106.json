@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "What is the core process of 'communication' in human interaction and performance studies?",
+    "o": [
+      "The dynamic exchange of meaning, ideas, emotions, or cues between a sender and receiver through a channel within a shared or distinct context, shaped by feedback and potential noise",
+      "A one-way delivery of printed words that requires no interpretation, context, or feedback",
+      "Speaking as loudly as possible without regard for clarity, audience, or setting",
+      "A silent act that occurs only when no message is encoded or received"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In basic communication models, what is 'encoding'?",
+    "o": [
+      "Translating an internal thought, feeling, or intention into symbols—such as words, tone, facial expression, gesture, or stage action—that can be transmitted",
+      "Decoding a message after it has already been forgotten by the listener",
+      "Adjusting room temperature before an audience enters a hall",
+      "Printing a final ticket stub at a box office window"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'decoding' in the communication process?",
+    "o": [
+      "The receiver's process of interpreting, assigning meaning to, and making sense of incoming verbal and nonverbal signals based on personal experience and context",
+      "Sending sound waves through a metal pipe without any listener present",
+      "Writing a script in invisible ink so no reader can see it",
+      "Lowering stage lights to blackout at the end of a scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In communication theory, what is 'noise'?",
+    "o": [
+      "Any physical, physiological, psychological, or semantic interference—such as background sound, fatigue, bias, or ambiguous wording—that distorts or blocks clear reception",
+      "Any musical instrument played during a planned theatrical cue",
+      "Applause from an audience at the end of a speech",
+      "A deliberate vocal pause used for dramatic emphasis"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'feedback' essential in interpersonal, public, and theatrical communication?",
+    "o": [
+      "Feedback reveals how a message was understood, felt, or received—allowing the communicator to adjust clarity, pace, tone, or approach in response",
+      "Feedback forces every listener to repeat every word aloud in unison",
+      "Feedback eliminates the need for any message, channel, or context",
+      "Feedback occurs only after a speaker leaves the building permanently"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes 'verbal communication' from 'nonverbal communication'?",
+    "o": [
+      "Verbal communication uses spoken or written words and language structures, whereas nonverbal communication conveys meaning through vocal tone, posture, gesture, facial expression, eye contact, space, and timing",
+      "Verbal communication never involves tone of voice, while nonverbal communication uses written sentences",
+      "Nonverbal communication is strictly silent and never uses vocal pitch, pace, or volume",
+      "Verbal and nonverbal cues never operate together in face-to-face communication"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'kinesics' in nonverbal communication and performance?",
+    "o": [
+      "The study and use of body movement, posture, gesture, facial expression, and bodily stance to communicate attitude, emotion, and action",
+      "The measurement of room acoustics and reverberation time in auditoriums",
+      "The arranging of printed words into chapters on a page",
+      "The tuning of brass wind instruments before a concert"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'proxemics' in communication procedures?",
+    "o": [
+      "How physical distance, personal space, territory, and spatial arrangement shape comfort, intimacy, authority, and interaction between communicators",
+      "The study of vowel pronunciation and phonemic spelling rules",
+      "The timing of curtain drops between theatrical acts",
+      "The selection of fabric weights for stage curtains"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'paralanguage' (or vocalics) in spoken and dramatic communication?",
+    "o": [
+      "Vocal qualities accompanying words—such as pitch, volume, tempo, articulation, pause, and timbre—that alter nuance, emotion, and emphasis",
+      "Written stage directions enclosed in square brackets inside a script",
+      "Hand gestures made behind a speaker's back out of sight",
+      "Silent reading of a textbook in a quiet library"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'audience analysis' a foundational step before delivering a speech, presentation, or performance?",
+    "o": [
+      "Understanding audience background, knowledge level, expectations, mood, and size helps tailor language, examples, pacing, and engagement effectively",
+      "Audience analysis allows a speaker to ignore clarity, relevance, and time limits completely",
+      "Audience analysis requires memorizing every audience member's birth certificate number",
+      "Audience analysis is only useful when speaking to an empty room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the difference between 'hearing' and 'active listening' in effective communication?",
+    "o": [
+      "Hearing is the physical reception of sound waves by the ear, whereas active listening involves focused attention, comprehension, interpretation, retention, and responsive feedback",
+      "Hearing requires deep empathy and note-taking, while active listening happens automatically during sleep",
+      "Active listening means interrupting every speaker before they finish a sentence",
+      "There is no difference between passive sound reception and attentive comprehension"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why are 'diaphragmatic breath control' and 'articulation' critical in basic speech and communication procedures?",
+    "o": [
+      "Steady breath support sustains vocal power and phrasing without strain, while clear articulation shapes consonants and vowels so words remain intelligible",
+      "They allow speakers to whisper silently from the back of a stadium without moving their lips",
+      "They replace the need for clear structure, meaning, or eye contact",
+      "They are used only to sing high operatic notes underwater"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'chronemics' in communication studies?",
+    "o": [
+      "How time—such as punctuality, pacing, silences, turn-taking speed, and schedule expectations—communicates meaning or regulates interaction",
+      "The study of theatrical costume fabrics and sewing needles",
+      "The chemical composition of stage fog and smoke fluid",
+      "The seating chart of a medieval guild assembly hall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'semantic barriers' disrupt communication even when sound is loud and clear?",
+    "o": [
+      "Words, jargon, idioms, or symbols carry different meanings or ambiguities for sender and receiver, causing misinterpretation despite clear hearing",
+      "A truck horn blares loudly outside an open window during a quiet chat",
+      "A speaker loses consciousness from high fever mid-sentence",
+      "A broken cable cuts electrical power to a projector"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'intrapersonal communication'?",
+    "o": [
+      "Internal communication within oneself—such as self-reflection, inner monologue, decision-making, emotional processing, and self-regulation",
+      "A public debate held between two rival political parties in a town hall",
+      "A television broadcast transmitted to millions of viewers simultaneously",
+      "A loud argument between two neighbors across a fence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What distinguishes 'interpersonal communication' from 'mass communication'?",
+    "o": [
+      "Interpersonal communication typically involves direct, reciprocal exchange among a small number of people with immediate mutual feedback, whereas mass communication transmits messages to large, dispersed audiences often via mediated channels with delayed or aggregated feedback",
+      "Mass communication occurs only inside one person's mind, while interpersonal communication requires satellites",
+      "Interpersonal communication never uses facial expressions or tone of voice",
+      "Mass communication always involves two people whispering face-to-face"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'context' (physical, social, cultural, historical, and situational setting) vital to interpreting a message accurately?",
+    "o": [
+      "The same words or gestures can carry very different meanings depending on setting, relationship, occasion, and cultural norms",
+      "Context never affects how people interpret tone, humor, formality, or intent",
+      "Context means repeating the exact same sentence ten times in a row",
+      "Context exists only when two speakers stand in a completely blank room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'channel' in the communication process?",
+    "o": [
+      "The medium or pathway—such as face-to-face voice and body, telephone, print, radio, stage, or digital screen—through which an encoded message travels",
+      "The final emotional conclusion reached by a listener weeks later",
+      "A physical wall built between two classrooms to block all sound",
+      "The name of the first person to invent spoken language"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In public speaking and performance communication, why is 'vocal variety' (shifting pitch, pace, volume, and pause) important?",
+    "o": [
+      "Monotone delivery causes listener fatigue and flattens meaning, whereas purposeful vocal variety highlights key ideas, sustains interest, and conveys emotion",
+      "Speaking in one flat, unchanging drone makes every point sound equally urgent and exciting",
+      "Vocal variety means shouting every word at maximum volume from start to finish",
+      "Vocal variety is only useful when no audience is present"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'nonverbal cues' sometimes reveal mismatch or 'incongruence' in human communication?",
+    "o": [
+      "When body language, facial expression, or vocal tone contradicts spoken words—such as saying 'I'm calm' while clenching fists and speaking in a shaky voice—receivers often trust nonverbal signals",
+      "Nonverbal cues never conflict with spoken words under any circumstances",
+      "Incongruence means speaking in clear, well-structured sentences with matching posture",
+      "Nonverbal cues only appear when a speaker reads from a printed book"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'group communication' or 'small-group communication' in basic communication procedures?",
+    "o": [
+      "Interaction among a small number of people—typically three to about a dozen or so—working toward a shared purpose, discussion, decision, or collaborative task",
+      "A single person reading a private diary silently in a locked room",
+      "A nationwide television broadcast aimed at ten million viewers at once",
+      "An exchange occurring strictly through written letters sent across centuries"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'eye contact' culturally nuanced in communication across different communities and settings?",
+    "o": [
+      "What counts as attentive, respectful, confident, or overly bold eye contact can vary across cultures, age groups, status relationships, and contexts",
+      "Direct eye contact always carries the exact same social meaning in every culture on earth",
+      "Eye contact is strictly forbidden during every conversation, interview, and stage scene",
+      "Eye contact only matters when communicating through a telephone receiver"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'psychological barrier' to effective communication?",
+    "o": [
+      "Internal states such as defensiveness, anxiety, prejudice, anger, distraction, or preconceived assumptions that filter or distort how a message is sent or received",
+      "A loud construction drill operating directly outside a classroom window",
+      "A sudden power outage that turns off an overhead projector",
+      "A typo printed in a textbook's page footer"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In public speaking or performance presentation, why is a clear 'opening, body, and conclusion' structure helpful?",
+    "o": [
+      "It orients the audience early, develops main points logically and memorably, and brings ideas to a purposeful close rather than trailing off abruptly",
+      "It forces speakers to repeat the same sentence fifty times without developing ideas",
+      "It makes every speech last exactly three minutes regardless of topic or audience",
+      "It eliminates the need for transitions, examples, or clear takeaways"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'haptics' in nonverbal communication?",
+    "o": [
+      "Communication through physical touch—such as a handshake, pat, embrace, tap, or push—shaped by relationship, intent, setting, and cultural norms",
+      "The use of hand-held stage microphones during a live concert",
+      "The study of written punctuation marks like commas and semicolons",
+      "The adjustment of stage curtains using ropes and pulleys"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why do 'paraphrasing' and 'summarizing' help verify understanding during interpersonal or team communication?",
+    "o": [
+      "Restating a speaker's core point in your own words lets both sides check whether the intended meaning came across accurately before moving forward",
+      "They allow listeners to ignore everything the speaker said and invent a new topic",
+      "They require repeating every word verbatim like a parrot without understanding",
+      "They end a conversation before any question or clarification can be asked"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'stage fright' or 'communication apprehension' typically affect a speaker, and what is a practical way to manage it?",
+    "o": [
+      "It can cause adrenaline spikes, racing thoughts, shallow breathing, or tension, which speakers can manage through preparation, steady diaphragmatic breathing, focused warm-ups, and audience-centered framing",
+      "It occurs only to people who have never spoken a word in their entire lives",
+      "The only way to handle nervousness is to stare at the ceiling in total silence",
+      "Preparation and breathing have no effect on physical tension or vocal steadiness"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'transactional communication' (as opposed to a simple one-way linear model)?",
+    "o": [
+      "A view of communication as an ongoing, simultaneous two-way exchange where participants act as both senders and receivers within shared contexts, feedback loops, and noise",
+      "A one-way transmission where a message travels in a straight line and feedback never exists",
+      "A silent exchange where neither person encodes nor decodes any signal",
+      "A business transaction limited exclusively to buying and selling groceries"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clarity and conciseness' valuable in everyday and organizational communication?",
+    "o": [
+      "Clear, well-chosen language reduces ambiguity, respects listeners' time and attention, and makes instructions or ideas easier to act upon",
+      "Adding confusing jargon and long-winded filler always makes instructions easier to follow",
+      "Clarity means speaking as softly as possible so nobody can hear the words",
+      "Conciseness requires omitting essential facts needed to complete a task"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'nonverbal reinforcement' (such as matching nod, posture, or vocal warmth) support spoken communication?",
+    "o": [
+      "It emphasizes, illustrates, regulates turn-taking, and adds emotional credibility to spoken words so the overall message feels cohesive",
+      "It replaces every spoken word with random flailing movements",
+      "It ensures that body language and spoken words always contradict each other",
+      "It only occurs when a speaker stands completely frozen behind a podium"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In basic communication procedures, what is a 'filter' or 'frame of reference'?",
+    "o": [
+      "The unique lens of past experiences, culture, beliefs, mood, education, and values through which a person encodes and decodes messages",
+      "A physical screen placed over a spotlight to change beam color",
+      "A metal sieve used to separate sand from gravel on a building site",
+      "A printed schedule listing lecture rooms on a campus noticeboard"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'turn-taking' important in healthy interpersonal and group conversations?",
+    "o": [
+      "Smooth turn-taking gives participants space to speak and listen without constant interruption or awkward silence, keeping dialogue constructive",
+      "Turn-taking requires every person in a group to shout at once until only one voice remains",
+      "Turn-taking means only one person may speak for three hours while everyone else leaves",
+      "Turn-taking applies only to board games played on cardboard squares"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'verbal tone' (or emotional inflection) in spoken communication?",
+    "o": [
+      "The expressive attitude, warmth, urgency, dryness, or firmness conveyed through how words are spoken rather than by dictionary definition alone",
+      "The font size and ink color used when typing a word processor document",
+      "The physical length of a speaker's arms during a presentation",
+      "The exact number of syllables in every noun in a dictionary"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'physiological barrier' to communication?",
+    "o": [
+      "A bodily condition—such as hearing loss, illness, severe fatigue, hunger, or temporary vocal strain—that interferes with sending or receiving messages clearly",
+      "A cultural taboo against using certain hand gestures in public",
+      "An unfamiliar technical term used in a specialized legal contract",
+      "A noisy generator running outside a lecture hall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why are 'concrete examples' and 'clear transitions' helpful when explaining ideas to an audience?",
+    "o": [
+      "Examples ground abstract concepts in recognizable reality, while transitions show how one idea connects to the next so listeners follow smoothly",
+      "Abstract ideas are always clearest when left completely unexplained with zero connection between points",
+      "Transitions require stopping a speech to play loud sirens every ten seconds",
+      "Examples are forbidden in informative, educational, and persuasive speaking"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In performance and stage communication, why must actors project and articulate clearly beyond casual everyday conversation?",
+    "o": [
+      "Larger spaces, competing acoustics, and distance between performers and audience require supported breath, clear consonants, and deliberate energy so lines carry cleanly without straining",
+      "Stage performers whisper softly so only people sitting in the front row can guess a single word",
+      "Clear articulation is unnecessary whenever a performer moves quickly across the stage",
+      "Projection means screaming at top volume without breath support until the voice cracks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'defensive listening' or 'jumping to conclusions' during a conversation?",
+    "o": [
+      "Reacting emotionally or assuming a speaker's intent before hearing the full point, which distorts understanding and escalates misunderstanding",
+      "Taking calm, careful notes and asking clarifying questions before responding",
+      "Listening attentively to every detail without forming premature assumptions",
+      "Giving clear, constructive feedback after understanding a message"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'open-ended questions' differ from 'closed-ended questions' in gathering information or checking understanding?",
+    "o": [
+      "Open-ended questions invite fuller explanation, perspective, or reasoning in the respondent's own words, whereas closed-ended questions typically prompt brief, narrow, or 'yes/no' answers",
+      "Closed-ended questions always require a two-hour essay, while open-ended questions allow only a single letter",
+      "Open-ended questions cannot be asked in interviews, rehearsals, or group discussions",
+      "There is no difference between inviting broader explanation and asking for a narrow fixed choice"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'credibility' (perceived competence, trustworthiness, and sincerity) important for a speaker or communicator?",
+    "o": [
+      "Audiences are more open to engaging with and trusting a communicator whose knowledge, honesty, and care feel reliable and well-grounded",
+      "Credibility matters only when a speaker lies deliberately to every listener",
+      "Audience trust has no connection to clarity, preparation, or honesty",
+      "Credibility is measured solely by how fast a speaker can read numbers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a key difference between 'informative speaking' and 'persuasive speaking'?",
+    "o": [
+      "Informative speaking aims primarily to clarify, explain, or build understanding of a topic, whereas persuasive speaking aims to influence attitudes, beliefs, values, or actions",
+      "Informative speaking never uses facts or explanations, while persuasive speaking bans all reasoning",
+      "Persuasive speaking only occurs in silent pantomime with no words or arguments",
+      "There is never any distinction between explaining a subject and trying to convince an audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'empathy' in interpersonal and dramatic communication?",
+    "o": [
+      "The capacity to understand and imaginatively sense another person's perspective, feeling, or situation accurately without losing your own footing",
+      "Agreeing blindly with every mistake a speaker makes regardless of facts",
+      "Ignoring another person's feelings and talking only about yourself",
+      "Reading a dictionary aloud without looking at anyone in the room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why does 'pace' (speaking speed and rhythm) matter in communication and speech delivery?",
+    "o": [
+      "Speaking too fast can blur articulation and overwhelm listeners, while speaking too slowly or unevenly can cause boredom or lose momentum—so pacing should match idea complexity and mood",
+      "Every sentence must be spoken at one identical machine speed regardless of meaning",
+      "Fast speech always improves comprehension of complex instructions for every listener",
+      "Pace has no relationship to attention, clarity, or emotional tension"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'ethical communication' in everyday and public contexts?",
+    "o": [
+      "Communicating truthfully, fairly, respectfully, and responsibly—avoiding deliberate deception, hate/harm, plagiarism, or manipulative distortion while respecting audience dignity",
+      "Saying whatever brings short-term gain even if it relies on lies or slander",
+      "Speaking only in riddles so nobody can tell whether a statement is true",
+      "Following grammar rules while ignoring honesty, fairness, or harm"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In small-group or rehearsal communication, what is 'constructive feedback'?",
+    "o": [
+      "Specific, actionable, and respectful observation focused on behavior, craft, or clarity—paired with helpful suggestions rather than vague or personal attacks",
+      "Insulting a teammate personally without offering any clear observation or way forward",
+      "Praising every flaw as perfection so nothing ever improves",
+      "Refusing to comment when something is unclear, unsafe, or off-track"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'mediated communication'?",
+    "o": [
+      "Communication transmitted through a technological or physical medium—such as phone, radio, television, film, print, or digital messaging—rather than unmediated face-to-face contact",
+      "Two people standing face-to-face talking directly in a quiet room",
+      "A silent thought occurring purely inside one person's head",
+      "A handshake exchanged at the entrance of a building"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clarification' (asking focused questions to check meaning) valuable when instructions or messages feel ambiguous?",
+    "o": [
+      "Asking a brief, targeted question early prevents costly mistakes, wasted effort, and silent assumptions on both sides",
+      "Guessing blindly in silence is always better than confirming unclear instructions",
+      "Clarification proves that the listener has zero intelligence or curiosity",
+      "Questions should never be asked even when a task or rule is completely unclear"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'cultural differences' sometimes shape everyday communication procedures?",
+    "o": [
+      "Norms around politeness, directness versus indirectness, humor, personal space, silence, status respect, and gesture meaning can differ across backgrounds, making openness and awareness essential",
+      "Every culture shares identical rules for silence, personal space, humor, and politeness",
+      "Cultural background never influences how people interpret tone, respect, or gesture",
+      "Politeness and respect mean the exact same behavior in every setting worldwide"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'public communication' (or public speaking) in basic communication procedures?",
+    "o": [
+      "A speaker intentionally addressing a relatively large audience in a structured, sustained way to inform, persuade, inspire, or entertain within a shared setting",
+      "A private whisper shared between two friends inside a closed car",
+      "Silent reflection on a personal goal before going to sleep",
+      "A brief two-word greeting exchanged while passing on a staircase"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'rehearsal' or 'practice aloud' important before delivering a presentation, speech, or scene?",
+    "o": [
+      "Speaking aloud tests timing, breath support, transitions, articulation, and clarity in real time—exposing awkward phrasing or pacing gaps before the live event",
+      "Practice aloud guarantees every word will be forgotten the moment an audience arrives",
+      "Silent staring at a page for two minutes provides the exact same vocal and timing readiness as speaking aloud",
+      "Rehearsal is only useful for silent reading without voice or movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the overarching goal of mastering 'basic communication procedures' in a Theatre Arts and media program?",
+    "o": [
+      "Building reliable habits of clear expression, active listening, audience awareness, vocal and bodily control, and collaborative exchange across classroom, rehearsal, stage, and media work",
+      "Memorizing definitions without ever applying clarity, listening, or collaboration in real interaction",
+      "Replacing creative storytelling and teamwork with rigid, lifeless delivery",
+      "Limiting communication skills to a single narrow setting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In basic communication procedures, what is 'denotation' versus 'connotation' in word choice?",
+    "o": [
+      "Denotation is the literal, explicit dictionary meaning of a word, whereas connotation is the emotional, cultural, or implied association attached to it in use",
+      "Connotation is the literal spelling of a word, while denotation is the volume used to shout it",
+      "Denotation applies only to verbs, whereas connotation applies only to punctuation marks",
+      "There is no difference between a word's literal definition and its implied emotional associations"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'active posture' (balanced weight, open alignment, and purposeful movement) helpful during speeches, presentations, or stage communication?",
+    "o": [
+      "Balanced posture supports steady breathing, natural vocal resonance, visual presence, and readiness without stiffness or slumping",
+      "Slumping completely sideways with crossed arms improves breath depth and vocal projection",
+      "Posture has no relationship to breath support, energy, or audience attention",
+      "Performers must lock their knees rigidly for ninety minutes without breathing deeply"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'jargon' or 'technical terminology', and how should a communicator handle it with a mixed or unfamiliar audience?",
+    "o": [
+      "Specialized vocabulary used within a specific profession or field; when speaking to non-specialists, explain key terms plainly or translate them into everyday language so listeners stay included",
+      "Random nonsense syllables invented five minutes before a lecture begins",
+      "Jargon should never be explained even when listeners have never heard the terms before",
+      "Using dense, unexplained jargon is the only way to sound clear to beginners"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In small-group or team collaboration, what is 'active consensus-building' or 'constructive disagreement'?",
+    "o": [
+      "Addressing ideas, evidence, and trade-offs respectfully rather than attacking people, so the team reaches stronger, shared decisions",
+      "Silencing every differing viewpoint immediately so nobody raises real concerns",
+      "Turning every disagreement into personal insults and loud interruptions",
+      "Refusing to listen to any data, experience, or suggestion from teammates"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'silence' or 'strategic pause' capable of communicating in spoken interaction and performance?",
+    "o": [
+      "A well-timed pause can create anticipation, underscore an important point, give listeners space to absorb meaning, or signal reflection",
+      "Silence never carries meaning and always means a speaker has forgotten how to breathe",
+      "Pauses are strictly forbidden between sentences in every speech, interview, and scene",
+      "Silence only occurs when an audio cable is unplugged during a broadcast"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why does 'environment or setting'—such as lighting, seating arrangement, acoustics, or crowd distractions—affect communication outcomes?",
+    "o": [
+      "Physical surroundings shape visibility, hearing clarity, comfort, power dynamics, and how easily attention stays focused or gets disrupted",
+      "Physical surroundings have zero effect on whether people can see, hear, or concentrate",
+      "Bright glare shining directly into listeners' eyes always improves note-taking and comfort",
+      "Room acoustics only matter when nobody is speaking or listening"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'reflective listening' in interpersonal dialogue?",
+    "o": [
+      "Feeding back both the factual content and underlying feeling of what someone said—such as 'It sounds like you're frustrated because...'—to confirm mutual understanding",
+      "Repeating the exact same sentence back ten times in a monotone voice",
+      "Checking your phone messages while someone explains a serious problem",
+      "Interrupting mid-sentence to change the subject to your own schedule"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'time management' or 'respecting time limits' important in presentations, briefings, rehearsals, and group meetings?",
+    "o": [
+      "Pacing your material to fit allotted time respects others' schedules, keeps key points sharp, and prevents rushing or cutting off essential conclusions",
+      "Running far past an agreed time limit always makes audiences more attentive and grateful",
+      "Time limits have no connection to preparation, structure, or audience fairness",
+      "Speeches should always end after twelve seconds regardless of topic or purpose"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'visual support' (such as a clear slide, diagram, prop, or demonstration) work best when paired with spoken communication?",
+    "o": [
+      "As a clean, focused aid that reinforces key ideas without clutter or reading walls of text word-for-word while speaking",
+      "By packing every slide with tiny paragraphs and reading every word with your back to the audience",
+      "By replacing clear spoken explanation and structure altogether",
+      "By flashing unrelated images rapidly every half-second without purpose"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a key sign of 'effective communication' across interpersonal, group, and public settings?",
+    "o": [
+      "Shared understanding is reached clearly and respectfully, feedback shapes adaptation, and the message achieves its intended purpose with minimal avoidable distortion",
+      "The sender speaks very fast and loudly while listeners leave confused and unheard",
+      "Zero feedback ever occurs between participants during an entire exchange",
+      "Every message is interpreted in ten completely contradictory ways by accident"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'opening a speech or presentation with a strong hook'—such as a compelling question, brief story, striking fact, or clear relevance statement—helpful?",
+    "o": [
+      "It captures early listener attention, establishes why the topic matters, and sets a clear direction before details unfold",
+      "It forces the speaker to apologize for forty minutes before stating the topic",
+      "It allows the speaker to skip every main point and sit down immediately",
+      "It confuses listeners intentionally so they leave before the first sentence finishes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'bias' or 'prejudice' as a filter in human communication?",
+    "o": [
+      "A pre-existing inclination, stereotype, or assumption that can cause a person to favor, dismiss, or misread a message or speaker before weighing full context and evidence",
+      "A neutral, open-minded review of facts and viewpoints from multiple angles",
+      "A physical piece of tape stuck across a speaker's microphone grille",
+      "A dictionary definition printed in bold type"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In interpersonal and team communication, why is 'owning 'I' statements' often more constructive than habitual 'you' accusations during conflict?",
+    "o": [
+      "Describing your own observation, feeling, or need ('I noticed...', 'I feel concerned when...') reduces immediate defensiveness and invites problem-solving rather than sounding like a personal attack",
+      "Blaming and insulting another person loudly always resolves disagreements peacefully",
+      "'I' statements forbid anyone from ever expressing concerns, boundaries, or needs",
+      "Pronouns have no effect on tone, defensiveness, or collaborative problem-solving"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'digital or mediated etiquette' (such as clear subject lines, polite tone, timely replies, and avoiding all-caps shouting) in modern communication?",
+    "o": [
+      "Practical norms of clarity, respect, and readability that prevent misinterpretation when facial expression and vocal tone are absent or reduced in text or online channels",
+      "Typing entire messages in ALL CAPS with zero punctuation and vague one-word demands",
+      "Ignoring every message for six months even during an urgent team rehearsal",
+      "Etiquette rules exist only in face-to-face conversations and never in writing or messaging"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'checking for understanding'—rather than simply asking 'Do you understand?' and moving on—useful after giving instructions?",
+    "o": [
+      "People often say 'yes' out of politeness or haste even when uncertain; asking them to recap key steps or demonstrate intent catches gaps early",
+      "Asking 'Do you understand?' guarantees one hundred percent accuracy in every complex task",
+      "Checking understanding wastes time and should only be done after final grading",
+      "Listeners never feel shy or rushed when asked a vague yes-or-no question"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'cultural humility' in intercultural communication?",
+    "o": [
+      "Approaching unfamiliar cultural norms, expressions, and viewpoints with curiosity, openness, self-awareness, and willingness to learn rather than assuming your own way is the sole standard",
+      "Claiming superiority over every other culture while refusing to listen or learn",
+      "Memorizing a rigid list of stereotypes and treating every individual as identical to a label",
+      "Avoiding all contact with anyone from a different background or region"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'gestures' (such as illustrative, emphatic, or regulatory hand movements) support spoken communication when used naturally?",
+    "o": [
+      "They help visualize size, direction, sequence, or emphasis and reinforce energy—provided they stay natural and purposeful rather than distracting or frantic",
+      "Wild, random flailing of arms always makes a speech clearer and calmer",
+      "Speakers must keep hands glued to their pockets or behind their backs at all times",
+      "Gestures replace every noun, verb, and sentence in formal lectures"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is a 'memorable closing' important at the end of a speech, briefing, or presentation?",
+    "o": [
+      "It reinforces the central takeaway, ties key threads together, and leaves a clear, purposeful impression rather than fading out with 'That's all I have'",
+      "Ending abruptly mid-sentence with no summary is always stronger than a clear conclusion",
+      "Conclusions should introduce ten brand-new unrelated topics in the final ten seconds",
+      "Audiences remember only the middle of a speech and never notice how it ends"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'information overload' as a communication barrier?",
+    "o": [
+      "Presenting too much complex data, detail, or rapid input at once so receivers struggle to filter, retain, or act on what truly matters",
+      "Giving a listener one single clear sentence with plenty of time to process it",
+      "A computer virus that deletes a word processor document",
+      "Speaking at a calm, steady pace with organized main points"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why does 'audience-centeredness' not mean pandering or sacrificing honesty in communication?",
+    "o": [
+      "Adapting structure, clarity, examples, and tone to help listeners connect and understand respects integrity while avoiding manipulative spin or dishonesty",
+      "Audience-centeredness requires lying to audiences whenever the truth is inconvenient",
+      "A speaker should never consider whether listeners follow or care about what is said",
+      "Honesty and audience awareness are mutually exclusive in every speech"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'active listening' during a Q&A session—such as pausing briefly before answering and addressing the actual question asked—important?",
+    "o": [
+      "Pausing ensures you hear the full question accurately, respond directly to what was asked rather than giving a canned detour, and keep dialogue respectful and focused",
+      "Interrupting every questioner after two words and answering a completely different question is always ideal",
+      "Speakers should ignore Q&A questions and stare silently at the floor until someone else speaks",
+      "Pausing for two seconds before answering proves the speaker has never heard of the topic"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'redundancy' (intentional, helpful repetition or restatement of key points) in spoken communication?",
+    "o": [
+      "Re-stating or reinforcing essential points in clear, varied ways so busy or distracted listeners grasp and retain core ideas without feeling bored by empty filler",
+      "Repeating random unrelated nonsense words every two seconds for an hour",
+      "Deleting every key takeaway so listeners hear each major point only once in a whisper",
+      "Speaking in three different languages at once without finishing any thought"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'facial expression' interact with spoken emotion and intent in face-to-face communication?",
+    "o": [
+      "Eyebrows, eyes, mouth, and overall facial tension quickly signal warmth, surprise, concern, skepticism, or focus—shaping how listeners read intent",
+      "Facial muscles have no connection to emotional expression or listener perception",
+      "A completely frozen blank stare always conveys warm enthusiasm during every story",
+      "Facial expressions only matter when speaking to someone standing behind a brick wall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'preparation' (knowing your main points, structure, evidence, and time frame) key to confident communication?",
+    "o": [
+      "Solid preparation frees mental bandwidth to stay present with listeners, adapt smoothly to feedback, and speak clearly rather than scrambling for basic structure",
+      "Walking in completely unprepared with zero organization is always more reliable than planning",
+      "Preparation means memorizing a rigid script word-for-word so you cannot adapt if interrupted",
+      "Preparation is unnecessary for speeches, briefings, or group presentations"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'downward, upward, and lateral/horizontal communication' in organizational or production team settings?",
+    "o": [
+      "Information flowing from leadership/directors to team members (downward), from team members/crew back up with updates or issues (upward), and across peers at similar levels (lateral)",
+      "Communication measured strictly with a ruler pointing up, down, or sideways",
+      "Three separate secret codes used only by spy agencies in movies",
+      "Rules forbidding teammates at the same level from ever sharing schedules or updates"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should a speaker avoid 'filler words' (such as excessive 'um', 'uh', or 'like') when aiming for clear, confident delivery?",
+    "o": [
+      "Frequent fillers can distract listeners, interrupt phrasing, and signal hesitation—whereas a calm silent pause gives you time to think cleanly without clutter",
+      "Saying 'um' every three words makes complex arguments sound sharper and more authoritative",
+      "Silent pauses are strictly prohibited whenever a speaker needs a moment to think",
+      "Filler words improve vocal projection across large auditoriums"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'role clarity' (knowing who is responsible for what in a group task or rehearsal) improve group communication?",
+    "o": [
+      "Clear roles prevent duplicated effort, missed handoffs, and finger-pointing while making updates, decisions, and feedback much smoother",
+      "Unclear roles ensure every task gets done twice with zero confusion or conflict",
+      "Groups work best when nobody knows who owns which responsibility or deadline",
+      "Role clarity is only useful for solo activities done entirely alone"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'miscommunication' often caused by in everyday interactions?",
+    "o": [
+      "Unstated assumptions, ambiguous wording, selective listening, emotional distraction, differing cultural/personal filters, or overlooked feedback",
+      "Speaking clearly, checking understanding, and listening attentively to feedback",
+      "Stating expectations plainly and confirming shared meaning with the other person",
+      "Paying full attention to both verbal words and nonverbal context"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'adaptability' important when unexpected disruptions (such as a mic glitch, schedule shift, or room change) happen during a talk or event?",
+    "o": [
+      "Staying calm, adjusting delivery or structure on the fly, and keeping focus on the audience preserves clarity and poise instead of derailing the whole event",
+      "Panicking and walking off the stage at the slightest unexpected change is always best",
+      "Unexpected disruptions never occur in live speaking, rehearsal, or group events",
+      "Adaptability means refusing to adjust volume, pace, or plan even when nobody can hear"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does 'communication competence' bring together across THA 106?",
+    "o": [
+      "Knowledge of how messages work, practical skills in speaking, listening, and nonverbal expression, and sensitivity to context, ethics, and audience needs",
+      "Memorizing definitions alone without practicing clear expression, listening, or audience awareness",
+      "Speaking loudly while ignoring feedback, context, and ethical responsibility",
+      "Relying solely on luck with no preparation or reflection"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'confirming key decisions and action steps' at the end of a group discussion or rehearsal valuable?",
+    "o": [
+      "It aligns everyone on what was decided, who owns each task, and when follow-ups are due—reducing misunderstandings after people disperse",
+      "Leaving decisions vague and unstated guarantees every member remembers the exact same action steps",
+      "Confirming next steps wastes time and should only happen after a deadline is missed",
+      "Group members never interpret informal remarks differently unless expectations are clarified"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'selective attention' in communication and listening?",
+    "o": [
+      "Focusing on certain cues, words, or topics that match your current interests, mood, or expectations while filtering out or missing others",
+      "Recording every single sound wave in a room with equal clarity regardless of focus",
+      "A law forbidding listeners from noticing tone of voice or facial expression",
+      "Listening attentively only after a speaker finishes speaking for three hours"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'register' (shifting between formal, consultative, casual, or intimate speech styles) function in effective communication?",
+    "o": [
+      "Adjusting vocabulary, sentence structure, and formality to suit the relationship, occasion, and setting—such as a formal lecture versus a casual peer chat—keeps communication appropriate and natural",
+      "Using rigid formal legalese with close friends or slangy street shorthand during a formal academic defense is always ideal",
+      "Language register never changes across occasions, settings, or relationships",
+      "Register refers exclusively to the physical height of a speaker's chair"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'avoiding interrupting' during someone else's turn helpful in interpersonal and team dialogue?",
+    "o": [
+      "Letting speakers finish their thought shows respect, reveals complete reasoning rather than fragments, and lowers tension so responses stay accurate",
+      "Cutting someone off every three seconds proves you understand their entire argument without listening",
+      "Interrupting is the only way to hear what another person actually intends to say",
+      "Turn-taking rules exist only when speaking through a megaphone"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In basic communication procedures, what is 'feedback loop'?",
+    "o": [
+      "The ongoing cycle in which a receiver's verbal or nonverbal reaction feeds back to the sender, prompting adjustments in subsequent messages",
+      "A metal loop of wire used to tie cables together backstage",
+      "A one-way signal with zero return response or adjustment possible",
+      "A printed form filled out once at the end of a semester"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why does 'vocal warmth and openness' often ease tension during difficult or sensitive conversations?",
+    "o": [
+      "Calm breath, measured pace, and steady, non-hostile tone signal good faith and safety, making it easier for the other person to engage constructively",
+      "Shouting harshly and speaking at breakneck speed always calms an anxious listener",
+      "Tone of voice never affects emotional safety or defensiveness during tough talks",
+      "Difficult conversations should always be avoided until months after problems worsen"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'clarity of purpose' before sending a message, giving instructions, or speaking to a group?",
+    "o": [
+      "Knowing clearly whether you aim to inform, request action, coordinate a task, give feedback, or explore ideas—so structure and wording serve that goal",
+      "Speaking without any clear aim, structure, or desired outcome in mind",
+      "Hiding your purpose completely so listeners have to guess why you are speaking",
+      "Purpose only matters when writing a formal legal contract"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'distractions'—both external (such as phone notifications or side chatter) and internal (such as daydreaming or worry)—undermine communication?",
+    "o": [
+      "They split attention, cause missed details or cues, and weaken mutual understanding even when no ill intent exists",
+      "Dividing attention across five distractions at once sharpens memory and comprehension",
+      "Internal worry or daydreaming never affects how well a listener processes a message",
+      "Distractions only occur during outdoor sporting events"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'respectful disagreement' a hallmark of mature communication in academic and creative environments?",
+    "o": [
+      "It allows people to test ideas, catch blind spots, and refine work honestly while preserving mutual dignity and working relationships",
+      "It requires everyone to agree on every single idea without question or critique",
+      "It turns every difference of opinion into a personal battle for dominance",
+      "Disagreement has no place in collaborative planning, rehearsal, or critical inquiry"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'consistency between words, tone, and action' in everyday communication?",
+    "o": [
+      "Aligning what you say, how you say it, and what you actually do—which builds trust and credibility over time",
+      "Saying one thing, acting in direct opposition, and using an unrelated tone every time",
+      "Changing promises every five minutes without explanation or follow-through",
+      "Actions never influence how audiences judge a speaker's reliability"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'active listening before judging or defending' especially helpful when receiving critical or unexpected feedback?",
+    "o": [
+      "Hearing the full concern first clarifies what is actually meant, separates useful truth from tone or friction, and supports a thoughtful response",
+      "Interrupting immediately with anger or excuses always reveals hidden flaws in your own work",
+      "Ignoring feedback completely ensures no mistake is ever noticed or improved",
+      "Feedback only ever comes from people who hate every detail of your work"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'spatial orientation' (facing the audience or conversation partner openly rather than turning away unintentionally) affect communication?",
+    "o": [
+      "Open orientation supports projection, eye contact, visual cues, and connection, whereas turning away accidentally can muffle voice or shut out listeners",
+      "Standing with your back to the entire audience at all times improves vocal clarity and connection",
+      "Body orientation has zero impact on sound direction or listener engagement",
+      "Speakers must lie flat on the floor during every question-and-answer exchange"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'plain language' in practical communication?",
+    "o": [
+      "Clear, direct, well-organized wording suited to the reader or listener so the main point is understood quickly on the first pass without unnecessary fog",
+      "Writing overly dense, tangled sentences full of obscure words just to sound complicated",
+      "Leaving out vital steps needed for someone to follow an instruction safely",
+      "Using baby talk during every formal academic or professional presentation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'follow-through' (doing what you committed to communicate or deliver) vital to long-term communication trust?",
+    "o": [
+      "Reliable follow-through backs up spoken words with action, making future promises, updates, and collaborations credible",
+      "Repeatedly failing to deliver after promising means words carry even greater weight over time",
+      "Follow-through only matters in written contracts and never in team or daily communication",
+      "Spoken commitments have no connection to trust or working relationships"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'emotional self-regulation' during high-pressure or tense communication?",
+    "o": [
+      "Noticing strong feelings such as frustration, nervousness, or urgency and steadying breath, pace, and response so words stay intentional rather than purely reactive",
+      "Suppressing every human emotion until it explodes unexpectedly in front of everyone",
+      "Acting on every sudden impulse without pause, thought, or awareness of impact",
+      "Refusing to care about any outcome, teammate, or audience at all"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'questions' function as a constructive tool in learning, rehearsal, and group problem-solving?",
+    "o": [
+      "Well-timed questions uncover missing details, test assumptions, spark fresh ideas, and align team members around shared goals",
+      "Questions should never be asked in a classroom, rehearsal room, or team meeting",
+      "Asking a question always proves a person is lazy and unprepared",
+      "Every question has only one rigid answer regardless of context or evidence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why does 'accessibility and inclusion' matter in basic communication procedures?",
+    "o": [
+      "Considering differing hearing, vision, language backgrounds, seating sightlines, and participation styles helps ensure more people can genuinely access and engage with the message",
+      "Designing communication solely for one narrow group while ignoring sightlines, volume, and clarity is always ideal",
+      "Inclusion means speaking so quietly and quickly that nobody can follow along",
+      "Accessibility concerns only apply to buildings constructed after the year 2099"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'reflective review' (looking back at how a speech, meeting, scene, or message went and what can improve next time)?",
+    "o": [
+      "An honest, constructive habit of noting what worked well, where friction or confusion occurred, and how to refine clarity, timing, or listening next time",
+      "Pretending every mistake went flawlessly so you never learn anything from experience",
+      "Obsessing over minor details while ignoring clear feedback and practical takeaways",
+      "Reviewing performance only once every twenty-five years"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In THA 106, why is 'basic communication procedure' foundational to theatre, media, and everyday life alike?",
+    "o": [
+      "Whether conversing one-on-one, coordinating a crew or cast, speaking publicly, or shaping a story, clear encoding, active listening, nonverbal awareness, and context shape every outcome",
+      "Communication procedures apply only to radio announcers and have nothing to do with acting, directing, or teamwork",
+      "Basic communication means talking nonstop without listening or noticing feedback",
+      "Effective interaction happens automatically without any awareness of channel, noise, or audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the overarching value of completing all 100 questions in THA 106: Basic Communication Procedures?",
+    "o": [
+      "It consolidates core principles and practical procedures of human, interpersonal, group, public, and performance communication into a clear study and practice bank",
+      "It replaces real-world listening, vocal practice, rehearsal, and thoughtful dialogue altogether",
+      "It covers only one isolated definition with no connection to speaking or collaboration",
+      "It guarantees every future exam will repeat these exact words without variation"
+    ],
+    "a": 0
+  }
+]

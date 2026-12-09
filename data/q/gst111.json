@@ -1,0 +1,902 @@
+[
+  {
+    "q": "What is the primary goal of 'communication skills in English' in university study and academic writing?",
+    "o": [
+      "Expressing ideas, arguments, summaries, and research clearly, accurately, and appropriately for academic and everyday audiences",
+      "Using obscure dictionary words to confuse readers without making a clear point",
+      "Writing long, rambling sentences with zero punctuation or structure",
+      "Replacing all reading, listening, speaking, and writing with silent guessing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In the communication process, what are the core elements of 'sender, message, channel, receiver, and feedback'?",
+    "o": [
+      "The person originating an idea/message, the content conveyed, the medium/channel used (speech, writing, digital), the audience receiving it, and the response/reaction confirming understanding or reply",
+      "Five identical staplers sitting on a desk in a locked room",
+      "Communication happens without any message, audience, or medium",
+      "Feedback only occurs when a radio turns off by itself"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'audience and purpose awareness' essential before drafting an essay, presentation, or report?",
+    "o": [
+      "Tone, vocabulary, level of detail, and organization depend on whether you are informing, persuading, or analyzing—and who will read or listen",
+      "Every text must use identical slang and jokes whether it is a job application, a lecture summary, or a formal letter",
+      "Audience and purpose never affect word choice, tone, or clarity",
+      "Writers never think about who will read their work or why they are writing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'topic sentence' in an academic paragraph?",
+    "o": [
+      "A clear sentence—often near the beginning of the paragraph—that states the main idea or controlling claim the rest of the paragraph develops and supports",
+      "A random quote copied from page ninety of an unrelated book with no connection to the paragraph",
+      "A sentence that contains zero nouns or verbs",
+      "Paragraphs never have a main idea or controlling point"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'coherence' differ from 'cohesion' in a well-written paragraph or essay?",
+    "o": [
+      "Coherence is the logical flow and clear progression of ideas across the whole passage, whereas cohesion is the grammatical and lexical linking (such as pronouns, repetition, and transitions) connecting sentences smoothly",
+      "Cohesion means spelling every word backward, while coherence means writing in invisible ink",
+      "There is zero difference between logical idea progression and sentence-level linking devices",
+      "Academic writing avoids both logical flow and smooth transitions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should students avoid 'run-on sentences and comma splices' in formal English writing?",
+    "o": [
+      "Joining independent clauses without proper conjunctions or punctuation blurs sentence boundaries and makes ideas harder to read cleanly",
+      "Stringing twelve unrelated sentences together with stray commas always makes essays clearer",
+      "Punctuation marks like periods, semicolons, and conjunctions never separate clauses",
+      "Comma splices are required in every formal academic sentence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the value of 'active listening and note-taking' during lectures, seminars, and discussions?",
+    "o": [
+      "It helps capture key concepts, definitions, examples, and connections in your own words rather than passively hearing words without retaining meaning",
+      "Copying every single syllable word-for-word at high speed while thinking about something else is the only way to study",
+      "Listening and note-taking have zero effect on comprehension or exam review",
+      "Lectures never contain key ideas, explanations, or examples worth noting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'skimming and scanning' serve different purposes in academic reading?",
+    "o": [
+      "Skimming reads quickly for the general gist or overview of a text, whereas scanning searches rapidly for specific facts, names, dates, or terms",
+      "Scanning means reading every word five times with a magnifying glass, while skimming means throwing the book away",
+      "There is zero difference between getting a general overview and hunting for a specific detail",
+      "Students only read by staring at the cover image without opening pages"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'paraphrasing and summarizing in your own words' important when using source ideas?",
+    "o": [
+      "It demonstrates true understanding, fits ideas smoothly into your own voice and structure, and helps avoid uncredited copying—alongside proper citation when required",
+      "Changing only two words in a copied paragraph without understanding it counts as deep original scholarship",
+      "Paraphrasing and summarizing never help check whether you understood a source",
+      "Academic writing only uses direct quotes and never summarizes ideas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of 'subject-verb agreement' in clear, grammatically sound English sentences?",
+    "o": [
+      "The verb must match its grammatical subject in number (singular or plural) so sentence structure and meaning remain clear and accurate",
+      "A singular subject always requires a plural verb while a plural subject always requires a singular verb",
+      "Verbs never change form or agree with singular and plural subjects in English",
+      "Subject-verb agreement only applies inside computer spreadsheets"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'choosing an appropriate register (formal, semi-formal, or informal)' important in spoken and written communication?",
+    "o": [
+      "Matching formality and tone to the context, relationship, and task—such as formal academic prose versus casual peer chat—prevents sounding out of place or disrespectful",
+      "Using heavy slang and abbreviations in every formal exam essay or official application is always best",
+      "Register and tone never affect how readers or listeners perceive a message",
+      "English has only one single style with zero difference between formal and casual speech"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does a 'thesis statement' function in an academic essay or structured paper?",
+    "o": [
+      "It states the central claim, focus, or main argument of the essay and guides how supporting paragraphs are organized",
+      "It lists random page numbers with zero connection to the essay's argument or topic",
+      "A thesis statement only appears in the middle of a shopping receipt",
+      "Essays never have a central claim or main argument"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'proofreading and revision after drafting' critical before submitting written work?",
+    "o": [
+      "Revision improves logic, clarity, transitions, and flow, while proofreading catches typos, missing punctuation, grammar slips, and formatting errors",
+      "Submitting the very first unedited draft without reading a single word guarantees zero mistakes",
+      "Proofreading and revision never catch spelling, punctuation, or clarity problems",
+      "Writing is always finished the instant the first word appears on screen"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'context clues' in reading comprehension and vocabulary building?",
+    "o": [
+      "Surrounding words, definitions, examples, contrasts, or sentence structure that help infer the likely meaning of an unfamiliar word",
+      "Guessing a word's meaning by counting how many letters it has in a hat",
+      "Context around a word never gives clues about how it is used or what it means",
+      "Reading comprehension means ignoring every sentence around an unfamiliar word"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'barriers to effective communication' (such as noise, distraction, ambiguity, or prejudice) disrupt a message?",
+    "o": [
+      "They can distort, block, or misinterpret what is sent or heard, leading to misunderstanding or missed key information",
+      "Communication barriers always make every message one hundred percent clearer and easier to hear",
+      "Noise, distraction, and unclear wording never affect listening or understanding",
+      "Barriers only exist as wooden gates across highways"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clear organization (introduction, body paragraphs, and conclusion)' helpful for readers and listeners?",
+    "o": [
+      "A structured arc introduces the topic and direction, develops supporting points step by step, and wraps up key takeaways cleanly",
+      "Scrambling paragraphs in random order with no opening or closing makes complex ideas easiest to follow",
+      "Organization has zero impact on readability, argument flow, or audience retention",
+      "Conclusions only repeat random trivia from unrelated textbooks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the difference between 'denotation and connotation' in word choice?",
+    "o": [
+      "Denotation is a word's literal dictionary meaning, whereas connotation is the emotional, cultural, or implied feeling/association attached to it",
+      "Connotation is the exact word count of a paragraph, while denotation is the font size",
+      "There is zero difference between literal meaning and emotional or implied associations",
+      "Words only have literal meanings and never carry tone or association"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'effective oral presentation (clear articulation, steady pace, eye contact, and structured points)' valuable in university courses?",
+    "o": [
+      "Speaking clearly at a steady, audible pace with organized points and audience engagement helps listeners follow and retain your ideas",
+      "Mumbling at lightning speed while staring at the floor and reading tiny notes makes every presentation memorable",
+      "Pace, clarity, and structure never affect how an audience receives a spoken presentation",
+      "Oral communication only happens when speaking alone in an empty room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of 'transitional words and phrases' (such as 'however', 'therefore', 'moreover', 'in contrast', and 'for example') in writing?",
+    "o": [
+      "They signal logical relationships—such as contrast, cause and effect, addition, or illustration—between ideas and sentences",
+      "They are random filler words sprinkled into sentences to inflate word count without meaning",
+      "Transitions never connect ideas or show logical flow between sentences and paragraphs",
+      "Every sentence in an essay must begin with 'However' regardless of meaning"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'consistent verb tense within a narrative or analytical passage' important?",
+    "o": [
+      "Keeping tenses steady unless a deliberate time shift occurs prevents confusion about when events happen or which claims hold true",
+      "Switching randomly between past, present, and future inside every single sentence makes time sequence clearer",
+      "Verb tense never indicates time or sequence in English sentences",
+      "English verbs have only one single form for every time and subject"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'active voice' typically compare to 'passive voice' in clear, direct prose?",
+    "o": [
+      "Active voice puts the doer/agent as the grammatical subject performing the action (often more direct and energetic), while passive voice places the recipient/action first (useful when the actor is unknown, unimportant, or de-emphasized)",
+      "Passive voice means writing every sentence upside down, while active voice means shouting loudly",
+      "There is zero structural or stylistic difference between active and passive sentences",
+      "Academic and everyday English never use passive voice under any circumstance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'plagiarism' in academic writing, and how do students avoid it?",
+    "o": [
+      "Presenting another person's words, data, or ideas as your own without proper acknowledgment—avoided by careful note-taking, genuine paraphrasing/summarizing, and accurate citation",
+      "Writing an essay completely from your own thinking and citing sources when required",
+      "Plagiarism only occurs when someone spells a word with an extra vowel",
+      "Copying an entire textbook chapter verbatim without credit is encouraged in university essays"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'identifying facts versus opinions or claims' an essential critical reading skill?",
+    "o": [
+      "Distinguishing verifiable evidence and objective facts from interpretations, value judgments, or unsupported claims helps evaluate arguments fairly",
+      "Facts and personal opinions are identical in every academic argument and news report",
+      "Critical readers accept every claim at face value without checking support or reasoning",
+      "Opinions never exist in essays, editorials, or discussions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'conciseness' (eliminating wordiness, redundancy, and deadwood) improve academic and professional communication?",
+    "o": [
+      "Trimming redundant phrases—such as 'past history' or 'in the event that' when 'if' works—makes the core message sharper and easier for readers to grasp",
+      "Repeating the exact same point five different ways in one paragraph always adds clarity and punch",
+      "Conciseness means deleting key meaning so nobody understands the sentence",
+      "Wordiness and redundancy never slow down reading or obscure main points"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'effective note-making (structuring, condensing, and organizing study notes after class or reading)' more helpful than raw copying?",
+    "o": [
+      "Organizing ideas into headings, bullet points, or summaries helps you see relationships, test recall, and review efficiently before exams",
+      "Leaving hundreds of unorganized, unreadable scraps on random floors helps exam recall best",
+      "Note organization and review never affect study efficiency or memory",
+      "Students never review notes after a lecture ends"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the function of a 'conclusion' at the end of an essay or presentation?",
+    "o": [
+      "It synthesizes key points, reinforces the central takeaway or significance without dumping brand-new unrelated arguments, and gives a sense of closure",
+      "It introduces five completely new topics that were never mentioned anywhere in the paper",
+      "A conclusion is just a copy-pasted duplicate of the dictionary definition of 'end'",
+      "Essays end abruptly mid-sentence without any wrap-up or takeaway"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'non-verbal communication' (such as posture, facial expression, gesture, and tone of voice) support or contradict spoken words?",
+    "o": [
+      "Body language and vocal tone can reinforce sincerity, emphasis, and engagement—or clash with words and create mixed signals for listeners",
+      "Non-verbal cues never exist during face-to-face speaking or presentations",
+      "Tone of voice and facial expression always match spoken words automatically without awareness",
+      "Posture and gesture only matter when standing inside a telephone booth"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'parallel structure' (parallelism) in English sentences and lists?",
+    "o": [
+      "Using matching grammatical forms—such as parallel nouns, verbs, or phrases—for items in a list or comparison so the sentence reads smoothly and evenly",
+      "Drawing two parallel straight lines with a ruler beside every noun in a paragraph",
+      "Mixing random unrelated grammar forms in every list to surprise the reader",
+      "Parallel structure only applies to railway tracks and never to English grammar"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'pronoun-antecedent agreement' important for clear writing?",
+    "o": [
+      "A pronoun must match the noun it refers back to in number and clarity so readers immediately know who or what is meant without confusion",
+      "Pronouns never refer back to earlier nouns or clarify who or what is being discussed",
+      "Using ambiguous pronouns with unclear antecedents always makes long paragraphs easier to read",
+      "Pronoun agreement only matters in crossword puzzles"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'summarizing' differ from 'paraphrasing' when working with source material?",
+    "o": [
+      "Summarizing condenses a passage down to its main ideas or essence in much shorter form, whereas paraphrasing restates a specific idea or passage at roughly similar length in your own words",
+      "Summarizing means adding three hundred extra irrelevant facts, while paraphrasing means copying word-for-word without quotes",
+      "There is zero difference between condensing core ideas briefly and restating a specific point in your own words",
+      "Summaries only exist on movie posters and never in academic study"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should writers avoid 'misplaced or dangling modifiers' in clear English prose?",
+    "o": [
+      "Modifiers placed far from what they describe—or lacking a clear target in the sentence—can create awkward, funny, or confusing meanings",
+      "Putting modifiers in random spots with no clear target always makes sentences sharper and more exact",
+      "Word order and modifier placement never affect what a sentence appears to mean",
+      "Modifiers only exist inside digital camera lenses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of 'punctuation marks' (such as periods, commas, colons, semicolons, and apostrophes) in writing?",
+    "o": [
+      "They act as road signs that clarify boundaries, pauses, lists, possession, contractions, and relationships between parts of a sentence",
+      "They are decorative dots placed randomly at the end of every third letter",
+      "Punctuation marks never change sentence meaning, rhythm, or readability",
+      "Formal English writing forbids every punctuation mark except spaces"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'effective listening in group discussions or seminars' improve learning and collaboration?",
+    "o": [
+      "Attentive listening helps you build directly on others' points, ask relevant questions, and respond thoughtfully rather than repeating what was just said or talking past peers",
+      "Interrupting every speaker mid-word while shouting your own unrelated topic improves group seminars best",
+      "Listening has zero effect on discussion quality, teamwork, or understanding",
+      "Seminars only involve one person speaking silently to an empty chair"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'evidence and concrete examples' essential for supporting claims in an analytical or argumentative paragraph?",
+    "o": [
+      "Specific examples, reasons, or evidence show why a claim is credible and meaningful rather than leaving an assertion as bare opinion",
+      "Bare unsupported claims with zero examples or reasoning are always more persuasive than reasoned evidence",
+      "Examples and evidence never help explain or support a point in academic writing",
+      "Paragraphs never contain claims or supporting details"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'formal letter / email etiquette' in academic and official communication?",
+    "o": [
+      "Using a clear subject line or heading, polite greeting, concise and respectful body, clear purpose or request, and appropriate sign-off",
+      "Writing an official request in all-caps slang with zero greeting, unclear ask, or missing sender name",
+      "Etiquette and tone never matter when writing to lecturers, administrators, or organizations",
+      "Formal emails only contain a single emoji and nothing else"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'reading with a purpose (previewing headings, asking questions, and checking key takeaways)' improve study efficiency?",
+    "o": [
+      "Active reading directs attention toward structure and core concepts so you understand and retain material faster than passive page-flipping",
+      "Flipping pages blindly with eyes closed while thinking about lunch improves comprehension fastest",
+      "Headings, questions, and active review never help understand or remember reading material",
+      "Students only read textbooks by tasting the paper"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'clarity' in academic and professional writing, and how does it differ from ornament?",
+    "o": [
+      "Clarity means the reader grasps your exact meaning on the first pass without confusion or ambiguity, whereas fancy decoration that obscures meaning gets in the way",
+      "Clarity means hiding your main point inside tangled jargon so nobody can tell what you mean",
+      "There is zero difference between clear, direct expression and confusing jargon",
+      "Clear writing never uses concrete nouns or clear verbs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'citing or acknowledging sources accurately' important in university coursework?",
+    "o": [
+      "It gives credit to original authors, lets readers verify evidence or ideas, and upholds academic honesty and integrity",
+      "Inventing fake book titles and page numbers that do not exist makes every paper stronger",
+      "Source acknowledgment never matters in academic essays, summaries, or research",
+      "Academic writing only ever uses information that fell from the sky with no source"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'homophones and commonly confused words' (such as 'their/there/they're', 'your/you're', or 'affect/effect') affect written English?",
+    "o": [
+      "Words that sound alike or look similar often have different spellings and meanings, so mixing them up can shift or muddle what you intend to say",
+      "Homophones always have identical spelling and identical meaning in every single sentence",
+      "Confusing 'their', 'there', and 'they're' never changes meaning or grammar in English",
+      "English has zero words that sound similar to another word"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'identifying the main idea versus supporting details' important when reading a passage or lecture note?",
+    "o": [
+      "The main idea states the central point being made, while supporting details give reasons, facts, steps, or examples that back it up",
+      "Every single detail in a passage has equal weight as the main idea with no hierarchy",
+      "Supporting details never explain or reinforce the main idea of a paragraph",
+      "Passages never have a central point or supporting examples"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'audience adaptation' during a spoken answer, seminar talk, or speech?",
+    "o": [
+      "Adjusting explanation depth, examples, pace, and tone so listeners can follow clearly without feeling talked down to or lost in unexplained terms",
+      "Speaking in a whisper with your back turned to the audience in a noisy hallway",
+      "Audience adaptation never helps listeners understand complex explanations",
+      "Every listener has identical background knowledge on every topic"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'outlining before writing' help structure a longer essay or response?",
+    "o": [
+      "An outline maps main points and supporting ideas in logical order before drafting, reducing writer's block and scattered, repetitive paragraphs",
+      "Outlining means writing the final paragraph first and deleting everything else",
+      "Planning order and main points before writing never improves structure or focus",
+      "Outlines only work for drawing cartoons of bicycles"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'reading aloud during revision or proofreading' a practical trick for catching awkward phrasing?",
+    "o": [
+      "Hearing sentences aloud often exposes clunky rhythm, missing words, run-ons, or repetitive phrasing that the eye skips when reading silently",
+      "Reading aloud turns every typo into a correct word automatically on the screen",
+      "Sound and rhythm never help catch awkward phrasing or missing words",
+      "Proofreading only works if done upside down in the dark"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'effective questioning and clarification' in academic communication?",
+    "o": [
+      "Asking focused, clear questions when something is ambiguous or incomplete—and restating or clarifying your own point when others need confirmation",
+      "Pretending to understand everything when completely lost and never asking a clear question",
+      "Clarification never prevents misunderstanding in classes, projects, or discussions",
+      "Questions only exist at the end of comic strips"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'reading, listening, speaking, and writing' reinforce one another across university study?",
+    "o": [
+      "Reading and listening supply ideas, vocabulary, and models, while speaking and writing test, organize, and sharpen how you express and retain what you learn",
+      "Each communication skill exists in a locked box with zero connection to any other skill",
+      "Practicing writing and speaking never improves reading or listening comprehension",
+      "University study uses only one single skill from start to finish"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of 'sentence variety' (mixing clear short sentences with well-structured longer sentences) in strong English prose?",
+    "o": [
+      "Varying sentence length and structure prevents monotonous choppiness or breathless run-ons and gives emphasis and rhythm where needed",
+      "Making every single sentence in a ten-page essay last seventy-five words with zero variation is always best",
+      "Sentence length and rhythm never affect how engaging or readable a passage feels",
+      "Variety in sentence structure only applies to baking cakes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'evaluating source reliability and relevance' important when researching or reading information?",
+    "o": [
+      "Checking credibility, expertise, accuracy, and relevance to your question helps avoid relying on misleading, outdated, or off-topic material",
+      "Every unverified rumor or off-topic post online has equal reliability for academic research",
+      "Source reliability and relevance never matter when answering a question or writing an essay",
+      "Researchers only pick sources by throwing darts at a wall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'direct speech' differ from 'indirect (reported) speech' when conveying what someone said?",
+    "o": [
+      "Direct speech quotes the speaker's exact words (typically in quotation marks), whereas indirect speech reports the meaning—often adjusting pronouns, tenses, and time/place markers appropriately",
+      "Indirect speech means screaming the exact words through a megaphone, while direct speech means writing in Morse code",
+      "There is zero difference between quoting exact words directly and reporting speech indirectly",
+      "Reported speech never changes pronouns or verb tenses when shifting from direct speech"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'staying on topic within each paragraph' important for readability?",
+    "o": [
+      "Each paragraph builds a focused point cleanly so the reader does not lose track of the argument amid unrelated tangents",
+      "Stuffing five completely unrelated topics into one paragraph always makes every point clearer",
+      "Paragraph focus has zero effect on reader comprehension or argument clarity",
+      "Paragraphs never have a central focus or topic"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'inferencing' (reading between the lines) in reading comprehension?",
+    "o": [
+      "Combining explicit clues in the text with logical reasoning and background knowledge to draw reasonable conclusions not stated word-for-word",
+      "Making up wild fantasies that contradict every single word printed on the page",
+      "Inferencing only happens when looking at a blank white sheet of paper",
+      "Passages never imply anything beyond literal word-for-word statements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should speakers avoid 'filler over-reliance' (such as constantly repeating 'um', 'like', or 'you know' when pausing to think)?",
+    "o": [
+      "Occasional natural pauses are fine, but heavy filler habits can distract listeners and weaken perceived clarity—whereas a calm, brief pause often sounds more composed",
+      "Saying 'um' and 'like' ten times in every single sentence makes speech sound crisp and authoritative",
+      "Pauses and filler words never affect listener attention or spoken clarity",
+      "Speakers never pause or hesitate when organizing thoughts aloud"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'accurate spelling and capitalization' support academic and professional writing?",
+    "o": [
+      "Consistent spelling and proper capitalization (for sentence starts, proper nouns, and titles) prevent confusion and show care and credibility",
+      "Randomly capitalizing every third letter and misspelling common words always boosts academic grades",
+      "Spelling and capitalization never affect clarity or reader confidence",
+      "Capital letters only exist at the very end of a book"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'synthesis' when combining ideas from multiple sources or sections in writing?",
+    "o": [
+      "Bringing together ideas, findings, or perspectives from different sources or parts to form a coherent, connected point or understanding—rather than just listing quotes side-by-side",
+      "Gluing two random paragraphs together with zero logical connection or comparison",
+      "Synthesis means copying one single sentence ten times in a row",
+      "Writing never combines ideas from more than one source or point"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'checking instructions, prompts, and word/format requirements carefully' essential before submitting an assignment or exam response?",
+    "o": [
+      "Missing what a prompt actually asks—such as comparing, explaining, or limiting scope—can cause strong writing to miss the mark or lose credit",
+      "Ignoring assignment instructions completely and writing about a random hobby always earns full marks",
+      "Prompt requirements and task verbs never affect what an answer needs to include",
+      "Every exam question asks for the exact same answer regardless of wording"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'effective vocabulary precision' (choosing an exact word rather than a vague one) in clear English communication?",
+    "o": [
+      "Selecting specific, accurate words that convey the exact degree, quality, or action intended rather than vague placeholders like 'good', 'bad', or 'thing'",
+      "Replacing every ordinary word with a three-syllable word that means the opposite of your point",
+      "Specific word choice never changes how exact or persuasive a sentence feels",
+      "English has zero exact words for specific actions, qualities, or ideas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'recognizing tone and attitude in a reading passage' important for comprehension?",
+    "o": [
+      "Tone—such as objective, critical, enthusiastic, cautious, or ironic—reveals the writer's stance or mood and helps avoid taking an ironic or critical remark literally",
+      "Every written passage has a single neutral robotic tone with zero attitude or stance",
+      "Tone and attitude never affect how a reader interprets meaning or emphasis",
+      "Writers never convey mood or attitude through word choice and phrasing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'prepositions and prepositional phrases' function in English sentences?",
+    "o": [
+      "They typically show relationships of time, place, direction, agency, or condition between a noun/pronoun object and other words in the sentence",
+      "Prepositions are loud drums played at the start of every paragraph",
+      "Changing 'in', 'on', 'at', 'by', or 'for' never alters time, place, or relationship in English",
+      "Prepositions only exist inside pocket calculators"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'structuring a response around clear key points rather than writing a giant wall of text' helpful for readers?",
+    "o": [
+      "Logical divisions, paragraphs, and clear progression make dense information easier to scan, digest, and remember",
+      "Turning a ten-page explanation into one unbroken thousand-word block with zero paragraphs makes it easiest to read",
+      "Formatting and paragraph breaks never affect readability or comprehension",
+      "Walls of text are preferred whenever clarity and quick understanding matter"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'reflective listening' (paraphrasing or confirming what you heard before responding) in conversations or interviews?",
+    "o": [
+      "Briefly checking or restating your understanding of what the speaker meant so misinterpretations get caught early and both sides stay aligned",
+      "Staring silently through a mirror without hearing a single word spoken",
+      "Reflective listening never helps prevent misunderstandings in dialogue",
+      "Speakers never appreciate having key points understood accurately"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'identifying signal words for contrast, cause, and sequence' speed up reading comprehension?",
+    "o": [
+      "Words like 'but/although' (contrast), 'because/as a result' (cause/effect), and 'first/subsequently' (sequence) map the author's logic as you read",
+      "Signal words are random noise that always contradict the author's actual argument",
+      "Cause, contrast, and sequence never appear in academic or informational reading",
+      "Reading comprehension means ignoring every transition and sequence marker"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'keeping a consistent style and formatting standard within an assignment' important?",
+    "o": [
+      "Consistent headings, spacing, citation format, and terminology make academic work look neat, readable, and deliberate rather than patchwork",
+      "Mixing five different citation styles, font sizes, and margins inside one single page always looks cleaner",
+      "Consistency in layout and formatting never affects readability or presentation",
+      "Formatting only matters when wrapping a birthday gift"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'constructive feedback' in peer review, group work, or communication practice?",
+    "o": [
+      "Specific, actionable, and respectful observations pointing out what works well and how a draft or presentation can improve",
+      "Vague insults with zero actionable suggestion or connection to the work",
+      "Feedback never helps improve drafts, clarity, or speaking skills",
+      "Group projects never involve sharing or refining ideas together"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'regular practice in writing, speaking, listening, and reading' build confidence in English communication?",
+    "o": [
+      "Frequent low-stakes and structured practice builds familiarity, vocabulary command, error awareness, and steady ease over time",
+      "Avoiding all reading, writing, speaking, and listening until exam morning builds maximum fluency",
+      "Practice and exposure never affect comfort, accuracy, or confidence in English",
+      "Communication skills are born fully formed with zero practice or study"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'audience empathy' in speaking and writing?",
+    "o": [
+      "Anticipating what a reader or listener already knows, what might confuse them, and what matters most to them so your message lands clearly and respectfully",
+      "Ignoring your audience completely and assuming every reader shares your exact mental shortcuts and background",
+      "Audience awareness never helps prevent confusion or make explanations clearer",
+      "Empathy only applies to fixing broken bicycle chains"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'distinguishing between a summary and a critical response' important in academic assignments?",
+    "o": [
+      "A summary states what a text says accurately and neutrally, whereas a critical response evaluates reasoning, evidence, assumptions, strengths, or limitations",
+      "Critical evaluation means praising every claim blindly without examining evidence or logic",
+      "There is zero difference between neutrally summarizing a text and critically evaluating its argument",
+      "Academic assignments never ask students to evaluate ideas or evidence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'using concrete nouns and strong verbs' improve clarity compared to overusing abstract nouns and weak verb chains?",
+    "o": [
+      "Specific nouns and active verbs show who or what does what directly—making sentences livelier, easier to picture, and less bogged down by bureaucracy",
+      "Turning every simple verb like 'write' or 'decide' into a five-word noun phrase always makes prose sharper",
+      "Verb choice and concrete nouns never affect readability or sentence energy",
+      "Abstract nouns are forbidden in every English sentence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'taking brief, structured notes during an oral presentation or panel' helpful when preparing questions or follow-ups?",
+    "o": [
+      "Capturing main claims, key terms, and unclear points as they arise lets you ask sharp, specific questions rather than forgetting details by the end",
+      "Scribbling random doodles with zero link to what is said helps track every argument best",
+      "Notes during talks or panels never help remember points or frame questions",
+      "Panel discussions never contain specific claims or key points"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'ambiguity' in a sentence, and why should writers watch out for it?",
+    "o": [
+      "Wording that can reasonably be interpreted in more than one way—which can confuse readers or cause unintended meanings",
+      "Writing with crystal-clear precision so only one unambiguous meaning is intended",
+      "Ambiguity always guarantees every reader interprets a sentence identically",
+      "Ambiguous phrasing never occurs in English grammar or word order"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'reviewing key terms, definitions, and examples before exams' effective for a communication skills course?",
+    "o": [
+      "Connecting concepts like cohesion, coherence, summary, paraphrase, tone, and agreement to concrete examples strengthens recall and application under exam pressure",
+      "Memorizing zero definitions or examples and guessing randomly on every question works best",
+      "Reviewing key terms and examples never helps remember concepts during exams",
+      "Exam questions never test communication concepts or practical examples"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'structuring an introduction (hook/context, focus/purpose, and direction)' help orient a reader?",
+    "o": [
+      "It sets up why the topic matters, states what the piece covers, and gives a clear sense of how the discussion unfolds",
+      "Starting every essay in the middle of a random unrelated story with zero context or direction works best",
+      "Introductions have zero role in orienting readers to a topic or argument",
+      "Essays only have a middle and an end, never a beginning"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'checking for consistent tone and respectful language when addressing lecturers, peers, or formal readers' important?",
+    "o": [
+      "Respectful, steady tone maintains constructive academic relationships and keeps attention on your ideas rather than friction or carelessness",
+      "Using rude, dismissive language in formal academic communication always wins instant agreement",
+      "Tone and respect never affect how a message is received in academic or professional settings",
+      "Academic writing never involves addressing readers or audiences"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'clear thought, accurate language, and thoughtful revision' work together in strong English communication?",
+    "o": [
+      "Clear thinking shapes logical ideas, accurate language expresses them faithfully, and revision refines flow and correctness for the reader",
+      "Revision, accuracy, and clear thinking work against each other and never improve writing",
+      "None of these elements relate to effective written or spoken English",
+      "Strong English communication requires zero thought or editing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'audience register shifts' (adjusting tone across different parts of a speech or text) and why must it stay purposeful?",
+    "o": [
+      "Shifting tone deliberately when appropriate—such as using a clear anecdote to open before moving into formal analysis—keeps prose fitting rather than jarring or inconsistent",
+      "Randomly swinging between academic jargon, baby talk, and harsh slang inside a single sentence with no reason",
+      "Tone shifts never affect how smooth or appropriate a text feels to readers",
+      "Writers never adjust tone for different audiences or sections"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'checking for faulty comparisons' (such as comparing a person's voice to a chair instead of another voice) important in writing?",
+    "o": [
+      "Comparing unlike things or omitting key comparison terms can make a sentence illogical or unclear—whereas matching comparable items keeps meaning exact",
+      "Comparing a bus ticket to the boiling point of water makes every analytical essay sharper",
+      "Comparisons in English never need parallel or logical match between items compared",
+      "Faulty comparisons only appear inside mathematics textbooks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'effective listening in lectures' be distinguished from simply hearing sound in the room?",
+    "o": [
+      "Hearing is physical sound reception, whereas active listening involves attending to meaning, spotting main points, connecting ideas, and noting key details",
+      "Hearing and active listening mean the exact same thing even when sleeping with earbuds in",
+      "Active listening requires ignoring every word spoken by the lecturer",
+      "Lectures never involve meaning, main points, or connected ideas"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'eliminating double negatives when a positive or single clear negative is intended' helpful in standard English?",
+    "o": [
+      "Double negatives can sound non-standard or muddle intended meaning—whereas clear phrasing states directly what is or is not the case",
+      "Stacking four negatives inside one short clause always makes meaning crystal clear in formal prose",
+      "Negatives never affect clarity or grammatical standard in English sentences",
+      "English has no rules governing negative constructions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of 'supporting evidence' in an expository or argumentative paragraph?",
+    "o": [
+      "It grounds a general statement with concrete examples, facts, reasons, or explanations so the reader sees why the point holds",
+      "It replaces the topic sentence with unrelated gossip from outside the course",
+      "Supporting evidence never clarifies or strengthens a paragraph's main point",
+      "Expository paragraphs only contain one bare word per page"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 're-reading a completed answer against the exact question asked' a smart exam habit?",
+    "o": [
+      "It verifies that you actually answered what was asked, stayed within scope, and caught careless slips before time runs out",
+      "Re-reading an answer before submitting always introduces brand-new grammar mistakes automatically",
+      "Checking your answer against the prompt never helps catch misread questions or omissions",
+      "Exam answers never need to match the question asked"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'strong paragraph unity' help a reader follow a longer piece of writing?",
+    "o": [
+      "Every sentence in the paragraph supports or develops one central focus, keeping the reader's attention anchored without drift",
+      "Adding five unrelated ideas into one paragraph keeps readers on their toes in a helpful way",
+      "Paragraph unity has zero connection to clarity or reader focus",
+      "Paragraphs never have a central focus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'effective summarizing of a multi-paragraph passage'?",
+    "o": [
+      "Capturing the overarching thesis or central point and main supporting pillars concisely in your own words without copying minor trivia or personal opinions",
+      "Copying the first two sentences and the last sentence verbatim while skipping the middle completely",
+      "Writing a five-page essay about your weekend plans when asked to summarize a reading",
+      "Summaries always include personal bias and unrelated tangents"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'practicing clear spoken explanation aloud' valuable even for written-exam communication courses?",
+    "o": [
+      "Explaining a concept out loud in plain, structured language tests whether you truly understand it and helps spot gaps in logic or phrasing",
+      "Speaking concepts aloud erases memory of every definition and example immediately",
+      "Explaining ideas aloud never tests understanding or reveals gaps in reasoning",
+      "Spoken explanation only matters for radio announcers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'accurate apostrophe usage' for showing singular vs. plural possession and contractions?",
+    "o": [
+      "Singular possession typically adds 's (the student's book), plural nouns ending in s usually add only an apostrophe (the students' notes), and apostrophes in contractions like 'don't' or 'it's' mark omitted letters—distinct from possessive 'its'",
+      "Putting an apostrophe in every plural noun whether or not possession or contraction is intended is always correct",
+      "Apostrophes never mark possession or omitted letters in English words",
+      "Possessive 'its' and contraction 'it's' have identical meaning and spelling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'keeping sentences focused and well-proportioned' important when explaining complex ideas in English?",
+    "o": [
+      "Breaking multi-part points into clear, well-paced sentences prevents cognitive overload and helps readers track cause, effect, and evidence step by step",
+      "Writing one endless two-hundred-word sentence with zero punctuation makes complex concepts easiest to grasp",
+      "Sentence length and pacing never affect how easily readers process complex ideas",
+      "Complex ideas can only be written using single-letter abbreviations"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'identifying key terms and definitions in a reading passage' help during exam preparation?",
+    "o": [
+      "Spotlighting core concepts, distinctions, and technical or academic terms gives you anchor points to explain, compare, and apply accurately",
+      "Skipping every key term and definition in a chapter guarantees top exam scores",
+      "Key terms and definitions never appear or matter in study guides or exams",
+      "Reading passages never introduce specialized concepts or distinctions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'maintaining consistency in terminology across a paragraph or essay' helpful for clarity?",
+    "o": [
+      "Using the same clear term for the same concept avoids confusing the reader into thinking you introduced a brand-new idea",
+      "Inventing five different names for the exact same concept inside three sentences always makes arguments clearer",
+      "Consistent terminology never affects reader clarity or comprehension",
+      "Essays never refer back to a concept more than once"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'effective revision' compared to mere surface spell-checking?",
+    "o": [
+      "Revision examines whether ideas are logical, complete, well-organized, and clearly supported—whereas spell-checking only targets isolated word spellings",
+      "Spell-checking automatically fixes flawed logic, missing paragraphs, and off-topic arguments",
+      "There is zero difference between checking structure/meaning and checking a single misspelled word",
+      "Drafts never benefit from checking logic, structure, or completeness"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'active engagement during reading—such as questioning claims and checking examples' improve critical comprehension?",
+    "o": [
+      "Asking how a claim is backed up and whether examples actually fit helps you judge strength, nuance, and limits rather than absorbing text uncritically",
+      "Accepting every claim with zero questioning or thought is the hallmark of critical reading",
+      "Questioning claims and checking examples never improves reading comprehension",
+      "Examples always prove every claim automatically without checking relevance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clear, courteous closing and sign-off' valuable in formal letters, emails, or structured requests?",
+    "o": [
+      "A polite wrap-up, clear next step or thank-you, and proper sign-off leaves a respectful, complete impression",
+      "Ending a formal request mid-thought with a harsh insult and no name leaves the strongest impression",
+      "Closings and sign-offs never affect tone or completeness in formal correspondence",
+      "Formal letters never include a closing or sender sign-off"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'connecting grammar and mechanics to real meaning' make studying GST 111 more practical?",
+    "o": [
+      "Seeing how punctuation, agreement, tense, and phrasing shape exact meaning turns rules into practical tools for clearer writing and speaking",
+      "Grammar and punctuation rules exist solely to trip people up with zero connection to meaning",
+      "Mechanics never change how readers interpret sentences or arguments",
+      "Grammar only applies to programming languages like C++"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'clear structure, accurate grammar, active listening, and careful reading' support success across university courses?",
+    "o": [
+      "Together they help you understand lectures and texts accurately, organize thoughts logically, and communicate ideas clearly across subjects",
+      "Clear communication skills work against academic performance in every university course",
+      "None of these skills relate to university study or coursework",
+      "University courses never require reading, listening, speaking, or writing"
+    ],
+    "a": 0
+  },
+]

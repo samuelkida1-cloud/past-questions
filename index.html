@@ -29,37 +29,34 @@ body{margin:0;font-family:system-ui,sans-serif;color:#16263a;min-height:100vh;ba
 h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font-size:46px;font-weight:800;text-align:center;margin:6px 0}
 
 /* Dashboard Home Styles */
-.dash-hero{background:linear-gradient(135deg,#1a73e8,#7c5cff);color:#fff;border-radius:24px;padding:24px;margin-bottom:20px;box-shadow:0 12px 30px rgba(26,115,232,.3);position:relative;overflow:hidden;}
+.dash-hero{background:linear-gradient(135deg,#1a73e8,#7c5cff);color:#fff;border-radius:24px;padding:20px;margin-bottom:20px;box-shadow:0 12px 30px rgba(26,115,232,.3);position:relative;overflow:hidden;display:flex;align-items:center;gap:15px;}
 .dash-hero::after{content:'';position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:rgba(255,255,255,.1);border-radius:50%;}
-.dash-hero h2{color:#fff;margin:0 0 5px 0;font-size:24px;}
-.dash-hero p{color:#e6ecff;margin:0 0 15px 0;font-size:15px;}
-.streak-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.2);padding:6px 12px;border-radius:12px;font-weight:700;font-size:14px;backdrop-filter:blur(5px);}
+.dash-avatar{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;border:2px solid rgba(255,255,255,.6);overflow:hidden;}
+.dash-avatar img{width:100%;height:100%;object-fit:cover;}
+.dash-text{flex:1;}
+.dash-text h2{color:#fff;margin:0 0 4px 0;font-size:20px;}
+.dash-text p{color:#e6ecff;margin:0 0 8px 0;font-size:13px;line-height:1.3;}
+.streak-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.2);padding:4px 10px;border-radius:10px;font-weight:700;font-size:12px;backdrop-filter:blur(5px);}
+
 .quick-scroll{display:flex;gap:12px;overflow-x:auto;padding-bottom:10px;margin-bottom:10px;scrollbar-width:none;-ms-overflow-style:none;}
 .quick-scroll::-webkit-scrollbar{display:none;}
 .quick-btn{white-space:nowrap;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.8);border:1px solid rgba(26,115,232,.2);box-shadow:0 4px 12px rgba(31,64,120,.05);font:inherit;font-weight:700;font-size:14px;color:#16263a;cursor:pointer;display:flex;align-items:center;gap:8px;}
 .quick-btn.primary{background:#1a73e8;color:#fff;border:none;box-shadow:0 4px 14px rgba(26,115,232,.3);}
 .quick-btn.warn{background:#e65c00;color:#fff;border:none;box-shadow:0 4px 14px rgba(230,92,0,.3);}
 
-/* Beautiful Grid Cards */
+/* Beautiful Grid Cards (Faculties, Depts, Courses) */
 .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.grid-card{background:rgba(255,255,255,.65);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;justify-content:center;border:1px solid rgba(255,255,255,.8);box-shadow:0 4px 16px rgba(31,64,120,.06);cursor:pointer;font:inherit;text-align:left;transition:transform 0.15s;}
+.grid-card{background:rgba(255,255,255,.65);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;justify-content:center;border:1px solid rgba(255,255,255,.8);box-shadow:0 4px 16px rgba(31,64,120,.06);cursor:pointer;font:inherit;text-align:left;transition:transform 0.15s;min-height:100px;}
 .grid-card:active{transform:scale(0.96);}
 .grid-card .emoji{font-size:24px;}
 .grid-card .fac-name{font-weight:700;font-size:14px;color:#16263a;line-height:1.2;}
+.grid-card .course-title-grid{font-weight:600;font-size:13px;color:#16263a;line-height:1.3;margin-top:2px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 
 /* Level Pills */
 .level-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px;}
 .level-pill{background:linear-gradient(135deg, rgba(26,115,232,.1), rgba(124,92,255,.1));border:1px solid rgba(26,115,232,.2);border-radius:16px;padding:20px 10px;text-align:center;font-weight:800;font-size:18px;color:#1a73e8;cursor:pointer;transition:transform 0.15s;}
 .level-pill:active{transform:scale(0.96);}
 .level-pill small{display:block;font-size:12px;font-weight:600;color:#667;margin-top:4px;}
-
-/* Course List Styles */
-.course-card{background:rgba(255,255,255,.7);border-radius:18px;padding:16px;margin-bottom:12px;display:flex;align-items:center;gap:15px;border:1px solid rgba(255,255,255,.9);box-shadow:0 4px 14px rgba(31,64,120,.05);cursor:pointer;transition:transform 0.15s;}
-.course-card:active{transform:scale(0.97);}
-.course-icon{width:44px;height:44px;border-radius:12px;background:rgba(26,115,232,.1);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
-.course-info{flex:1;min-width:0;}
-.course-code{font-weight:800;font-size:15px;color:#1a73e8;}
-.course-title{font-size:14px;color:#16263a;font-weight:500;margin-top:2px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
 /* Modal & Drawer styles */
 #menuBtn{width:42px;height:42px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);color:#1a73e8;font-size:22px;font-weight:bold;cursor:pointer;display:flex;align-items:center;justify-content:center;}
@@ -93,6 +90,12 @@ h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font
 .form-group select{width:100%;padding:14px;border-radius:12px;border:2px solid rgba(26,115,232,.2);background:rgba(255,255,255,.9);font-size:16px;font-family:inherit;color:#16263a;appearance:none;outline:none;}
 .form-group select:focus{border-color:#1a73e8;}
 
+/* Avatar Upload */
+.avatar-upload-wrap{display:flex;flex-direction:column;align-items:center;margin-bottom:20px;}
+.avatar-preview{width:90px;height:90px;border-radius:50%;background:rgba(26,115,232,.1);border:2px dashed rgba(26,115,232,.4);display:flex;align-items:center;justify-content:center;font-size:32px;cursor:pointer;overflow:hidden;position:relative;margin-bottom:10px;}
+.avatar-preview img{width:100%;height:100%;object-fit:cover;}
+.avatar-label{font-size:13px;font-weight:700;color:#1a73e8;cursor:pointer;}
+
 /* Dark Mode */
 body.dark{color:#e8eefc;background:radial-gradient(circle at 18% 0%,rgba(0,112,209,.38) 0,transparent 45%),radial-gradient(circle at 92% 28%,rgba(96,64,220,.30) 0,transparent 42%),radial-gradient(circle at 28% 100%,rgba(0,168,225,.22) 0,transparent 50%),#070b16;background-attachment:fixed;background-size:150% 150%;animation:ambient 26s ease-in-out infinite alternate}
 @keyframes ambient{0%{background-position:0% 0%}100%{background-position:100% 100%}}
@@ -121,13 +124,12 @@ body.dark .cal-d.active{background:#0070d1;color:#fff;border-color:transparent;}
 body.dark .cal-d.today{border-color:#5cc0ff;}
 body.dark .grid-card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);}
 body.dark .grid-card .fac-name{color:#e8eefc;}
+body.dark .grid-card .course-title-grid{color:#e8eefc;}
 body.dark .quick-btn{background:rgba(255,255,255,.1);color:#e8eefc;border-color:rgba(255,255,255,.1);}
 body.dark .quick-btn.primary{background:#0070d1;color:#fff;}
-body.dark .course-card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);}
-body.dark .course-title{color:#e8eefc;}
-body.dark .course-icon{background:rgba(255,255,255,.1);}
 body.dark .level-pill{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);color:#fff;}
 body.dark .level-pill small{color:#9fb0d0;}
+body.dark .avatar-preview{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2);}
 @media (prefers-reduced-motion:reduce){body.dark{animation:none}}
 </style></head>
 <body>
@@ -231,12 +233,20 @@ $("menuBtn").onclick = function() {
   var profile = store("user_profile");
   var ach = store("ach") || [];
   var acts = store("activity_log") || [];
+  var avatar = store("user_avatar");
   var c = $("menuContent"); c.innerHTML = "";
   
   if (profile) {
     c.appendChild(h("h2", null, "👤 My Profile"));
-    var pText = h("p", null, profile.deptName + " • " + profile.level + " Level");
-    pText.style.marginBottom = "10px"; c.appendChild(pText);
+    var pWrap = h("div"); pWrap.style.display="flex"; pWrap.style.alignItems="center"; pWrap.style.gap="15px"; pWrap.style.marginBottom="15px";
+    var pAv = h("div", "dash-avatar"); pAv.style.width="50px"; pAv.style.height="50px"; pAv.style.background="#e8f0fe";
+    if(avatar) { var img=h("img"); img.src=avatar; pAv.appendChild(img); } else { pAv.textContent = "🎓"; }
+    
+    var pText = h("div", null, '<div style="font-weight:700;font-size:16px;">' + profile.deptName + '</div><div style="font-size:13px;color:#667;">' + profile.level + ' Level</div>');
+    pText.innerHTML = '<div style="font-weight:700;font-size:16px;">' + profile.deptName + '</div><div style="font-size:13px;color:#667;">' + profile.level + ' Level</div>';
+    
+    pWrap.appendChild(pAv); pWrap.appendChild(pText); c.appendChild(pWrap);
+    
     var editBtn = h("button", "btn", "Edit Profile");
     editBtn.style.background = "rgba(22,38,58,.1)"; editBtn.style.color = "#16263a"; editBtn.style.boxShadow = "none";
     editBtn.onclick = function() { closeMenu(); setupProfile($("app")); };
@@ -299,25 +309,82 @@ function checkAchievements() {
   if (unlocked) store("ach", ach);
 }
 
+/* --- IMAGE RESIZER (Saves storage space) --- */
+function resizeImage(file, callback) {
+  var reader = new FileReader();
+  reader.onload = function(e) {
+    var img = new Image();
+    img.onload = function() {
+      var canvas = document.createElement("canvas");
+      var MAX = 150;
+      var width = img.width, height = img.height;
+      if (width > height) { if (width > MAX) { height *= MAX / width; width = MAX; } } 
+      else { if (height > MAX) { width *= MAX / height; height = MAX; } }
+      canvas.width = width; canvas.height = height;
+      var ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0, width, height);
+      callback(canvas.toDataURL("image/jpeg", 0.8));
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
 /* --- PROFILE SETUP --- */
 function setupProfile(a) {
   a.innerHTML = "";
   a.appendChild(h("h2", null, "Welcome! 👋"));
-  a.appendChild(h("p", "muted", "Tell us about yourself so we can personalize your Daily 10 Challenge. This stays on your phone."));
+  a.appendChild(h("p", "muted", "Tell us about yourself so we can personalize your experience."));
+
+  // Avatar Upload
+  var avWrap = h("div", "avatar-upload-wrap");
+  var avPrev = h("div", "avatar-preview"); avPrev.id = "avPrev";
+  var avImg = store("user_avatar");
+  if (avImg) { var im = h("img"); im.src = avImg; avPrev.appendChild(im); } else { avPrev.textContent = "📷"; }
+  
+  var fileIn = document.createElement("input"); fileIn.type = "file"; fileIn.accept = "image/*"; fileIn.style.display = "none";
+  fileIn.onchange = function(e) {
+    if (e.target.files && e.target.files[0]) {
+      resizeImage(e.target.files[0], function(base64) {
+        avPrev.innerHTML = ""; var newImg = h("img"); newImg.src = base64; avPrev.appendChild(newImg);
+        store("user_avatar", base64);
+      });
+    }
+  };
+  
+  avPrev.onclick = function() { fileIn.click(); };
+  var avLabel = h("div", "avatar-label", "Upload Photo");
+  avLabel.onclick = function() { fileIn.click(); };
+  
+  avWrap.appendChild(avPrev); avWrap.appendChild(avLabel); avWrap.appendChild(fileIn);
+  a.appendChild(avWrap);
+
   var fGroup = h("div", "form-group"); fGroup.appendChild(h("label", null, "Faculty"));
   var fSel = h("select"); fSel.id = "selFac";
   fSel.innerHTML = '<option value="">-- Select Faculty --</option>';
   DATA.faculties.forEach(function(f, i) { fSel.innerHTML += '<option value="'+i+'">'+f.name+'</option>'; });
   fGroup.appendChild(fSel); a.appendChild(fGroup);
+  
   var dGroup = h("div", "form-group"); dGroup.appendChild(h("label", null, "Department"));
   var dSel = h("select"); dSel.id = "selDept"; dSel.disabled = true;
   dSel.innerHTML = '<option value="">-- Select Faculty First --</option>';
   dGroup.appendChild(dSel); a.appendChild(dGroup);
+  
   var lGroup = h("div", "form-group"); lGroup.appendChild(h("label", null, "Level"));
   var lSel = h("select"); lSel.id = "selLvl"; lSel.disabled = true;
   lSel.innerHTML = '<option value="">-- Select Department First --</option>';
   lGroup.appendChild(lSel); a.appendChild(lGroup);
+  
   var saveBtn = h("button", "btn", "Save Profile"); saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
+  
+  // Pre-fill existing profile if they clicked "Edit"
+  var ep = store("user_profile");
+  if (ep) {
+    fSel.value = ep.facIdx; fSel.onchange();
+    dSel.value = ep.deptIdx; dSel.onchange();
+    lSel.value = ep.level; lSel.onchange();
+  }
+
   saveBtn.onclick = function() {
     var fIdx = fSel.value, dIdx = dSel.value, lvl = lSel.value;
     if(fIdx===""||dIdx===""||lvl==="") return;
@@ -325,6 +392,7 @@ function setupProfile(a) {
     store("user_profile", p); stack = [{view: home, title: "Past Questions"}]; draw();
   };
   a.appendChild(saveBtn);
+  
   fSel.onchange = function() {
     dSel.innerHTML = '<option value="">-- Select Department --</option>';
     lSel.innerHTML = '<option value="">-- Select Department First --</option>';
@@ -374,9 +442,20 @@ function home(a){
  var todayStr = new Date().toDateString(); var dailyDone = store("daily_10_date") === todayStr;
  if (!dailyDone) { setTimeout(showDailyPopup, 500); }
  var streakCount = updateStreak();
+ var avatar = store("user_avatar");
  
  var hero = h("div", "dash-hero");
- hero.innerHTML = '<h2>Welcome back! 👋</h2>' + '<p>' + profile.deptName + ' • ' + profile.level + ' Level</p>' + '<div class="streak-pill">🔥 ' + streakCount + ' Day Streak</div>';
+ 
+ var av = h("div", "dash-avatar");
+ if(avatar) { var img = h("img"); img.src = avatar; av.appendChild(img); }
+ else { av.textContent = "🎓"; }
+ 
+ var txt = h("div", "dash-text");
+ txt.innerHTML = '<h2>Welcome back! 👋</h2>' +
+                 '<p>' + profile.deptName + ' • ' + profile.level + ' Level</p>' +
+                 '<div class="streak-pill">🔥 ' + streakCount + ' Day Streak</div>';
+ 
+ hero.appendChild(av); hero.appendChild(txt);
  a.appendChild(hero);
 
  var qs = h("div", "quick-scroll");
@@ -457,16 +536,20 @@ function dept(a,d,f){
  a.appendChild(grid);
 }
 
-/* --- BEAUTIFUL COURSE LIST SCREEN --- */
+/* --- BEAUTIFUL COURSE LIST (GRID) --- */
 function list(a,cs){
  if(!cs.length){ a.appendChild(h("p","muted","Courses for this level are coming soon.")); return; }
+ 
+ var grid = h("div", "grid-2");
  cs.forEach(function(c){
-   var b = h("div", "course-card");
-   b.innerHTML = '<div class="course-icon">' + getCourseEmoji(c.title) + '</div>' +
-                 '<div class="course-info"><div class="course-code">' + c.code + '</div><div class="course-title">' + c.title + '</div></div>';
+   var b = h("button", "grid-card");
+   b.innerHTML = '<div class="emoji">' + getCourseEmoji(c.title) + '</div>' +
+                 '<div class="fac-name" style="font-size:13px;color:#1a73e8;">' + c.code + '</div>' +
+                 '<div class="course-title-grid">' + c.title + '</div>';
    b.onclick = function(){ go(function(x){coursePage(x,c);}, c.code); };
-   a.appendChild(b);
+   grid.appendChild(b);
  });
+ a.appendChild(grid);
 }
 
 /* --- COURSE PAGE --- */

@@ -26,24 +26,25 @@ body{margin:0;font-family:system-ui,sans-serif;color:#16263a;min-height:100vh;ba
 .opt{display:block;width:100%;box-sizing:border-box;text-align:left;margin:8px 0;padding:14px;border-radius:16px;border:2px solid rgba(26,115,232,.18);background:rgba(255,255,255,.8);font:inherit;font-size:16px;color:#16263a;cursor:pointer}
 .opt.sel{border-color:#1a73e8;background:#e8f0fe}.opt.ok{border-color:#2e9e5b;background:#e3f6ea}.opt.no{border-color:#d93025;background:#fdeaea}
 .bar{height:8px;border-radius:5px;background:rgba(26,115,232,.15);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#1a73e8,#5aa2ff)}
-h2{margin:8px 0}.muted{color:#667;font-size:14px}.big{font-size:46px;font-weight:800;text-align:center;margin:6px 0}
+h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font-size:46px;font-weight:800;text-align:center;margin:6px 0}
 
-/* Icons & Badges */
-.streak-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(255,140,0,.15);color:#e65c00;padding:6px 12px;border-radius:12px;font-weight:700;font-size:15px;margin-bottom:10px}
-.ach-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(26,115,232,.1);color:#1a73e8;padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin:4px 4px 0 0}
-.conf-row{display:flex;gap:8px;margin-top:12px;justify-content:center}
-.conf-btn{flex:1;padding:10px;border:2px solid transparent;border-radius:12px;font-weight:700;font-size:14px;cursor:pointer;background:rgba(255,255,255,.8);color:#16263a;transition:0.2s}
-.conf-btn.sure{border-color:#2e9e5b;color:#2e9e5b}
-.conf-btn.guess{border-color:#e65c00;color:#e65c00}
-.conf-btn:active{transform:scale(0.96)}
+/* Dashboard Home Styles */
+.dash-hero{background:linear-gradient(135deg,#1a73e8,#7c5cff);color:#fff;border-radius:24px;padding:24px;margin-bottom:20px;box-shadow:0 12px 30px rgba(26,115,232,.3);position:relative;overflow:hidden;}
+.dash-hero::after{content:'';position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:rgba(255,255,255,.1);border-radius:50%;}
+.dash-hero h2{color:#fff;margin:0 0 5px 0;font-size:24px;}
+.dash-hero p{color:#e6ecff;margin:0 0 15px 0;font-size:15px;}
+.streak-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.2);padding:6px 12px;border-radius:12px;font-weight:700;font-size:14px;backdrop-filter:blur(5px);}
+.quick-scroll{display:flex;gap:12px;overflow-x:auto;padding-bottom:10px;margin-bottom:10px;scrollbar-width:none;-ms-overflow-style:none;}
+.quick-scroll::-webkit-scrollbar{display:none;}
+.quick-btn{white-space:nowrap;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.8);border:1px solid rgba(26,115,232,.2);box-shadow:0 4px 12px rgba(31,64,120,.05);font:inherit;font-weight:700;font-size:14px;color:#16263a;cursor:pointer;display:flex;align-items:center;gap:8px;}
+.quick-btn.primary{background:#1a73e8;color:#fff;border:none;box-shadow:0 4px 14px rgba(26,115,232,.3);}
+.quick-btn.warn{background:#e65c00;color:#fff;border:none;box-shadow:0 4px 14px rgba(230,92,0,.3);}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.grid-card{background:rgba(255,255,255,.65);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;justify-content:center;border:1px solid rgba(255,255,255,.8);box-shadow:0 4px 16px rgba(31,64,120,.06);cursor:pointer;font:inherit;text-align:left;}
+.grid-card .emoji{font-size:24px;}
+.grid-card .fac-name{font-weight:700;font-size:14px;color:#16263a;line-height:1.2;}
 
-/* Profile Setup */
-.form-group{margin-bottom:15px;text-align:left;}
-.form-group label{display:block;font-size:14px;font-weight:700;margin-bottom:5px;color:#16263a;}
-.form-group select{width:100%;padding:14px;border-radius:12px;border:2px solid rgba(26,115,232,.2);background:rgba(255,255,255,.9);font-size:16px;font-family:inherit;color:#16263a;appearance:none;outline:none;}
-.form-group select:focus{border-color:#1a73e8;}
-
-/* Menu & Modals */
+/* Modal & Drawer styles */
 #menuBtn{width:42px;height:42px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);color:#1a73e8;font-size:22px;font-weight:bold;cursor:pointer;display:flex;align-items:center;justify-content:center;}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);z-index:50;opacity:0;pointer-events:none;transition:opacity .3s;}
 .overlay.show{opacity:1;pointer-events:auto;}
@@ -55,11 +56,25 @@ h2{margin:8px 0}.muted{color:#667;font-size:14px}.big{font-size:46px;font-weight
 .modal-btns{display:flex;gap:10px;}
 .modal-btns .btn{margin:0;}
 
-/* Calendar */
+/* Calendar & Badges */
+.ach-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(26,115,232,.1);color:#1a73e8;padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin:4px 4px 0 0}
 .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:15px;}
 .cal-d{aspect-ratio:1;background:rgba(26,115,232,.1);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#667;}
 .cal-d.active{background:#1a73e8;color:#fff;box-shadow:0 2px 6px rgba(26,115,232,.4);}
 .cal-d.today{border:2px solid #1a73e8;}
+
+/* Confidence Review */
+.conf-row{display:flex;gap:8px;margin-top:12px;justify-content:center}
+.conf-btn{flex:1;padding:10px;border:2px solid transparent;border-radius:12px;font-weight:700;font-size:14px;cursor:pointer;background:rgba(255,255,255,.8);color:#16263a;transition:0.2s}
+.conf-btn.sure{border-color:#2e9e5b;color:#2e9e5b}
+.conf-btn.guess{border-color:#e65c00;color:#e65c00}
+.conf-btn:active{transform:scale(0.96)}
+
+/* Profile Setup */
+.form-group{margin-bottom:15px;text-align:left;}
+.form-group label{display:block;font-size:14px;font-weight:700;margin-bottom:5px;color:#16263a;}
+.form-group select{width:100%;padding:14px;border-radius:12px;border:2px solid rgba(26,115,232,.2);background:rgba(255,255,255,.9);font-size:16px;font-family:inherit;color:#16263a;appearance:none;outline:none;}
+.form-group select:focus{border-color:#1a73e8;}
 
 /* Dark Mode */
 body.dark{color:#e8eefc;background:radial-gradient(circle at 18% 0%,rgba(0,112,209,.38) 0,transparent 45%),radial-gradient(circle at 92% 28%,rgba(96,64,220,.30) 0,transparent 42%),radial-gradient(circle at 28% 100%,rgba(0,168,225,.22) 0,transparent 50%),#070b16;background-attachment:fixed;background-size:150% 150%;animation:ambient 26s ease-in-out infinite alternate}
@@ -80,7 +95,6 @@ body.dark .opt.sel{border-color:#fff;background:rgba(0,112,209,.38)}
 body.dark .bar{background:rgba(255,255,255,.12)}
 body.dark .bar i{background:linear-gradient(90deg,#0070d1,#5cc0ff)}
 body.dark .conf-btn{background:rgba(255,255,255,.1);color:#fff}
-body.dark .streak-badge{background:rgba(255,140,0,.2);color:#ff9f43}
 body.dark .ach-badge{background:rgba(0,112,209,.2);color:#5cc0ff}
 body.dark .form-group label{color:#e8eefc;}
 body.dark .form-group select{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff;}
@@ -90,6 +104,10 @@ body.dark .modal p{color:#9fb0d0;}
 body.dark .cal-d{background:rgba(255,255,255,.05);color:#667;}
 body.dark .cal-d.active{background:#0070d1;color:#fff;border-color:transparent;}
 body.dark .cal-d.today{border-color:#5cc0ff;}
+body.dark .grid-card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);}
+body.dark .grid-card .fac-name{color:#e8eefc;}
+body.dark .quick-btn{background:rgba(255,255,255,.1);color:#e8eefc;border-color:rgba(255,255,255,.1);}
+body.dark .quick-btn.primary{background:#0070d1;color:#fff;}
 @media (prefers-reduced-motion:reduce){body.dark{animation:none}}
 </style></head>
 <body>
@@ -146,7 +164,6 @@ $("menuBtn").onclick = function() {
   var c = $("menuContent");
   c.innerHTML = "";
   
-  // Profile Section
   if (profile) {
     c.appendChild(h("h2", null, "👤 My Profile"));
     var pText = h("p", null, profile.deptName + " • " + profile.level + " Level");
@@ -158,23 +175,19 @@ $("menuBtn").onclick = function() {
     c.appendChild(editBtn);
   }
 
-  // Calendar Section
   c.appendChild(h("h2", null, "📅 Study Activity"));
   var calWrap = h("div", "cal-grid");
-  // Get last 28 days
   for (var i=27; i>=0; i--) {
     var d = new Date(Date.now() - i * 86400000);
     var dStr = d.toDateString();
     var isActive = acts.indexOf(dStr) !== -1;
     var isToday = dStr === new Date().toDateString();
-    
     var box = h("div", "cal-d" + (isActive?" active":"") + (isToday?" today":""));
     box.textContent = d.getDate();
     calWrap.appendChild(box);
   }
   c.appendChild(calWrap);
   
-  // Achievements Section
   c.appendChild(h("h2", null, "🏆 Achievements"));
   if (ach.length === 0) {
     c.appendChild(h("p", null, "No badges yet. Keep practising!"));
@@ -216,12 +229,9 @@ $("dailyStartBtn").onclick = function() {
 /* --- PROGRESS & STREAK LOGIC --- */
 function updateStreak() {
   var today = new Date().toDateString();
-  
-  // Log activity for calendar
   var acts = store("activity_log") || [];
   if (acts.indexOf(today) === -1) {
     acts.push(today);
-    // Keep only last 60 days to save space
     if (acts.length > 60) acts = acts.slice(acts.length - 60);
     store("activity_log", acts);
   }
@@ -242,12 +252,10 @@ function updateStreak() {
 function checkAchievements() {
   var ach = store("ach") || [];
   var unlocked = false;
-  
   if (store("total_quizzes") >= 1 && ach.indexOf("first") === -1) { ach.push("first"); unlocked = true; }
   var s = store("streak");
   if (s && s.count >= 3 && ach.indexOf("streak3") === -1) { ach.push("streak3"); unlocked = true; }
   if (store("perfect_score") && ach.indexOf("perfect") === -1) { ach.push("perfect"); unlocked = true; }
-  
   if (unlocked) store("ach", ach);
 }
 
@@ -274,16 +282,14 @@ function setupProfile(a) {
   lGroup.appendChild(lSel); a.appendChild(lGroup);
 
   var saveBtn = h("button", "btn", "Save Profile");
-  saveBtn.disabled = true;
-  saveBtn.style.opacity = "0.5";
+  saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
   saveBtn.onclick = function() {
     var fIdx = fSel.value, dIdx = dSel.value, lvl = lSel.value;
     if(fIdx===""||dIdx===""||lvl==="") return;
     var p = { 
       facName: DATA.faculties[fIdx].name, 
       deptName: DATA.faculties[fIdx].departments[dIdx].name, 
-      level: lvl,
-      facIdx: fIdx, deptIdx: dIdx
+      level: lvl, facIdx: fIdx, deptIdx: dIdx
     };
     store("user_profile", p);
     stack = [{view: home, title: "Past Questions"}];
@@ -309,10 +315,7 @@ function setupProfile(a) {
     var fac = DATA.faculties[fSel.value];
     var dept = fac.departments[dSel.value];
     var levels = dept.levels;
-    if (!levels) {
-      levels = [];
-      for(var i=1; i<=(fac.levelCount||4); i++) levels.push({level: i*100});
-    }
+    if (!levels) { levels = []; for(var i=1; i<=(fac.levelCount||4); i++) levels.push({level: i*100}); }
     levels.forEach(function(l) { lSel.innerHTML += '<option value="'+l.level+'">'+l.level+' Level</option>'; });
   };
 
@@ -322,31 +325,99 @@ function setupProfile(a) {
   };
 }
 
-/* --- HOME SCREEN --- */
+/* --- DASHBOARD HOME SCREEN --- */
+function getFacEmoji(name) {
+  if(name.includes("Arts")) return "🎭";
+  if(name.includes("Agricultural")) return "🌾";
+  if(name.includes("Communications")) return "🎥";
+  if(name.includes("Education")) return "🏫";
+  if(name.includes("Engineering")) return "⚙️";
+  if(name.includes("Environmental")) return "🏗️";
+  if(name.includes("Law")) return "⚖️";
+  if(name.includes("Life Sciences")) return "🧬";
+  if(name.includes("Management")) return "💼";
+  if(name.includes("Pharmacy")) return "💊";
+  if(name.includes("Physical Sciences")) return "🧪";
+  if(name.includes("Social Sciences")) return "🌍";
+  if(name.includes("Veterinary")) return "🐾";
+  if(name.includes("Medical")) return "🩺";
+  return "🏛️";
+}
+
 function home(a){
  var profile = store("user_profile");
  if (!profile) { setupProfile(a); return; }
 
- // Show Daily 10 popup once per day
  var todayStr = new Date().toDateString();
  var dailyDone = store("daily_10_date") === todayStr;
- if (!dailyDone) {
-   setTimeout(showDailyPopup, 500);
- }
+ if (!dailyDone) { setTimeout(showDailyPopup, 500); }
 
  var streakCount = updateStreak();
- if (streakCount > 0) {
-   var sb = h("div", "streak-badge");
-   sb.innerHTML = "🔥 " + streakCount + " Day Streak";
-   a.appendChild(sb);
- }
-
- a.appendChild(h("p","muted","Pick where you want to practise. No sign-up needed."));
-
- card(a,"General Studies (GST & ENT)",DATA.gst.courses.length+" courses for every student",function(){go(function(x){list(x,DATA.gst.courses);},"GST & ENT");});
  
- DATA.faculties.forEach(function(f){var n=f.departments.length;
-  card(a,f.name,n?n+" department"+(n>1?"s":""):"Coming soon",function(){go(function(x){faculty(x,f);},f.name);});});
+ // 1. Hero Profile Card
+ var hero = h("div", "dash-hero");
+ hero.innerHTML = '<h2>Welcome back! 👋</h2>' +
+                  '<p>' + profile.deptName + ' • ' + profile.level + ' Level</p>' +
+                  '<div class="streak-pill">🔥 ' + streakCount + ' Day Streak</div>';
+ a.appendChild(hero);
+
+ // 2. Quick Actions (Horizontal Scroll)
+ var qs = h("div", "quick-scroll");
+ var bDaily = h("button", "quick-btn" + (dailyDone?"":" primary"), "🔥 Daily 10");
+ bDaily.onclick = function() { if(dailyDone) alert("Completed for today!"); else showDailyPopup(); };
+ qs.appendChild(bDaily);
+
+ var bGst = h("button", "quick-btn", "📚 GST Courses");
+ bGst.onclick = function() { go(function(x){list(x, DATA.gst.courses);}, "GST & ENT"); };
+ qs.appendChild(bGst);
+
+ // Check if user has any weak spots across all courses
+ var globalWeak = 0;
+ DATA.gst.courses.forEach(function(c){ globalWeak += (store("weak_"+key(c.code))||[]).length; });
+ DATA.faculties.forEach(function(f){
+   if(f.common) f.common.courses.forEach(function(c){ globalWeak += (store("weak_"+key(c.code))||[]).length; });
+   f.departments.forEach(function(d){
+     if(d.levels) d.levels.forEach(function(l){
+       l.courses.forEach(function(c){ globalWeak += (store("weak_"+key(c.code))||[]).length; });
+     });
+   });
+ });
+ if (globalWeak > 0) {
+   var bWeak = h("button", "quick-btn warn", "🎯 Weak Spots");
+   bWeak.onclick = function() {
+     var msg = "You have " + globalWeak + " questions to review across your courses. Go to a specific course to review them!";
+     alert(msg);
+   };
+   qs.appendChild(bWeak);
+ }
+ a.appendChild(qs);
+
+ // 3. My Faculty (Direct Link)
+ a.appendChild(h("h2", null, "My Department"));
+ var f = DATA.faculties[profile.facIdx];
+ var d = f.departments[profile.deptIdx];
+ var lObj = null;
+ if(d.levels) lObj = d.levels.find(function(x){return x.level == profile.level;});
+ 
+ card(a, d.name + " (" + profile.level + "L)", "Go straight to your courses", function() {
+   if (lObj && lObj.courses.length > 0) {
+     go(function(x){list(x, lObj.courses);}, d.name + " " + profile.level + "L");
+   } else {
+     go(function(x){dept(x,d,f);}, d.name); // Fallback to the level list
+   }
+ }, "hero");
+
+ // 4. Browse All Faculties (Grid)
+ a.appendChild(h("h2", null, "Browse Faculties"));
+ var grid = h("div", "grid-2");
+ DATA.faculties.forEach(function(fac){
+   var b = h("button", "grid-card");
+   b.innerHTML = '<div class="emoji">' + getFacEmoji(fac.name) + '</div>' +
+                 '<div class="fac-name">' + fac.name.replace("Faculty of ","") + '</div>';
+   b.onclick = function() { go(function(x){faculty(x,fac);}, fac.name); };
+   grid.appendChild(b);
+ });
+ a.appendChild(grid);
 }
 
 function faculty(a,f){
@@ -431,17 +502,10 @@ async function startDaily10(profile) {
   
   if (dept && dept.levels) {
     var lvlObj = dept.levels.find(function(l){ return l.level == profile.level; });
-    if (lvlObj && lvlObj.courses) {
-      myCourses = lvlObj.courses;
-    }
+    if (lvlObj && lvlObj.courses) { myCourses = lvlObj.courses; }
   }
-  
-  if (myCourses.length === 0 && fac.common && fac.common.courses) {
-    myCourses = fac.common.courses;
-  }
-  if (myCourses.length === 0) {
-    myCourses = DATA.gst.courses;
-  }
+  if (myCourses.length === 0 && fac.common && fac.common.courses) { myCourses = fac.common.courses; }
+  if (myCourses.length === 0) { myCourses = DATA.gst.courses; }
 
   var allQs = [];
   var selectedCourses = shuffle(myCourses).slice(0, 5);
@@ -481,9 +545,7 @@ function quiz(c, mode, qs){
  
  function done(){
    stopTimer();
-   if(mode === "daily") {
-     store("daily_10_date", new Date().toDateString());
-   }
+   if(mode === "daily") { store("daily_10_date", new Date().toDateString()); }
    result(c, mode, qs, ans, conf);
  }
  
@@ -520,13 +582,10 @@ function quiz(c, mode, qs){
         
         var cRow = h("div","conf-row");
         cRow.innerHTML = '<div style="width:100%;text-align:center;font-size:13px;color:#667;margin-bottom:5px;">Did you know this?</div>';
-        
         var bSure = h("button","conf-btn sure","Confident");
         var bGuess = h("button","conf-btn guess","I Guessed");
-        
         bSure.onclick = function() { conf[i] = "sure"; cRow.innerHTML = "<span style='color:#2e9e5b;font-weight:700;'>Marked as Confident</span>"; };
         bGuess.onclick = function() { conf[i] = "guess"; cRow.innerHTML = "<span style='color:#e65c00;font-weight:700;'>Added to Weak Spots</span>"; };
-        
         cRow.appendChild(bSure); cRow.appendChild(bGuess);
         a.appendChild(cRow);
       }
@@ -559,43 +618,33 @@ function quiz(c, mode, qs){
 /* --- RESULTS & SAVING LOGIC --- */
 function result(c, mode, qs, ans, conf){
  var a=$("app");a.innerHTML="";var s=0;
- 
  store("total_quizzes", (store("total_quizzes")||0) + 1);
-
  qs.forEach(function(q,i){ if(ans[i]!=null && q.o[ans[i]].ok) s++; });
  var p=Math.round(s/qs.length*100);
  
  if (p === 100) store("perfect_score", true);
- 
  if (mode !== "daily") {
    var k="best_"+key(c.code)+"_"+mode, b=store(k);
    if(b==null||p>b) store(k,p);
  }
- 
  if (mode !== "exam") {
    var wsKey = "weak_" + key(c.code);
    var ws = store(wsKey) || [];
    qs.forEach(function(q,i){
      var isCorrect = ans[i]!=null && q.o[ans[i]].ok;
      var wasGuessed = conf[i] === "guess";
-     
-     if (isCorrect && !wasGuessed) {
-       ws = ws.filter(function(idx){ return idx !== q.idx; });
-     } else {
-       if (ws.indexOf(q.idx) === -1) ws.push(q.idx);
-     }
+     if (isCorrect && !wasGuessed) { ws = ws.filter(function(idx){ return idx !== q.idx; }); }
+     else { if (ws.indexOf(q.idx) === -1) ws.push(q.idx); }
    });
    store(wsKey, ws);
  }
  
  checkAchievements();
- 
  a.appendChild(h("div","big",s+" / "+qs.length));
  a.appendChild(h("p","muted",p+"% - "+(p>=70?"Great work!":p>=50?"Good effort. Keep practising.":"Keep practising, you will improve.")));
  
- if (mode === "daily") {
-   a.appendChild(h("p","muted","Come back tomorrow to keep your streak going!"));
- } else {
+ if (mode === "daily") { a.appendChild(h("p","muted","Come back tomorrow to keep your streak going!")); }
+ else {
    var again=h("button","btn","Try again");again.onclick=function(){ if(mode==="weak") coursePage(a,c); else start(c,mode); };a.appendChild(again);
  }
  
@@ -614,11 +663,8 @@ function result(c, mode, qs, ans, conf){
 /* --- INIT --- */
 fetch("data/courses.json").then(function(r){return r.json();}).then(function(d){
   DATA=d;
-  if (store("user_profile")) {
-    stack=[{view:home,title:"Past Questions"}];
-  } else {
-    stack=[{view:setupProfile,title:"Welcome"}];
-  }
+  if (store("user_profile")) { stack=[{view:home,title:"Past Questions"}]; }
+  else { stack=[{view:setupProfile,title:"Welcome"}]; }
   draw();
 })
 .catch(function(){$("app").textContent="Could not load. Check your internet and reload.";});
@@ -652,9 +698,7 @@ fetch("data/courses.json").then(function(r){return r.json();}).then(function(d){
 <script>
 (function(){
  var st=document.createElement("style");
- st.textContent=`
-#mode{width:42px;height:42px;padding:0;margin:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);font-size:20px;cursor:pointer}
-`;
+ st.textContent=`#mode{width:42px;height:42px;padding:0;margin:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);font-size:20px;cursor:pointer}`;
  document.head.appendChild(st);
  var b=document.createElement("button");b.id="mode";b.setAttribute("aria-label","Switch between dark and light mode");
  $("top").insertBefore(b,$("timer"));
@@ -676,11 +720,8 @@ fetch("data/courses.json").then(function(r){return r.json();}).then(function(d){
 <script>
 (function(){
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function(){
-      navigator.serviceWorker.register('sw.js').catch(function(){});
-    });
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
   }
-
   var css = document.createElement('style');
   css.textContent = `
 #installCard{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:430px;margin:0 auto;box-sizing:border-box;display:flex;gap:12px;align-items:flex-start;padding:14px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));border-radius:22px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.85);box-shadow:0 12px 40px rgba(31,64,120,.22);transform:translateY(150%);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .25s}
@@ -701,83 +742,37 @@ body.dark #installCard .x{color:#9fb0d0}
 @media (prefers-reduced-motion:reduce){#installCard{transition:none}}
 `;
   document.head.appendChild(css);
-
-  var KEY = 'install_dismissed_at';
-  var SNOOZE_DAYS = 30;
-  var deferred = null;
-  var mode = null;
-  var card = null;
-
+  var KEY = 'install_dismissed_at'; var SNOOZE_DAYS = 30; var deferred = null; var mode = null; var card = null;
   function el(t, c){ var e = document.createElement(t); if (c) e.className = c; return e; }
   function standalone(){ return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true; }
   function snoozed(){ try { var t = localStorage.getItem(KEY); return !!t && (Date.now() - +t) < SNOOZE_DAYS * 864e5; } catch (e) { return false; } }
   function snooze(){ try { localStorage.setItem(KEY, Date.now()); } catch (e) {} }
-
   function build(){
     if (card) return card;
-    card = el('div');
-    card.id = 'installCard';
-    card.innerHTML =
-      '<img src="icons/icon.svg" alt="">' +
-      '<div class="txt">' +
-        '<p class="ttl">Install Past Questions</p>' +
-        '<p class="sub">Add it to your home screen for one-tap, full-screen access.</p>' +
-        '<div class="row">' +
-          '<button class="ib" id="instYes">Install</button>' +
-          '<button class="ib sk" id="instNo">Not now</button>' +
-        '</div>' +
-      '</div>' +
-      '<button class="x" id="instX" aria-label="Close">&#215;</button>';
-
+    card = el('div'); card.id = 'installCard';
+    card.innerHTML = '<img src="icons/icon.svg" alt=""><div class="txt"><p class="ttl">Install Past Questions</p><p class="sub">Add it to your home screen for one-tap, full-screen access.</p><div class="row"><button class="ib" id="instYes">Install</button><button class="ib sk" id="instNo">Not now</button></div></div><button class="x" id="instX" aria-label="Close">&#215;</button>';
     card.querySelector('#instNo').onclick = function(){ hide(); snooze(); };
     card.querySelector('#instX').onclick  = function(){ hide(); snooze(); };
-
     card.querySelector('#instYes').onclick = function(){
       if (mode === 'ios') { hide(); snooze(); return; }
       if (!deferred) return;
-      hide();
-      var p = deferred;
-      deferred = null;
-      p.prompt();
-      p.userChoice.then(function(choice){
-        if (!choice || choice.outcome !== 'accepted') snooze();
-      }).catch(function(){ snooze(); });
+      hide(); var p = deferred; deferred = null; p.prompt();
+      p.userChoice.then(function(choice){ if (!choice || choice.outcome !== 'accepted') snooze(); }).catch(function(){ snooze(); });
     };
     return card;
   }
-
   function show(m){
     if (standalone() || snoozed()) return;
-    mode = m;
-    build();
-    if (m === 'ios') {
-      card.querySelector('.sub').innerHTML = 'Tap the <b>Share</b> button at the bottom of Safari, then choose <b>Add to Home Screen</b>.';
-      card.querySelector('#instYes').textContent = 'Got it';
-    }
+    mode = m; build();
+    if (m === 'ios') { card.querySelector('.sub').innerHTML = 'Tap the <b>Share</b> button at the bottom of Safari, then choose <b>Add to Home Screen</b>.'; card.querySelector('#instYes').textContent = 'Got it'; }
     if (!card.parentNode) document.body.appendChild(card);
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ card.classList.add('show'); }); });
   }
-
   function hide(){ if (card) card.classList.remove('show'); }
-
-  window.addEventListener('beforeinstallprompt', function(e){
-    e.preventDefault();
-    deferred = e;
-    show('install');
-  });
-
-  window.addEventListener('appinstalled', function(){
-    hide();
-    deferred = null;
-    try { localStorage.removeItem(KEY); } catch (e) {}
-  });
-
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; show('install'); });
+  window.addEventListener('appinstalled', function(){ hide(); deferred = null; try { localStorage.removeItem(KEY); } catch (e) {} });
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  if (isIOS) {
-    window.addEventListener('load', function(){
-      setTimeout(function(){ show('ios'); }, 1200);
-    });
-  }
+  if (isIOS) { window.addEventListener('load', function(){ setTimeout(function(){ show('ios'); }, 1200); }); }
 })();
 </script>
 </body></html>

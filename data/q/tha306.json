@@ -1,0 +1,473 @@
+
+[
+  {
+    "q": "What is theatre entrepreneurship?",
+    "o": ["The study of ancient dramatic literature", "The application of entrepreneurial principles to theatre and performing arts", "The study of acting techniques", "The analysis of theatrical costumes"],
+    "a": 1
+  },
+  {
+    "q": "Who is an entrepreneur in the theatre industry?",
+    "o": ["A person who only watches performances", "A person who studies dramatic literature", "A person who identifies opportunities and establishes theatre-related ventures", "A person who attends rehearsals"],
+    "a": 2
+  },
+  {
+    "q": "Which of the following best describes theatre as a business enterprise?",
+    "o": ["A collaborative activity that creates artistic and economic value", "An activity without financial objectives", "A purely recreational activity", "An activity restricted to government institutions"],
+    "a": 0
+  },
+  {
+    "q": "What is the primary objective of theatre entrepreneurship?",
+    "o": ["To eliminate competition", "To discourage creativity", "To prevent private investment", "To create sustainable theatre businesses and employment"],
+    "a": 3
+  },
+  {
+    "q": "Which of the following is an example of a theatre enterprise?",
+    "o": ["A public examination centre", "A privately owned theatre production company", "A hospital laboratory", "A government census office"],
+    "a": 1
+  },
+  {
+    "q": "Which quality is most important for a successful theatre entrepreneur?",
+    "o": ["Resistance to innovation", "Dependence on others", "Creativity and willingness to take calculated risks", "Avoidance of responsibility"],
+    "a": 2
+  },
+  {
+    "q": "What does entrepreneurial opportunity identification involve?",
+    "o": ["Recognising unmet needs that can become viable businesses", "Avoiding market research", "Copying every existing business", "Rejecting customer feedback"],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a major characteristic of entrepreneurship?",
+    "o": ["Financial irresponsibility", "Resistance to change", "Avoidance of planning", "Innovation and calculated risk-taking"],
+    "a": 3
+  },
+  {
+    "q": "What is innovation in theatre entrepreneurship?",
+    "o": ["Repeating outdated practices", "Introducing new ideas, methods or products into theatre business", "Avoiding technological development", "Reducing audience participation"],
+    "a": 1
+  },
+  {
+    "q": "Which economist is strongly associated with the concept of creative destruction in entrepreneurship?",
+    "o": ["Adam Smith", "David Ricardo", "Joseph Schumpeter", "John Maynard Keynes"],
+    "a": 2
+  },
+  {
+    "q": "According to Joseph Schumpeter, the entrepreneur is primarily an agent of:",
+    "o": ["Innovation", "Political administration", "Cultural preservation alone", "Economic stagnation"],
+    "a": 0
+  },
+  {
+    "q": "What is meant by calculated risk-taking?",
+    "o": ["Investing without considering consequences", "Avoiding every business decision", "Depending entirely on luck", "Assessing possible losses and benefits before making decisions"],
+    "a": 3
+  },
+  {
+    "q": "Which of these is a small-scale theatre venture?",
+    "o": ["An international television network", "A community-based drama production company", "A national broadcasting corporation", "A multinational entertainment conglomerate"],
+    "a": 1
+  },
+  {
+    "q": "A large-scale theatre enterprise is usually characterised by:",
+    "o": ["No organisational structure", "One unpaid performer", "Substantial operations, resources and organisational capacity", "Absence of financial planning"],
+    "a": 2
+  },
+  {
+    "q": "What is a theatre repertory?",
+    "o": ["A collection of plays maintained for repeated or scheduled performance", "A list of theatre employees only", "A financial statement", "A collection of advertising posters"],
+    "a": 0
+  },
+  {
+    "q": "What is the major entrepreneurial advantage of a theatre repertory?",
+    "o": ["It eliminates production expenses", "It prevents audience development", "It makes all performances free", "It allows productions to be scheduled and marketed repeatedly"],
+    "a": 3
+  },
+  {
+    "q": "What is a season of plays?",
+    "o": ["A period devoted exclusively to rehearsals", "A planned period during which selected productions are presented", "A period when theatres must remain closed", "A period devoted to costume storage"],
+    "a": 1
+  },
+  {
+    "q": "Why should a theatre entrepreneur prepare a performance calendar?",
+    "o": ["To eliminate production planning", "To prevent ticket sales", "To organise performances around profitable and suitable periods", "To avoid audience research"],
+    "a": 2
+  },
+  {
+    "q": "Which factor should influence the scheduling of theatre performances?",
+    "o": ["Audience availability and seasonal demand", "The personal preference of one actor alone", "The colour of the theatre building", "The number of unused costumes"],
+    "a": 0
+  },
+  {
+    "q": "What does market research help a theatre entrepreneur determine?",
+    "o": ["The private lives of performers", "The historical age of every theatre", "The number of chairs in unrelated buildings", "Audience preferences, demand and competitors"],
+    "a": 3
+  },
+  {
+    "q": "Who is the target audience of a theatre production?",
+    "o": ["Only the production crew", "The specific group of people the production intends to attract", "Only theatre investors", "Only government officials"],
+    "a": 1
+  },
+  {
+    "q": "What is the purpose of a theatre business plan?",
+    "o": ["To replace all production activities", "To guarantee immediate profit", "To outline business objectives, strategies and financial requirements", "To eliminate the need for management"],
+    "a": 2
+  },
+  {
+    "q": "Which of the following is an essential component of a business plan?",
+    "o": ["Financial projections", "Actors' personal hobbies", "Unrelated historical events", "Audience gossip"],
+    "a": 0
+  },
+  {
+    "q": "What is a feasibility study?",
+    "o": ["A rehearsal schedule", "A theatrical performance review", "A list of costumes", "An assessment of whether a proposed business venture is viable"],
+    "a": 3
+  },
+  {
+    "q": "What is the primary purpose of a business proposal?",
+    "o": ["To entertain the production team", "To present a business idea and persuade potential supporters or investors", "To replace an employment contract", "To record audience attendance only"],
+    "a": 1
+  },
+  {
+    "q": "What is a partnership in theatre entrepreneurship?",
+    "o": ["An arrangement in which competitors must close their businesses", "An agreement between actors to perform without rehearsal", "A business relationship in which two or more parties jointly own or operate an enterprise", "A relationship between an audience and a critic"],
+    "a": 2
+  },
+  {
+    "q": "Which document normally outlines the rights and responsibilities of business partners?",
+    "o": ["Partnership agreement", "Rehearsal report", "Performance review", "Stage plot"],
+    "a": 0
+  },
+  {
+    "q": "What is a major advantage of partnership in theatre business?",
+    "o": ["It eliminates all business risks", "It guarantees unlimited profit", "It removes the need for accountability", "It allows partners to combine resources, skills and expertise"],
+    "a": 3
+  },
+  {
+    "q": "What is a sole proprietorship?",
+    "o": ["A business owned by a government ministry", "A business owned and controlled by one individual", "A business owned by shareholders only", "A business managed by a professional association"],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a possible disadvantage of sole proprietorship?",
+    "o": ["Shared ownership", "Unlimited access to investors", "The owner may bear unlimited personal liability", "Automatic government funding"],
+    "a": 2
+  },
+  {
+    "q": "What is a limited liability company?",
+    "o": ["A business entity with a legal identity separate from its owners", "A business without legal recognition", "A business owned by one employee", "A temporary theatrical association"],
+    "a": 0
+  },
+  {
+    "q": "Which institution is responsible for registering companies in Nigeria?",
+    "o": ["National Theatre", "National Universities Commission", "Nigerian Copyright Commission", "Corporate Affairs Commission"],
+    "a": 3
+  },
+  {
+    "q": "What does CAC stand for in Nigerian business registration?",
+    "o": ["Creative Arts Council", "Corporate Affairs Commission", "Central Accounting Committee", "Cultural Administration Council"],
+    "a": 1
+  },
+  {
+    "q": "What is financial independence in theatre entrepreneurship?",
+    "o": ["Depending permanently on personal donations", "Avoiding all financial records", "Generating sufficient resources to sustain theatre operations", "Refusing to charge admission fees"],
+    "a": 2
+  },
+  {
+    "q": "Which of the following is a potential source of income for a theatre company?",
+    "o": ["Ticket sales", "Unrecorded expenses", "Unpaid debts", "Production losses"],
+    "a": 0
+  },
+  {
+    "q": "What is revenue?",
+    "o": ["The total amount of money borrowed", "The amount spent on production", "The value of unpaid invoices only", "Income generated from business activities"],
+    "a": 3
+  },
+  {
+    "q": "What is profit in a theatre business?",
+    "o": ["The total amount of expenditure", "The excess of revenue over total costs", "The total number of tickets printed", "The value of costumes purchased"],
+    "a": 1
+  },
+  {
+    "q": "When does a theatre business make a loss?",
+    "o": ["When revenue equals expenditure", "When revenue exceeds expenditure", "When total costs exceed revenue", "When ticket sales increase"],
+    "a": 2
+  },
+  {
+    "q": "What is a production budget?",
+    "o": ["An estimate of the income and expenditure associated with a production", "A list of actors' educational qualifications", "A record of audience complaints", "A collection of dramatic scripts"],
+    "a": 0
+  },
+  {
+    "q": "Which of these is a fixed cost in theatre production?",
+    "o": ["Commission paid per ticket sold", "Refreshments purchased for each audience member", "Printing cost that increases with ticket demand", "Regular theatre rent under a fixed rental agreement"],
+    "a": 3
+  },
+  {
+    "q": "Which of the following is a variable cost?",
+    "o": ["Annual building insurance", "Printing additional programmes as audience numbers increase", "Fixed monthly office rent", "Permanent annual registration fee"],
+    "a": 1
+  },
+  {
+    "q": "What is the break-even point?",
+    "o": ["The point at which a business closes permanently", "The point at which expenditure becomes zero", "The point at which total revenue equals total costs", "The point at which profit reaches its maximum"],
+    "a": 2
+  },
+  {
+    "q": "A theatre spends ₦500,000 on production and earns ₦700,000. What is its profit?",
+    "o": ["₦200,000", "₦500,000", "₦700,000", "₦1,200,000"],
+    "a": 0
+  },
+  {
+    "q": "Which financial document shows the income and expenses of a business over a particular period?",
+    "o": ["Production script", "Cast list", "Rehearsal schedule", "Income statement"],
+    "a": 3
+  },
+  {
+    "q": "What is cash flow?",
+    "o": ["The number of customers entering a theatre", "The movement of money into and out of a business", "The movement of performers between scenes", "The number of productions staged annually"],
+    "a": 1
+  },
+  {
+    "q": "Why is proper financial record-keeping important in theatre business?",
+    "o": ["It increases production costs automatically", "It removes the need for budgeting", "It supports accountability and informed financial decisions", "It guarantees that every production will succeed"],
+    "a": 2
+  },
+  {
+    "q": "Which of the following is a source of private funding for theatre?",
+    "o": ["Personal investment", "Government ministry allocation", "Public cultural grant", "Local government appropriation"],
+    "a": 0
+  },
+  {
+    "q": "Which of these is an example of public funding?",
+    "o": ["A private individual's savings", "A commercial bank loan", "Personal contributions from business partners", "A government cultural grant"],
+    "a": 3
+  },
+  {
+    "q": "What is sponsorship in theatre?",
+    "o": ["A compulsory payment made by actors", "Financial or material support provided by an organisation in exchange for agreed benefits", "A system of free admission for all productions", "A method of selecting actors"],
+    "a": 1
+  },
+  {
+    "q": "What is crowdfunding?",
+    "o": ["Borrowing money exclusively from commercial banks", "Using only personal savings", "Raising small contributions from many people, often through online platforms", "Obtaining compulsory payments from performers"],
+    "a": 2
+  },
+  {
+    "q": "What is a grant?",
+    "o": ["Financial support awarded for a specified purpose, usually without repayment", "A compulsory commercial loan", "A ticket purchased by an audience member", "A salary paid to a stage manager"],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a possible source of funding for an independent theatre production?",
+    "o": ["Unpaid utility bills", "Production cancellation", "Audience complaints", "Corporate sponsorship"],
+    "a": 3
+  },
+  {
+    "q": "What is an investor primarily interested in when financing a theatre enterprise?",
+    "o": ["The number of rehearsals alone", "The potential return and viability of the investment", "The personal wardrobe of actors", "The age of the theatre building alone"],
+    "a": 1
+  },
+  {
+    "q": "What is bootstrapping in entrepreneurship?",
+    "o": ["Obtaining unlimited government grants", "Selling shares on the stock exchange", "Starting and developing a business using personal resources and internally generated funds", "Operating without any financial records"],
+    "a": 2
+  },
+  {
+    "q": "What is risk management in theatre entrepreneurship?",
+    "o": ["Identifying, assessing and reducing possible business threats", "Ignoring financial uncertainties", "Avoiding all creative projects", "Increasing expenditure without analysis"],
+    "a": 0
+  },
+  {
+    "q": "Which of the following is a financial risk in theatre business?",
+    "o": ["An actor learning a new role", "A director changing a rehearsal technique", "An audience requesting a different seat", "Ticket revenue being insufficient to cover production costs"],
+    "a": 3
+  },
+  {
+    "q": "What is market segmentation?",
+    "o": ["Dividing a play into dramatic acts", "Dividing a market into groups with similar characteristics or needs", "Dividing a theatre building into rooms", "Dividing production expenses equally among actors"],
+    "a": 1
+  },
+  {
+    "q": "What is theatre marketing?",
+    "o": ["The process of writing dramatic dialogue", "The process of constructing stage scenery", "Activities used to promote productions and attract audiences", "The process of training actors in movement"],
+    "a": 2
+  },
+  {
+    "q": "Which of the following is a traditional theatre marketing method?",
+    "o": ["Posters and handbills", "Unpublished financial records", "Private rehearsal notes", "Unannounced performances"],
+    "a": 0
+  },
+  {
+    "q": "Which digital platform can be used to promote theatre performances?",
+    "o": ["A private calculator", "An offline typewriter", "A filing cabinet", "Instagram"],
+    "a": 3
+  },
+  {
+    "q": "What is branding in theatre entrepreneurship?",
+    "o": ["Changing the title of every play", "Creating a recognisable identity and reputation for a theatre enterprise", "Replacing all actors with new performers", "Avoiding publicity"],
+    "a": 1
+  },
+  {
+    "q": "What is the purpose of public relations in theatre business?",
+    "o": ["To eliminate communication with audiences", "To increase production expenditure", "To build and maintain favourable relationships with the public", "To prevent media coverage"],
+    "a": 2
+  },
+  {
+    "q": "What does audience development mean?",
+    "o": ["Building and sustaining relationships with existing and potential audiences", "Reducing the number of theatre patrons", "Restricting access to theatre performances", "Replacing all audience research with guesswork"],
+    "a": 0
+  },
+  {
+    "q": "What is ticket pricing?",
+    "o": ["The process of choosing a play's title", "The process of assigning actors to roles", "The process of selecting stage lighting", "Determining the amount audiences pay for admission"],
+    "a": 3
+  },
+  {
+    "q": "Which factor should influence theatre ticket pricing?",
+    "o": ["The director's favourite colour", "Production costs and the purchasing power of the target audience", "The number of actors' social media followers alone", "The length of the theatre company's name"],
+    "a": 1
+  },
+  {
+    "q": "What is price discrimination in theatre marketing?",
+    "o": ["Charging every audience member the same price regardless of circumstances", "Refusing to sell tickets", "Charging different prices to different customer groups or for different seating categories", "Offering performances without a schedule"],
+    "a": 2
+  },
+  {
+    "q": "What is event management in theatre entrepreneurship?",
+    "o": ["Planning, organising and coordinating theatrical events", "Writing only the dialogue of a play", "Studying the history of costumes", "Producing reviews without staging performances"],
+    "a": 0
+  },
+  {
+    "q": "Who is primarily responsible for coordinating the administrative and logistical aspects of a theatre production?",
+    "o": ["The audience critic", "The playwright alone", "The ticket purchaser", "The production manager"],
+    "a": 3
+  },
+  {
+    "q": "What is the role of a theatre producer?",
+    "o": ["To attend performances without contributing", "To organise resources and oversee the production process", "To write reviews for newspapers exclusively", "To design costumes in every production"],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a theatre-related entrepreneurial opportunity?",
+    "o": ["Selling unrelated agricultural land", "Operating a medical laboratory", "Establishing a costume rental business", "Managing a road construction project"],
+    "a": 2
+  },
+  {
+    "q": "Which business can emerge from theatre technical skills?",
+    "o": ["Stage lighting and sound equipment rental", "Commercial farming", "Petroleum refining", "Medical consultancy"],
+    "a": 0
+  },
+  {
+    "q": "How can a theatre graduate create employment through entrepreneurship?",
+    "o": ["By refusing to use professional skills", "By avoiding collaboration", "By depending exclusively on government employment", "By establishing a production company and employing creative professionals"],
+    "a": 3
+  },
+  {
+    "q": "What is employability?",
+    "o": ["The ability to avoid professional responsibilities", "The possession of skills and qualities that enable a person to obtain and sustain work", "The ability to establish a government ministry", "The ability to perform without training"],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is a transferable skill for theatre entrepreneurs?",
+    "o": ["Refusal to communicate", "Avoidance of teamwork", "Leadership and communication", "Inability to solve problems"],
+    "a": 2
+  },
+  {
+    "q": "What is networking in theatre entrepreneurship?",
+    "o": ["Building professional relationships that can create opportunities and partnerships", "Connecting electrical cables without supervision", "Avoiding communication with other practitioners", "Limiting professional activities to one location"],
+    "a": 0
+  },
+  {
+    "q": "What is intellectual property in theatre?",
+    "o": ["The physical theatre building", "The money earned from ticket sales", "The chairs and costumes owned by a theatre", "Legally recognised rights over creations of the mind, such as plays and music"],
+    "a": 3
+  },
+  {
+    "q": "Which Nigerian institution is responsible for copyright administration?",
+    "o": ["Corporate Affairs Commission", "Nigerian Copyright Commission", "National Universities Commission", "Central Bank of Nigeria"],
+    "a": 1
+  },
+  {
+    "q": "Why should a theatre entrepreneur obtain permission before staging a copyrighted play?",
+    "o": ["To increase rehearsal duration", "To prevent audience participation", "To respect the author's legal rights and avoid copyright infringement", "To eliminate the need for ticketing"],
+    "a": 2
+  },
+  {
+    "q": "What is copyright infringement?",
+    "o": ["Unauthorised use of protected creative work", "Registering a new theatre company", "Paying performers their agreed fees", "Advertising a theatrical performance"],
+    "a": 0
+  },
+  {
+    "q": "What is a royalty in theatre business?",
+    "o": ["A tax paid by audience members", "A salary paid to every theatre employee", "A fee charged for renting a theatre building", "A payment made to a rights holder for authorised use of creative work"],
+    "a": 3
+  },
+  {
+    "q": "What is professional ethics in theatre entrepreneurship?",
+    "o": ["The freedom to exploit employees", "The standards of responsible and honest professional conduct", "The rejection of contractual obligations", "The avoidance of financial transparency"],
+    "a": 1
+  },
+  {
+    "q": "Which of the following demonstrates ethical theatre management?",
+    "o": ["Withholding agreed salaries", "Using another person's script without permission", "Paying workers fairly and honouring contractual agreements", "Falsifying production accounts"],
+    "a": 2
+  },
+  {
+    "q": "What is self-reliance in theatre entrepreneurship?",
+    "o": ["Developing the capacity to generate income and sustain theatre activities through one's resources and initiative", "Rejecting every form of collaboration", "Depending permanently on external donations", "Avoiding professional development"],
+    "a": 0
+  },
+  {
+    "q": "What is sustainability in theatre business?",
+    "o": ["Staging one production and closing permanently", "Increasing expenses without generating revenue", "Avoiding environmental responsibility", "Maintaining operations and creating value over the long term"],
+    "a": 3
+  },
+  {
+    "q": "Which of the following can improve the sustainability of a theatre enterprise?",
+    "o": ["Ignoring audience feedback", "Diversifying income sources", "Avoiding financial planning", "Depending on one unreliable sponsor"],
+    "a": 1
+  },
+  {
+    "q": "What is diversification in theatre entrepreneurship?",
+    "o": ["Producing only one type of play", "Employing only one performer", "Expanding into different products, services or revenue sources", "Rejecting new business opportunities"],
+    "a": 2
+  },
+  {
+    "q": "How can theatre contribute to solving social problems?",
+    "o": ["By using performances to raise awareness and encourage social change", "By discouraging public discussion", "By promoting social exclusion", "By preventing community participation"],
+    "a": 0
+  },
+  {
+    "q": "What is the role of applied theatre in community development?",
+    "o": ["To replace all community institutions", "To restrict cultural expression", "To focus exclusively on commercial entertainment", "To engage communities in exploring and addressing social issues"],
+    "a": 3
+  },
+  {
+    "q": "How can theatre help address mental and social problems?",
+    "o": ["By replacing all professional healthcare services", "By providing creative platforms for expression, dialogue and awareness", "By discouraging emotional expression", "By isolating participants from their communities"],
+    "a": 1
+  },
+  {
+    "q": "What is a social enterprise in theatre?",
+    "o": ["A business that ignores social needs", "A company concerned only with private entertainment", "An enterprise that combines financial sustainability with social objectives", "A theatre organisation that prohibits community participation"],
+    "a": 2
+  },
+  {
+    "q": "Which of the following best demonstrates theatre entrepreneurship in Nigeria?",
+    "o": ["Establishing a travelling theatre company that earns income through performances", "Refusing to stage productions outside the university", "Avoiding private and public funding", "Performing without an audience or business plan"],
+    "a": 0
+  },
+  {
+    "q": "What is the main entrepreneurial benefit of digital technology in theatre?",
+    "o": ["It eliminates the need for artistic creativity", "It makes financial management unnecessary", "It prevents communication with audiences", "It expands marketing, ticket sales and access to audiences"],
+    "a": 3
+  },
+  {
+    "q": "What is the purpose of evaluating a theatre production after its presentation?",
+    "o": ["To discourage future performances", "To assess performance outcomes and identify areas for improvement", "To eliminate financial accountability", "To prevent audience feedback"],
+    "a": 1
+  },
+  {
+    "q": "Which of the following is an indicator of a successful theatre enterprise?",
+    "o": ["Repeated financial losses", "Poor audience attendance", "Sustainable income, audience satisfaction and effective management", "Unpaid workers and unresolved debts"],
+    "a": 2
+  }
+]

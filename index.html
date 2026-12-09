@@ -29,7 +29,7 @@ body{margin:0;font-family:system-ui,sans-serif;color:#16263a;min-height:100vh;ba
 h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font-size:46px;font-weight:800;text-align:center;margin:6px 0}
 
 /* Dashboard Home Styles */
-.dash-hero{background:linear-gradient(135deg,#1a73e8,#7c5cff);color:#fff;border-radius:24px;padding:20px;margin-bottom:20px;box-shadow:0 12px 30px rgba(26,115,232,.3);position:relative;overflow:hidden;display:flex;align-items:center;gap:15px;}
+.dash-hero{background:linear-gradient(135deg,#1a73e8,#7c5cff);color:#fff;border-radius:24px;padding:20px;margin-bottom:15px;box-shadow:0 12px 30px rgba(26,115,232,.3);position:relative;overflow:hidden;display:flex;align-items:center;gap:15px;}
 .dash-hero::after{content:'';position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:rgba(255,255,255,.1);border-radius:50%;}
 .dash-avatar{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;border:2px solid rgba(255,255,255,.6);overflow:hidden;}
 .dash-avatar img{width:100%;height:100%;object-fit:cover;}
@@ -38,18 +38,24 @@ h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font
 .dash-text p{color:#e6ecff;margin:0 0 8px 0;font-size:13px;line-height:1.3;}
 .streak-pill{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.2);padding:4px 10px;border-radius:10px;font-weight:700;font-size:12px;backdrop-filter:blur(5px);}
 
-.quick-scroll{display:flex;gap:12px;overflow-x:auto;padding-bottom:10px;margin-bottom:10px;scrollbar-width:none;-ms-overflow-style:none;}
-.quick-scroll::-webkit-scrollbar{display:none;}
-.quick-btn{white-space:nowrap;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.8);border:1px solid rgba(26,115,232,.2);box-shadow:0 4px 12px rgba(31,64,120,.05);font:inherit;font-weight:700;font-size:14px;color:#16263a;cursor:pointer;display:flex;align-items:center;gap:8px;}
-.quick-btn.primary{background:#1a73e8;color:#fff;border:none;box-shadow:0 4px 14px rgba(26,115,232,.3);}
-.quick-btn.warn{background:#e65c00;color:#fff;border:none;box-shadow:0 4px 14px rgba(230,92,0,.3);}
+/* Quick Action Boxes (Exams & Scan) */
+.action-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px;}
+.action-btn{border:0;border-radius:16px;padding:16px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;cursor:pointer;color:#fff;font:inherit;text-align:left;transition:transform 0.15s;box-shadow:0 6px 16px rgba(0,0,0,.1);}
+.action-btn:active{transform:scale(0.96);}
+.action-btn .a-icon{font-size:24px;margin-bottom:4px;}
+.action-btn .a-title{font-weight:800;font-size:14px;}
+.action-btn .a-sub{font-weight:500;font-size:11px;opacity:0.85;}
+.btn-exam{background:linear-gradient(135deg,#1a73e8,#5aa2ff);}
+.btn-scan{background:linear-gradient(135deg,#7c5cff,#9a7bff);}
 
-/* Exam Countdown */
-.exam-card{background:linear-gradient(135deg, rgba(255,255,255,.9), rgba(255,255,255,.6));border-radius:16px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;border-left:6px solid #d93025;box-shadow:0 4px 12px rgba(0,0,0,.05);}
-.exam-card h3{margin:0;font-size:15px;color:#16263a;}
-.exam-card p{margin:2px 0 0 0;font-size:12px;color:#667;}
-.exam-days{font-weight:800;font-size:18px;color:#d93025;text-align:right;}
-.exam-days span{display:block;font-size:10px;font-weight:600;color:#667;text-transform:uppercase;}
+/* Sleek Exam Cards */
+.exam-card{background:rgba(255,255,255,.8);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;box-shadow:0 4px 12px rgba(31,64,120,.06);border:1px solid rgba(255,255,255,.9);}
+.ex-info{display:flex;align-items:center;gap:12px;}
+.ex-icon{width:40px;height:40px;border-radius:12px;background:rgba(26,115,232,.1);color:#1a73e8;display:flex;align-items:center;justify-content:center;font-size:18px;}
+.exam-card h3{margin:0 0 2px 0;font-size:15px;color:#16263a;}
+.exam-card p{margin:0;font-size:12px;color:#667;}
+.exam-days{font-weight:800;font-size:20px;color:#1a73e8;text-align:right;line-height:1;}
+.exam-days span{display:block;font-size:10px;font-weight:700;color:#667;text-transform:uppercase;margin-top:2px;}
 
 /* Beautiful Grid Cards */
 .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
@@ -136,8 +142,9 @@ body.dark .quick-btn.primary{background:#0070d1;color:#fff;}
 body.dark .level-pill{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);color:#fff;}
 body.dark .level-pill small{color:#9fb0d0;}
 body.dark .avatar-preview{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2);}
-body.dark .exam-card{background:rgba(255,255,255,.07);border-left-color:#ff5252;}
+body.dark .exam-card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);}
 body.dark .exam-card h3{color:#fff;}
+body.dark .ex-icon{background:rgba(255,255,255,.1);}
 @media (prefers-reduced-motion:reduce){body.dark{animation:none}}
 </style></head>
 <body>
@@ -150,6 +157,9 @@ body.dark .exam-card h3{color:#fff;}
 </div>
 
 <div class="wrap" id="app"></div>
+
+<!-- Hidden Global File Input for AI Scan -->
+<input type="file" id="globalScanInput" accept="image/*" capture="environment" style="display:none">
 
 <!-- AI MODAL -->
 <div id="aiOverlay" class="overlay"></div>
@@ -239,6 +249,10 @@ async function explainWithAI(question, correctAnswer, userAnswer) {
   }
 }
 
+$("globalScanInput").onchange = function(e) {
+  if(e.target.files && e.target.files[0]) { generateQuizFromImage(e.target.files[0]); }
+};
+
 async function generateQuizFromImage(file) {
   if (!MASTER_GEMINI_KEY || MASTER_GEMINI_KEY === "") {
     return alert("Developer Error: The AI API Key is missing in the code.");
@@ -311,19 +325,7 @@ $("menuBtn").onclick = function() {
     editBtn.onclick = function() { closeMenu(); setupProfile($("app")); }; c.appendChild(editBtn);
   }
 
-  c.appendChild(h("h2", null, "✨ AI Tools"));
-  
-  var fileInput = document.createElement("input");
-  fileInput.type = "file"; fileInput.accept = "image/*"; fileInput.capture = "environment"; fileInput.style.display = "none";
-  fileInput.onchange = function(e) {
-    if(e.target.files && e.target.files[0]) { closeMenu(); generateQuizFromImage(e.target.files[0]); }
-  };
-  c.appendChild(fileInput);
-  
-  var scanBtn = h("button", "btn", "📸 Scan Notes to Quiz");
-  scanBtn.style.background = "linear-gradient(135deg,#7c5cff,#9a7bff)";
-  scanBtn.onclick = function() { fileInput.click(); };
-  c.appendChild(scanBtn);
+  // AI Tools has been moved to the Home screen
 
   c.appendChild(h("h2", null, "📅 Study Activity"));
   var calWrap = h("div", "cal-grid");
@@ -509,23 +511,35 @@ function home(a){
  txt.innerHTML = '<h2>Welcome back! 👋</h2>' + '<p>' + profile.deptName + ' • ' + profile.level + ' Level</p>' + '<div class="streak-pill">🔥 ' + streakCount + ' Day Streak</div>';
  hero.appendChild(av); hero.appendChild(txt); a.appendChild(hero);
 
+ // Quick Action Boxes (Exams & Scan)
+ var actionRow = h("div", "action-row");
+ 
+ var examBtn = h("button", "action-btn btn-exam");
+ examBtn.innerHTML = '<div class="a-icon">⏱️</div><div><div class="a-title">Exams</div><div class="a-sub">Add Countdown</div></div>';
+ examBtn.onclick = showExamModal;
+ actionRow.appendChild(examBtn);
+ 
+ var scanBtn = h("button", "action-btn btn-scan");
+ scanBtn.innerHTML = '<div class="a-icon">📸</div><div><div class="a-title">Scan Notes</div><div class="a-sub">AI Quiz Generator</div></div>';
+ scanBtn.onclick = function() { $("globalScanInput").click(); };
+ actionRow.appendChild(scanBtn);
+ 
+ a.appendChild(actionRow);
+
+ // Render Exam List
  var exams = store("my_exams") || [];
  if (exams.length > 0) {
-   a.appendChild(h("h2", null, "My Exams"));
    exams.sort(function(a,b){ return new Date(a.date) - new Date(b.date); });
    exams.forEach(function(ex) {
      var daysLeft = Math.ceil((new Date(ex.date) - new Date()) / (1000 * 60 * 60 * 24));
      if (daysLeft >= 0) {
        var ec = h("div", "exam-card");
-       ec.innerHTML = '<div><h3>' + ex.code + '</h3><p>' + new Date(ex.date).toDateString() + '</p></div>' +
+       ec.innerHTML = '<div class="ex-info"><div class="ex-icon">📘</div><div><h3>' + ex.code + '</h3><p>' + new Date(ex.date).toDateString() + '</p></div></div>' +
                       '<div class="exam-days">' + daysLeft + '<span>Days Left</span></div>';
        a.appendChild(ec);
      }
    });
  }
- var addExamBtn = h("button", "btn", "➕ Add Exam Countdown");
- addExamBtn.style.background = "rgba(255,255,255,.7)"; addExamBtn.style.color = "#16263a"; addExamBtn.style.boxShadow = "none";
- addExamBtn.onclick = showExamModal; a.appendChild(addExamBtn);
 
  var qs = h("div", "quick-scroll");
  var bDaily = h("button", "quick-btn" + (dailyDone?"":" primary"), "🔥 Daily 10");

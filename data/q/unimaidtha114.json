@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "What is the central focus of 'fundamentals of dance' within a Theatre Arts curriculum?",
+    "o": [
+      "Developing core physical awareness, body alignment, rhythm, spatial control, expressive movement, and appreciation of dance as a performing art and cultural form",
+      "Memorizing car repair manuals while sitting motionless in a dark room",
+      "Treating dance solely as silent weightlifting with zero rhythm, space, or expression",
+      "Banning all movement, posture, and musicality from theatrical performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'body alignment and posture' foundational at the start of dance training?",
+    "o": [
+      "Balanced alignment supports efficient weight transfer, joint safety, breath flow, control, and effortless movement across levels and directions",
+      "Locking joints rigidly and hunching shoulders forward always improves balance and injury prevention",
+      "Alignment has zero connection to stability, coordination, or physical endurance",
+      "Dancers only need alignment when lying flat asleep on a floor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dance fundamentals, what do 'levels' refer to?",
+    "o": [
+      "The vertical height of movement in space—typically low (floor/crouched), middle (standing/bent), and high (elevated/leaping/reaching)",
+      "The number of pages inside a printed theatre program",
+      "The loudness setting on a backstage sound mixer",
+      "The price of tickets sold at a box office window"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'rhythm, tempo, and meter' shape a dancer's movement?",
+    "o": [
+      "Rhythm organizes movement in time and pattern, tempo sets speed, and meter establishes recurring beat groupings so choreography and phrasing stay musical and coordinated",
+      "Rhythm and tempo have no connection to timing, phrasing, or musical accompaniment",
+      "Every dance movement must ignore beat, pulse, and timing completely",
+      "Meter refers only to measuring fabric length with a tailor's tape"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'locomotor movement' compared to 'non-locomotor (axial) movement' in dance?",
+    "o": [
+      "Locomotor movement travels through space from one spot to another (such as walking, running, hopping, leaping, or sliding), whereas non-locomotor movement anchors around a base while bending, twisting, stretching, or swaying",
+      "Non-locomotor movement means running across the entire stage at full sprint, while locomotor movement means fainting",
+      "There is zero difference between traveling across space and moving around a stationary base",
+      "Locomotor movement applies only to stage curtains"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'warm-up and cool-down' essential in dance practice and rehearsal?",
+    "o": [
+      "Warm-ups gradually raise circulation, joint mobility, and muscle readiness for safe work, while cool-downs ease heart rate, tension, and recovery afterward",
+      "Skipping warm-ups and sprinting cold into deep stretches always prevents muscle strain",
+      "Warm-up and cool-down only exist to waste rehearsal minutes without physical effect",
+      "Cool-downs require lifting heavy iron weights at maximum speed"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dance composition and spatial awareness, what are 'floor pathways' and 'stage directions'?",
+    "o": [
+      "Floor pathways trace the lines or shapes a dancer travels along on the floor (straight, curved, diagonal, circular), while stage directions orient performers across areas such as upstage, downstage, stage left, stage right, and center",
+      "Floor pathways are painted electrical wires under the stage floor, and stage directions are bus routes",
+      "Stage directions never help dancers or directors coordinate spacing and sightlines",
+      "Every floor pathway in dance must be a tiny invisible dot"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'breath' support expressive and controlled dance movement?",
+    "o": [
+      "Connected, unforced breathing supplies oxygenation, releases unnecessary tension, shapes phrasing and dynamic effort, and grounds emotional presence",
+      "Holding your breath rigidly for ten minutes makes every leap lighter and smoother",
+      "Breathing has no connection to tension, phrasing, or physical stamina",
+      "Dancers exhale only once at the very end of an entire evening"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'dynamics (or effort quality)' in dance movement?",
+    "o": [
+      "How energy is released and modulated—such as sharp versus sustained, heavy versus light, bound versus free, or sudden versus gradual",
+      "The brand name of shoes worn by lighting technicians",
+      "The total weight of a wooden stage floor in kilograms",
+      "Dynamics never change the mood or texture of a movement phrase"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'cultural and traditional dance appreciation' important in a Theatre Arts dance course?",
+    "o": [
+      "Traditional and community dances carry living histories, social meanings, rhythms, gestures, and communal values that deepen understanding of human expression and performance",
+      "Traditional dances have zero cultural meaning, rhythm, or social history",
+      "Only one single dance step exists across every culture and era in human history",
+      "Cultural context is irrelevant to understanding how dances communicate"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'balance and weight transfer' in fundamental dance technique?",
+    "o": [
+      "Controlling center of gravity over a supporting base while shifting weight smoothly from foot to foot or limb to limb without losing poise or control",
+      "Falling backward stiffly every time weight shifts from the left foot to the right foot",
+      "Weight transfer never occurs when stepping, turning, or lunging in dance",
+      "Balance means standing on one toe while spinning at maximum speed with eyes closed"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'coordination' important when learning and executing dance phrases?",
+    "o": [
+      "It enables different body parts—head, torso, arms, hips, legs, and feet—to work together cleanly in timing, sequence, and spatial direction",
+      "Coordination requires moving every limb at random without regard to timing or control",
+      "Dancers only ever move one single finger at a time during choreography",
+      "Coordination has zero connection to rhythm, control, or sequence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dance fundamentals, what is 'spatial awareness' (or kinesphere/personal space)?",
+    "o": [
+      "Sensitivity to your own reachable space around the body, the stage floor and directions, and the spacing and safety of fellow dancers nearby",
+      "Dancing blindfolded into walls and colliding with other performers repeatedly",
+      "Spatial awareness only matters when sitting alone inside a closed cupboard",
+      "Stage space and nearby dancers never affect how movement is shaped or timed"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'musicality' differ from merely counting beats mechanically in dance?",
+    "o": [
+      "Musicality listens deeply to melody, phrasing, accents, mood, and texture so movement breathes with the music rather than sounding robotic",
+      "Musicality means ignoring music completely and moving in unrelated silence",
+      "Counting beats is identical to listening to phrasing, mood, and musical texture",
+      "Musicians never consider how movement connects to rhythm or phrasing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'choreography' in basic dance study?",
+    "o": [
+      "The art and craft of creating, structuring, and arranging movement phrases, space, rhythm, and dynamics into a coherent dance work",
+      "Sweeping dust off the rehearsal floor before a class begins",
+      "Writing a tax receipt for a local grocery shop",
+      "Choreography forbids organizing movement, rhythm, or space in any way"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'flexibility combined with strength' healthier for a dancer than extreme flexibility alone?",
+    "o": [
+      "Strength supports and stabilizes joints through wide ranges of motion, reducing strain or injury risk during extensions, turns, and landings",
+      "Weak muscles with extreme joint looseness always prevent sprains and strains",
+      "Strength has no role in supporting balance, jumps, or joint stability",
+      "Dancers should never build muscular strength or control"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'ensemble awareness' (or dancing in relation to a group) in ensemble choreography?",
+    "o": [
+      "Paying attention to group timing, spacing, unison or canon cues, and shared energy so the whole group reads clearly as a unified ensemble",
+      "Ignoring everyone else on stage and dancing at your own unrelated speed and rhythm",
+      "Ensemble dancing means every performer stands completely frozen for the entire piece",
+      "Group spacing and cues never matter when multiple dancers share the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'unison' and 'canon' differ as simple choreographic devices?",
+    "o": [
+      "In unison, dancers perform the same movement at the same time, whereas in canon, dancers perform the same movement sequence one after another in staggered timing",
+      "Canon means dancing upside down on the ceiling, while unison means leaving the building",
+      "There is zero difference between moving together simultaneously and moving in staggered sequence",
+      "Unison applies only to solo performances with one dancer"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'safe landing technique'—softening through toes, ball of foot, ankle, knee, and hip with alignment—crucial after jumps or leaps?",
+    "o": [
+      "Absorbing impact gradually across joints and muscles protects knees, ankles, and spine from jarring shock and injury",
+      "Landing with stiff, locked knees on hard heels absorbs impact most safely",
+      "Landing technique never affects knees, ankles, or injury risk",
+      "Dancers never land after jumping because gravity pauses during choreography"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'expressive intent' in fundamental dance?",
+    "o": [
+      "Shaping movement with clear inner focus, emotion, character, or storytelling purpose so physical steps communicate meaning rather than empty motions",
+      "Moving with zero thought, emotion, or intention like an unplugged toy",
+      "Expressive intent means hiding every feeling and facial/body cue completely",
+      "Dance is purely mechanical and never communicates mood, story, or feeling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'improvisation' used in foundational dance training?",
+    "o": [
+      "It encourages spontaneous exploration of movement ideas, spatial choices, rhythm, and responsiveness without relying solely on fixed memorized steps",
+      "Improvisation forbids dancers from ever thinking creatively or trying new movement ideas",
+      "Dancers can only move when reading a printed script word for word on stage",
+      "Spontaneous exploration has zero value for creativity, adaptability, or composition"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dance movement analysis, what does 'tempo' control?",
+    "o": [
+      "The speed at which movement or music unfolds—ranging from slow and deliberate to brisk or fast",
+      "The color of fabric sewn into a costume seam",
+      "The number of rows in a theatre auditorium",
+      "Tempo never affects how fast or slow a phrase moves"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'body shapes' (such as open/expanded, closed/contracted, angular, twisted, or curved) add visual interest in dance?",
+    "o": [
+      "Varying body outlines and angles creates clear visual contrast, silhouette, and expressive meaning rather than keeping one static posture throughout",
+      "Keeping every body part frozen in one single rigid straight line forever creates endless visual variety",
+      "Body shapes never appear when dancers bend, reach, twist, or fold",
+      "Visual interest in dance comes strictly from turning off all stage lights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'hydration and proper footwear/floor awareness' important for dancers?",
+    "o": [
+      "Adequate hydration supports stamina and muscle function, while suitable footwear or bare-foot floor awareness protects traction, balance, and joints on different surfaces",
+      "Dehydration and slipping on slick floors always improve dance control and safety",
+      "Floor surface and footwear never affect grip, shock absorption, or joint safety",
+      "Dancers never sweat or lose fluids during physical practice"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'phrasing' in dance movement and choreography?",
+    "o": [
+      "Grouping movements into clear, breath-supported or rhythmically shaped 'sentences' with beginnings, builds, peaks, and resolutions—much like musical phrases",
+      "Chopping every movement into random disconnected twitches with no sense of flow or shape",
+      "Phrasing applies only to typing computer code into a spreadsheet",
+      "Movement phrases never have beginnings, momentum, or endings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'call-and-response' appear in dance and traditional performance?",
+    "o": [
+      "One dancer, lead singer, or small group initiates a phrase or rhythm and the wider group answers with a matching, complementary, or developing movement/vocal response",
+      "Call-and-response means nobody ever reacts or responds to any cue, beat, or leader",
+      "It forbids any back-and-forth exchange between performers",
+      "Call-and-response only occurs when performers leave the building silently"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'focus and eye line' (where a dancer directs gaze and attention) important in performance?",
+    "o": [
+      "Eye line guides audience attention, clarifies spatial direction and intent, and reinforces poise or emotional focus without staring blankly at the floor by accident",
+      "Looking randomly at ceiling cobwebs throughout every phrase always sharpens audience connection",
+      "Eye line has zero effect on audience focus, direction, or stage presence",
+      "Dancers must glue their eyelids shut during every performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'repetition and variation' as a basic choreographic principle?",
+    "o": [
+      "Repeating a recognizable motif so audiences latch onto it while altering tempo, level, direction, size, or dynamics to keep the choreography fresh and developing",
+      "Repeating the exact same single movement without any variation for four hours straight",
+      "Never repeating any movement motif so the audience has zero visual anchor",
+      "Variation means changing the entire building every five seconds"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should beginners avoid 'forcing turnout or extreme ranges of motion' from the hips, knees, or spine?",
+    "o": [
+      "Forcing range beyond natural joint structure or muscular readiness strains ligaments, knees, and lower back—whereas gradual alignment builds healthy, sustainable mobility",
+      "Forcing knee joints sideways against resistance builds instant strength with zero injury risk",
+      "Joint structure and gradual progression never matter in physical training",
+      "Beginners must achieve maximum splits and backbends on day one regardless of pain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **30 questions** in **THA 114: Fundamentals of Dance** establish for your study bank?",
+    "o": [
+      "A solid opening foundation covering alignment, levels, locomotor/axial movement, rhythm, dynamics, spatial awareness, and basic choreographic tools in JSON format",
+      "Zero questions about dance movement, rhythm, or spatial awareness",
+      "A final closing bracket ] that ends the entire course at question thirty",
+      "An unrelated list of car parts with no connection to dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'accent and syncopation' add rhythmic vitality to dance phrases?",
+    "o": [
+      "Accents highlight strong or expressive beats while syncopation places emphasis on off-beats or unexpected moments, giving movement crispness, drive, and rhythmic surprise",
+      "Accents mean whispering silently while syncopation means sleeping through every beat",
+      "Rhythmic emphasis and off-beat timing never affect how energetic or crisp a phrase feels",
+      "Every dance movement must hit on the exact same dull beat with zero contrast"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dance fundamentals, what is 'counterbalance' or 'partner/group weight sharing'?",
+    "o": [
+      "Distributing weight thoughtfully between partners or group members so mutual support and tension keep movement steady, connected, and safe",
+      "Dropping your full dead weight onto an unsuspecting partner without warning or control",
+      "Counterbalance never occurs when two or more dancers support or lean into one another",
+      "Partner work requires standing fifty meters apart in separate rooms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'observing and respecting live percussion or musical cues' especially important in ensemble dance?",
+    "o": [
+      "Live drummers, singers, or musicians can shift tempo, break patterns, or cue transitions dynamically, so watching and listening closely keeps dancers locked into the moment",
+      "Live musicians never change tempo, rhythm breaks, or cues during a performance",
+      "Dancers should ignore live drummers and singers completely so timing stays disconnected",
+      "Musical cues only exist on printed paper sheets and never in sound"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'contrast' as a compositional principle in dance?",
+    "o": [
+      "Pairing opposing or distinct qualities—such as stillness versus motion, fast versus slow, low versus high, or solo versus group—to sharpen clarity and interest",
+      "Using only one single movement quality for an entire hour without any change",
+      "Contrast means turning off every light in the theatre so nothing is visible",
+      "Opposing movement qualities never create visual or expressive clarity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'core engagement and spinal articulation' (moving smoothly vertebra by vertebra or hinging cleanly as needed) helpful in dance?",
+    "o": [
+      "Center support stabilizes movement around the torso while controlled spinal articulation allows expressive curves, ripples, and upright poise without back strain",
+      "Collapsing the spine loosely with zero core support prevents every injury during turns",
+      "The torso and spine never bend, twist, ripple, or stabilize movement in dance",
+      "Core strength is useful only when lifting heavy furniture"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'costume and prop awareness' influence a dancer's movement choices?",
+    "o": [
+      "Flowing fabrics, wraps, beads, bells, or handheld props shape momentum, sightlines, sound, and footwork clearance—so dancers rehearse with them to move safely and expressively",
+      "Long trailing fabric around the ankles never affects tripping risk or footwork clearance",
+      "Costumes and props never interact with movement, sound, or spatial reach",
+      "Dancers should never test how a prop or costume moves before opening night"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'transitions' in dance choreography?",
+    "o": [
+      "The connecting movements that carry a dancer smoothly from one phrase, level, shape, or formation into the next so the piece flows as a whole",
+      "Teleporting invisibly across the stage without moving between positions",
+      "Transitions have no role in connecting movement phrases, levels, or formations",
+      "A transition is a ten-minute pause to drink tea in the middle of a dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'listening to body signals—such as sharp joint pain versus normal muscular exertion'—important for dancer longevity?",
+    "o": [
+      "Distinguishing normal workout effort from sharp joint pain, pinching, or dizziness helps dancers rest or adjust early before a minor issue becomes a serious injury",
+      "Ignoring sharp joint pain and pushing harder through injury always heals tendons faster",
+      "Sharp joint pain and normal breathing are identical physical sensations",
+      "Dancers never experience fatigue, strain, or physical signals during training"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'group formations' (such as lines, circles, wedges, clusters, or scattered spacing) shape stage choreography?",
+    "o": [
+      "Formations organize dancers visually across the stage floor, clarify relationships and focus, and create evolving stage pictures as the piece develops",
+      "Formations mean dancers stand in one microscopic point without using stage width or depth",
+      "Stage geometry and group formations never affect visual clarity or staging",
+      "Every dance must use only one motionless formation from start to finish"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **40 questions** in **THA 114: Fundamentals of Dance** provide as you move past the first third of the course bank?",
+    "o": [
+      "Expanded coverage of accents, syncopation, partner balance, musical cues, contrast, core/spine control, props/costumes, transitions, and formations in JSON format",
+      "Zero questions about rhythm, dynamics, formations, or physical safety",
+      "A closing bracket ] that ends the course at question forty",
+      "A list of cooking recipes with no connection to dance technique or composition"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'stillness' in dance, and why can a pause or freeze be expressive rather than 'nothing happening'?",
+    "o": [
+      "Charged stillness holds focus, tension, breath, or anticipation—making a pause sharp, dramatic, and meaningful before or after motion",
+      "Stillness means the dancer fell asleep and dropped out of the performance completely",
+      "Holding focus and tension during a pause has zero visual or dramatic impact",
+      "Dancers are forbidden from ever pausing or holding stillness during choreography"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'gestural movement' and 'abstract/pure movement' differ in dance and dramatic movement?",
+    "o": [
+      "Gestural movement communicates recognizable everyday or symbolic meanings (such as beckoning, greeting, mourning, or pointing), whereas abstract movement focuses primarily on shape, line, rhythm, or spatial design without literal pantomime",
+      "Abstract movement means reading a newspaper aloud, while gestural movement means vanishing from the room",
+      "There is zero difference between literal everyday gestures and non-literal movement design",
+      "Gestures never appear in dance, ritual, or dramatic movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'consistent practice and patience' essential when building technical fundamentals like turn control, coordination, or stamina?",
+    "o": [
+      "Motor pathways, muscle endurance, balance, and spatial confidence develop gradually through steady repetition and attentive correction rather than overnight shortcuts",
+      "Watching a single movement once guarantees instant mastery of every turn, leap, and rhythm",
+      "Steady practice never improves coordination, balance, or stamina",
+      "Beginners must master every advanced skill on their very first attempt or quit"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dance fundamentals, what is 'projection' (or stage presence)?",
+    "o": [
+      "Carrying clarity, energy, intention, and engagement outward so even viewers in back or side seats can read the movement and feel connected",
+      "Screaming loudly at the top of your lungs while jumping backward into a wall",
+      "Hiding in a dark corner with slumped shoulders and zero attention to the room",
+      "Projection only applies to overhead slide projectors in a lecture hall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'community and ceremonial dances' teach students about social roles, unity, and cultural continuity?",
+    "o": [
+      "They show how movement, song, dress, and shared participation mark milestones, celebrate harvests or seasons, honor elders, and bind communities together",
+      "Ceremonial dances never involve community gatherings, social meaning, or cultural continuity",
+      "Every community dance around the world has identical steps, songs, and meanings",
+      "Social roles and cultural history have no connection to dance traditions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'spatial clarity' (avoiding accidental crowding or drifting off-line during travel sequences) vital in group choreography?",
+    "o": [
+      "Clear spacing and paths keep formations readable from the front, prevent collisions, and let every dancer's movement show cleanly",
+      "Bumping into teammates randomly during fast travel steps always makes choreography cleaner",
+      "Crowding or drifting off-line never affects sightlines, safety, or group shapes",
+      "Spatial clarity matters only when dancing inside a sealed cardboard box"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'dynamic range' in a dancer's performance?",
+    "o": [
+      "The ability to shift smoothly or sharply across contrasting energy qualities—such as gentle to forceful, smooth to percussive, or delicate to expansive",
+      "Playing loud recorded music through a broken speaker on the floor",
+      "Using only one flat, unchanging energy level from start to finish",
+      "Dynamic range only exists in automotive gearboxes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'respecting rehearsal etiquette and punctuality' important in a dance class or ensemble?",
+    "o": [
+      "Arriving ready, listening to instructions, keeping floors clear, and supporting teammates keeps rehearsals safe, focused, and productive for everyone",
+      "Showing up late, distracting peers, and leaving clutter on the dance floor speeds up rehearsal",
+      "Rehearsal habits and punctuality never affect group focus, safety, or progress",
+      "Etiquette only applies to formal dinner parties and never to studios or stages"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'breath support during exertion' (such as sustained combinations or fast sequences) help prevent early fatigue?",
+    "o": [
+      "Steady, rhythmic breathing maintains oxygen delivery and reduces unnecessary neck/jaw tension so muscles work more efficiently across longer phrases",
+      "Holding your breath throughout an entire ten-minute sequence boosts endurance dramatically",
+      "Breathing has zero connection to oxygen flow, muscle tension, or stamina",
+      "Dancers only breathe when sitting down after class ends"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What milestone does reaching **50 questions** in **THA 114: Fundamentals of Dance** mark?",
+    "o": [
+      "It completes the first half (50 of 100 questions) for THA 114, covering foundational body mechanics, space, time, dynamics, composition, safety, and cultural dance in JSON format",
+      "It finishes all one hundred questions for THA 114 with fifty questions left over",
+      "It closes the JSON array permanently with a final bracket at question fifty",
+      "It switches the course to an unrelated subject with zero dance content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'level changes' (moving smoothly or sharply between floor/low, mid-level, and high/elevated positions) shape a dance phrase?",
+    "o": [
+      "Varying vertical height adds depth, contrast, and visual momentum so movement uses the full three-dimensional space rather than staying stuck at one height",
+      "Staying glued to one single height for every second of a dance makes vertical space richer",
+      "Level changes never affect visual depth, contrast, or spatial variety",
+      "Low and high levels only exist on multi-story ladders"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'spotting' (snapping or focusing the gaze smoothly during turns) helpful when turning in dance?",
+    "o": [
+      "Focusing on a fixed visual anchor helps orient balance, reduce dizziness, and align direction cleanly at the end of a turn",
+      "Rolling your eyes wildly in random circles during every turn prevents dizziness and improves balance",
+      "Visual focus never affects balance, orientation, or dizziness during turns",
+      "Dancers never turn around or rotate their bodies in dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'tempo modulation' (gradually speeding up or slowing down—accelerando or ritardando) in dance and music?",
+    "o": [
+      "Changing speed over time to build excitement, urgency, suspension, or calm resolution within a sequence",
+      "Keeping the exact same speed for all eternity with zero change in pace",
+      "Tempo modulation only happens inside electric fans on ceiling blades",
+      "Changing speed never alters tension, mood, or momentum in performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'joint articulation through the foot' (rolling through toes, ball, arch, and heel—or reversing on push-off) benefit movement?",
+    "o": [
+      "Articulating through the foot improves spring, shock absorption, balance control, and clean lines rather than slapping flat feet down heavily",
+      "Slapping flat heels onto hard wood with stiff ankles absorbs shock most gently",
+      "Feet have no joints or arches that articulate during stepping, rising, or landing",
+      "Footwork never affects balance, bounce, or landing safety"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'observing peers constructively' (watching classmates or ensemble members with attention and care) valuable in dance study?",
+    "o": [
+      "Watching others clarifies movement details, timing, spatial patterns, and shared challenges—helping you refine your own observation and execution",
+      "Watching peers perform never teaches anything about rhythm, spacing, or movement clarity",
+      "Constructive observation means mocking every classmate's mistake loudly during rehearsal",
+      "Dancers should never look at anyone else in the room during class"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In dance fundamentals, what is 'symmetry versus asymmetry' in body shape and group staging?",
+    "o": [
+      "Symmetry mirrors balanced or equal sides/arrangements, whereas asymmetry uses unequal, off-center, or contrasting shapes/placements to create dynamic tension and visual variety",
+      "Asymmetry means standing completely motionless in a straight row, while symmetry means falling over",
+      "There is zero visual difference between balanced mirroring and uneven/off-center design",
+      "Symmetry only applies to mirrors hanging in a bathroom"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'recovering safely from a mistake or slip' an important practical skill for performers?",
+    "o": [
+      "Staying calm, breathing, and rejoining phrasing or spacing smoothly keeps momentum alive and prevents a small slip from derailing an entire section",
+      "Panicking, freezing in tears, and stopping everyone else whenever one step feels off helps the show most",
+      "Small slips or timing hiccups never happen in live dance or theatre rehearsals",
+      "Recovery skills only apply to fixing flat bicycle tires"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'traditional rhythms and dance vocabularies' connect with contemporary or creative choreography in Theatre Arts?",
+    "o": [
+      "Rooting new ideas in traditional rhythms, gestures, or cultural sensibilities—while exploring fresh shapes, staging, or themes—creates rich dialogue between heritage and innovation",
+      "Traditional rhythms and contemporary choreography can never coexist in a single piece",
+      "Blending cultural heritage with creative movement always erases all meaning",
+      "Contemporary choreography forbids any connection to rhythm, culture, or storytelling"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clear beginning and ending (opening shape and final resolution)' important for a dance study or choreography?",
+    "o": [
+      "A clear entrance/opening establishes focus and mood, while a deliberate finish gives closure and resonance rather than trailing off aimlessly",
+      "Ending a dance by walking out mid-sentence while muttering about lunch gives strong artistic closure",
+      "How a dance starts or finishes never shapes audience attention or impact",
+      "Dances have no beginnings or endings because they last forever"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **60 questions** in **THA 114: Fundamentals of Dance** provide for your ongoing question bank?",
+    "o": [
+      "Sixty structured JSON questions covering level changes, spotting, tempo shifts, foot articulation, symmetry/asymmetry, recovery, and traditional-contemporary links",
+      "Zero questions about dance technique, composition, or performance habits",
+      "A closing bracket ] that ends the course permanently at question sixty",
+      "An unrelated list of plumbing fixtures with no connection to dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'body isolation' (moving one body part—such as shoulders, ribs, hips, head, or wrists—while keeping other parts relatively steady) enrich dance movement?",
+    "o": [
+      "Isolations add precision, rhythmic detail, and stylistic character by separating focal movements from a grounded or contrasting base",
+      "Isolating a shoulder means detaching your actual arm and rolling it across the stage floor",
+      "Body parts can never move independently of one another during dance or rhythm work",
+      "Isolations have zero effect on rhythmic clarity, control, or movement texture"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'spacing before starting a traveling combination' important in a rehearsal room or on stage?",
+    "o": [
+      "Checking clear lanes, obstacles, and distances before moving fast prevents collisions and lets everyone commit fully to travel steps",
+      "Starting full-speed leaps blindly into tight corners with zero space check always works smoothly",
+      "Room spacing and obstacles never affect safety during fast traveling sequences",
+      "Dancers never travel across space when learning combinations"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'motif' in dance composition?",
+    "o": [
+      "A short, distinct movement idea, gesture, shape, or rhythmic cell that recurs and develops across a dance work to give unity and identity",
+      "A printed receipt issued at a ticket booth after buying soda",
+      "A single random blink that happens once and never relates to any movement in the piece",
+      "Motifs only appear inside printed wallpaper patterns on bedroom walls"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'weight shift with intention' (committing weight cleanly onto the supporting leg rather than hovering halfway between feet) affect balance and turns?",
+    "o": [
+      "Full, clear weight transfer over the supporting base creates stability and power, whereas hesitant half-weight leaves a dancer off-balance and caught between steps",
+      "Hovering halfway between both feet with zero weight commitment makes every balance effortless",
+      "Weight placement over a supporting leg never affects stability or turn control",
+      "Dancers never shift weight from one foot to another"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'cultural respect when learning dances from traditions different from your own' important in Theatre Arts?",
+    "o": [
+      "Understanding context, meaning, appropriate settings, and source communities honors the living art form rather than reducing it to caricature or shallow imitation",
+      "Mocking or caricaturing another culture's traditional dance always shows deep respect",
+      "Traditional dances from other communities have no meaning, history, or context worth learning",
+      "Respect and accuracy never matter when studying or performing cultural movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'silence or natural ambient sound' (footsteps, breath, fabric rustle, or percussion) function alongside or instead of recorded music in dance?",
+    "o": [
+      "Natural sounds and quietness can heighten focus on breath, rhythm, weight, and dramatic tension—making every step and pause audible and deliberate",
+      "Recorded pop music is the only sound that can ever accompany dance or rhythm",
+      "Footsteps, breath, and fabric sound never exist when dancers move across a floor",
+      "Quiet moments in dance always mean the audience has fallen asleep"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'gradual progression in conditioning and stretching' safer than sudden extreme strain?",
+    "o": [
+      "Gradual progression allows muscles, tendons, and joints to adapt safely over time, lowering pull and strain risks compared to forcing sudden extremes",
+      "Yanking cold muscles violently to maximum stretch on day one prevents every strain",
+      "Muscles and tendons adapt instantly in one second regardless of how harshly they are pushed",
+      "Conditioning and stretching never affect physical readiness or injury prevention"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'spatial relationship' between two or more dancers on stage?",
+    "o": [
+      "How dancers are positioned and move relative to one another—such as near/far, side-by-side, in front/behind, meeting, parting, or mirroring",
+      "The distance in light-years between Earth and a distant galaxy",
+      "Dancers never relate to one another's position or movement in space",
+      "Spatial relationship only applies to parking cars inside a garage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'openness to feedback and self-correction' helpful for a student learning dance fundamentals?",
+    "o": [
+      "Clear, constructive feedback helps spot blind habits in posture, timing, or alignment early so you can refine technique efficiently",
+      "Refusing all feedback and repeating the exact same mistake forever builds rapid mastery",
+      "Posture, timing, and alignment never benefit from constructive observation or adjustment",
+      "Students already execute every movement flawlessly without needing practice or feedback"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **70 questions** in **THA 114: Fundamentals of Dance** provide as you head into the final three batches?",
+    "o": [
+      "Seventy structured JSON questions covering isolations, lane safety, motifs, weight commitment, cultural respect, sound/silence, conditioning, and spatial relationships",
+      "Zero questions about dance fundamentals, composition, or safety",
+      "A closing bracket ] that ends the course permanently at question seventy",
+      "An unrelated list of kitchen appliances with no connection to dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'breath initiation'—starting a movement on an inhale or exhale rather than from stiff muscle tension alone—change how a phrase looks and feels?",
+    "o": [
+      "Initiating movement with breath gives phrasing natural rise, release, flow, and organic life rather than looking stiff, jerky, or forced",
+      "Starting every movement by holding your breath and clenching your jaw makes phrasing look effortless and fluid",
+      "Breathing has zero connection to how smooth, stiff, or organic a movement looks",
+      "Dancers only inhale once every thirty minutes during rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'knowing where the audience sits (front, three-quarter, or arena/in-the-round)' important when shaping choreography?",
+    "o": [
+      "Sightlines determine how shapes, formations, facings, and levels read clearly to viewers—avoiding turning backs or hiding key action unintentionally",
+      "Audience seating position never affects how stage shapes, facings, or formations are seen",
+      "Every performance stage is viewed exclusively from a submarine below the floor",
+      "Dancers should never consider audience sightlines when arranging space or facing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'energy recovery' during and after an energetic dance sequence or performance?",
+    "o": [
+      "Using controlled breath, smart pacing, hydration, and post-dance rest/cool-down to restore stamina and prevent lingering exhaustion or strain",
+      "Collapsing on the floor without water or rest and refusing to breathe until the next morning",
+      "Energetic dancing never uses stamina, breath, or physical energy",
+      "Energy recovery means sprinting another three miles immediately after finishing a routine"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'polycentric or multi-part coordination' (moving arms, torso, head, or feet in complementary or contrasting rhythms/shapes) challenge and develop a dancer?",
+    "o": [
+      "It sharpens brain-body integration, rhythmic independence, and coordination so complex combinations feel clearer and more controllable over time",
+      "Moving more than one body part at once is physically impossible for human beings",
+      "Multi-part coordination never improves rhythmic control or motor skill",
+      "Dancers only ever move one single toenail during an entire dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'keeping rehearsal floors clean, dry, and clear of bags or props' an essential part of dance fundamentals?",
+    "o": [
+      "Spills, loose clutter, and slick spots create slip and trip hazards that can cause serious ankle, knee, or back injuries",
+      "Leaving water puddles and loose bags scattered across the floor makes turns safer and cleaner",
+      "Floor conditions and clutter never cause slips, trips, or falls during movement",
+      "Rehearsal rooms are only used for storing spare bricks and paint cans"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'development' (as opposed to mere repetition) in dance choreography?",
+    "o": [
+      "Expanding, transforming, inverting, fragmenting, or shifting a movement idea across space, time, or dynamics so it grows meaningfully rather than just repeating unchanged",
+      "Repeating the exact same four-count step unchanged four hundred times in a row",
+      "Development has no place in shaping movement ideas or choreography",
+      "Developing a dance means deleting every movement until the stage is empty"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'dance and dramatic character' connect within a Theatre Arts production?",
+    "o": [
+      "Posture, gait, tempo, weight, gesture, and spatial habits help express a character's status, mood, age, tension, or relationship on stage",
+      "Character traits have zero connection to posture, walk, pace, or physical movement",
+      "Actors and dancers never use body movement or physicality to portray character",
+      "Every character in every play walks with the exact same limp and posture"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'honoring cultural differences in rhythmic feel or groove' important when learning folk or traditional dances?",
+    "o": [
+      "Different traditions carry distinct weight, bounce, swing, or rhythmic feel—so listening closely to the music and culture avoids flattening every dance into one generic bounce",
+      "Every traditional dance on earth shares one identical rhythm with zero cultural nuance",
+      "Listening to rhythm and cultural feel ruins traditional dances",
+      "Groove and rhythmic weight never exist in traditional or folk movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'confidence built through preparation' differ from reckless overconfidence on stage?",
+    "o": [
+      "Preparation grounds poise in practice, spatial awareness, and readiness, whereas reckless overconfidence skips safety, cues, and care",
+      "Reckless overconfidence with zero preparation or safety checks always produces cleaner performances",
+      "Preparation has zero relationship to stage confidence or poise",
+      "Confidence and recklessness are identical words with no practical difference"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **80 questions** in **THA 114: Fundamentals of Dance** set up for your final two batches?",
+    "o": [
+      "Twenty questions remaining across Batch 9 (81–90) and Batch 10 (91–100, closing with ]) to complete all 100 questions for THA 114",
+      "Zero questions remaining in the course because question eighty finishes the entire bank",
+      "A requirement to restart from question one with no JSON formatting",
+      "An unrelated list of sports scores with no connection to dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'using different speeds within a single phrase' (such as a slow extension followed by a quick snap or step) make choreography more engaging?",
+    "o": [
+      "Varying speed inside a phrase creates anticipation, surprise, and dynamic texture so audiences stay attentive rather than predicting every beat identically",
+      "Moving at one identical speed with zero change ever creates dynamic contrast or suspense",
+      "Speed variations are physically impossible within a single dance phrase",
+      "Varying speed means stopping every clock inside the building"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'maintaining soft, responsive knees rather than locking joints backward' important during standing alignment and movement?",
+    "o": [
+      "Soft, aligned knees absorb shock, protect joint surfaces, and keep weight nimble and ready to respond—whereas hyperextended, locked knees stress joints and slow reaction",
+      "Hyperextending and locking knees backward makes every movement more elastic and injury-proof",
+      "Knee alignment has zero connection to shock absorption, posture, or joint safety",
+      "Human knees cannot bend or soften during dance training"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'counter-direction' (moving one body part or dancer in an opposite or contrasting direction to another) in dance?",
+    "o": [
+      "Creating tension, balance, or visual breadth by moving parts or dancers in opposing or contrasting directions rather than all moving in one identical line",
+      "Moving every limb and dancer in the exact same direction at all times",
+      "Counter-direction only applies to reversing water flow inside garden hoses",
+      "Opposing directions never create balance, breadth, or visual tension in dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'warming up ankles, calves, hips, and shoulders gradually' especially important before jumps, turns, or floor work?",
+    "o": [
+      "Targeted mobility and warmth prepare key load-bearing and expressive joints for range and force transfer, reducing sudden strain or stiffness",
+      "Jumping cold at full height on stiff joints without warming ankles or hips is always safer",
+      "Ankles, hips, and shoulders carry zero weight or movement during jumps, turns, or floor work",
+      "Warming up joints makes muscles freeze into solid ice"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'collaborating with musicians or percussionists in rehearsal' strengthen a dance piece?",
+    "o": [
+      "Dancers and musicians can shape cues, tempo shifts, dynamics, and breaks together so movement and sound support one another organically",
+      "Dancers and musicians should never speak, rehearse together, or coordinate cues before performance",
+      "Live musicians never adjust to dancers or choreography in rehearsal",
+      "Music and dance cannot share rhythm, mood, or timing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clarity of intention at the end of a movement phrase' (finishing the shape or breath cleanly rather than dropping posture abruptly) important?",
+    "o": [
+      "Finishing a phrase cleanly gives the movement weight, completeness, and visual polish so transitions feel deliberate rather than sloppy",
+      "Dropping posture and staring blankly at shoes at the end of every phrase makes movement look sharper",
+      "How a movement phrase ends never affects clarity, weight, or transitions",
+      "Dance phrases never end because dancers keep moving forever"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'space between dancers (negative space / open floor)' shape a stage picture?",
+    "o": [
+      "Open space around and between dancers frames shapes, creates breathing room, and highlights focal figures rather than crowding everyone into an unreadable knot",
+      "Cramming fifty dancers into a one-meter circle makes every individual shape clearer",
+      "Open space on stage has zero visual effect on stage composition or clarity",
+      "Negative space only exists in outer space above Earth's atmosphere"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'respecting personal boundaries and consent during partner or contact work' essential in dance classes and rehearsals?",
+    "o": [
+      "Clear communication, consent, and respect for comfort boundaries keep partner and group work safe, welcoming, and trust-based for everyone",
+      "Grabbing partners unexpectedly without warning or care builds deep rehearsal trust",
+      "Consent and respect have no place in partner or group physical movement",
+      "Dancers never touch or share weight with partners during rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'connecting movement to a clear story, theme, or mood' help Theatre Arts students bridge dance and drama?",
+    "o": [
+      "Linking physical technique with narrative, emotion, theme, or dramatic action helps movement serve storytelling and theatrical meaning rather than existing in isolation",
+      "Theme, mood, and dramatic meaning never connect to physical movement or dance in theatre",
+      "Theatre Arts forbids combining movement, rhythm, and dramatic story",
+      "Every dance in theatre must have zero connection to emotion or staging"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **90 questions** in **THA 114: Fundamentals of Dance** set up for your final batch?",
+    "o": [
+      "It leaves one final 10-question batch (Questions 91–100) closing with ] to complete all 100 questions for THA 114",
+      "It finishes the entire course with zero remaining questions left to generate",
+      "It requires deleting the first ninety questions before starting again",
+      "It switches the course to an unrelated subject with no JSON formatting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'honoring posture and shoulder/neck ease' important when moving arms or lifting gestures in dance?",
+    "o": [
+      "Releasing unnecessary jaw, neck, and shoulder tension keeps upper-body lines open, expressive, and comfortable rather than stiff or hunched",
+      "Clenching your jaw and hunching shoulders up to your ears makes arm gestures look effortless and graceful",
+      "Shoulder and neck tension never affect posture, stamina, or movement quality",
+      "Arms never lift or move in any dance style"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'exploring everyday human actions (walking, reaching, pushing, pulling, gathering, or turning) as raw movement material' help beginners start dancing?",
+    "o": [
+      "Familiar actions give beginners a natural starting point to observe weight, timing, space, and dynamics before shaping them into dance phrases",
+      "Everyday human actions have zero connection to movement, weight, space, or choreography",
+      "Beginners can never walk, reach, push, pull, or turn during movement study",
+      "Only impossible acrobatic flips qualify as movement material in dance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'respecting both solo focus and group timing' essential in ensemble choreography?",
+    "o": [
+      "Each dancer brings clear personal commitment and spatial accuracy while staying attuned to the group's shared pulse, spacing, and cues",
+      "Solo focus and group timing can never coexist in a dance ensemble",
+      "Group timing only matters when dancers sit silently in the audience",
+      "Dancers should never care about how their movement fits with the ensemble"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'retrograde' or 'reversing a sequence' as a simple movement exploration idea?",
+    "o": [
+      "Performing a short movement sequence backward from end to beginning to discover fresh transitions, angles, and surprises",
+      "Moving backward while wearing heavy winter boots on a frozen lake",
+      "Reversing a sequence never changes shapes, transitions, or movement flow",
+      "Retrograde only applies to setting digital wristwatches"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'caring for your body after rehearsal or performance (light stretching, rehydration, rest, and tending sore spots)' important?",
+    "o": [
+      "Post-session care supports muscle recovery, reduces lingering stiffness, and keeps you physically ready for the next class or performance",
+      "Ignoring fatigue, dehydration, and soreness completely after heavy physical work always speeds recovery",
+      "Post-rehearsal recovery never affects how your body feels the next day",
+      "Dancers never feel muscle fatigue or soreness after physical training"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'live rhythm and shared movement' build connection among peers in a Theatre Arts class?",
+    "o": [
+      "Moving and keeping rhythm together builds mutual trust, shared focus, playful energy, and collective presence across the group",
+      "Shared rhythm and group movement always make classmates dislike and avoid one another",
+      "Rhythm and movement never foster trust, energy, or group connection",
+      "Classmates never interact during practical dance or movement sessions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clarity over clutter' helpful when structuring a short foundational dance study?",
+    "o": [
+      "A few well-chosen movement ideas, clear spatial shapes, and deliberate shifts read far more strongly than cramming fifty random steps into thirty seconds",
+      "Cramming sixty unrelated movements into ten seconds without clear shapes or spacing always looks cleaner",
+      "Visual clarity and composition never affect how choreography is read or remembered",
+      "Choreography has no connection to structure, pacing, or visual clarity"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In **THA 114: Fundamentals of Dance**, how do 'technique, creativity, and cultural awareness' work together?",
+    "o": [
+      "Technique gives control and safety, creativity shapes original expression and composition, and cultural awareness grounds movement in living human context",
+      "Technique, creativity, and cultural context are completely unrelated and never support one another",
+      "Creativity requires abandoning all body control, rhythm, and safety",
+      "Cultural awareness has zero place in studying dance or performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the practical value of 'reviewing questions on alignment, space, time, dynamics, and safety' before an exam?",
+    "o": [
+      "It reinforces core terminology, movement principles, and practical safety habits so you can answer conceptual and applied questions with confidence",
+      "Reviewing core concepts never helps recall definitions, principles, or applications during tests",
+      "Exams in dance fundamentals only test car engine repair",
+      "Core terminology and movement principles never appear on course assessments"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does completing all **100 questions** in **THA 114: Fundamentals of Dance** accomplish for your question bank?",
+    "o": [
+      "It delivers a complete, standardized 100-question JSON bank covering body mechanics, space, time, dynamics, composition, safety, and cultural dance",
+      "It leaves the course unfinished with zero questions about dance",
+      "It produces unformatted plain text with no JSON objects or closing bracket",
+      "It deletes all previously generated questions from your bank"
+    ],
+    "a": 0
+  }
+]

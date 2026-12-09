@@ -16,7 +16,7 @@ body{margin:0;font-family:system-ui,sans-serif;color:#16263a;min-height:100vh;ba
 #top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.7)}
 #top b{font-size:18px;flex:1}
 #back{width:42px;height:42px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);color:#1a73e8;font-size:26px;cursor:pointer}
-.hidden{display:none}
+.hidden{display:none!important}
 .wrap{max-width:430px;margin:0 auto;padding:14px}
 .card{display:block;width:100%;box-sizing:border-box;text-align:left;background:rgba(255,255,255,.65);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8);border-radius:22px;padding:16px;margin:10px 0;box-shadow:0 8px 24px rgba(31,64,120,.10);color:#16263a;font:inherit;font-size:17px;font-weight:600;cursor:pointer}
 .card small{display:block;font-weight:400;color:#667;font-size:13px;margin-top:3px}
@@ -27,22 +27,101 @@ body{margin:0;font-family:system-ui,sans-serif;color:#16263a;min-height:100vh;ba
 .opt.sel{border-color:#1a73e8;background:#e8f0fe}.opt.ok{border-color:#2e9e5b;background:#e3f6ea}.opt.no{border-color:#d93025;background:#fdeaea}
 .bar{height:8px;border-radius:5px;background:rgba(26,115,232,.15);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#1a73e8,#5aa2ff)}
 h2{margin:8px 0}.muted{color:#667;font-size:14px}.big{font-size:46px;font-weight:800;text-align:center;margin:6px 0}
-/* New Feature Styles */
-.streak-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(255,140,0,.15);color:#e65c00;padding:4px 10px;border-radius:12px;font-weight:700;font-size:14px;margin-bottom:10px}
-.ach-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(26,115,232,.1);color:#1a73e8;padding:6px 12px;border-radius:12px;font-size:12px;font-weight:700;margin:4px 4px 0 0}
+
+/* Icons & Badges */
+.streak-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(255,140,0,.15);color:#e65c00;padding:6px 12px;border-radius:12px;font-weight:700;font-size:15px;margin-bottom:10px}
+.ach-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(26,115,232,.1);color:#1a73e8;padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin:4px 4px 0 0}
 .conf-row{display:flex;gap:8px;margin-top:12px;justify-content:center}
 .conf-btn{flex:1;padding:10px;border:2px solid transparent;border-radius:12px;font-weight:700;font-size:14px;cursor:pointer;background:rgba(255,255,255,.8);color:#16263a;transition:0.2s}
 .conf-btn.sure{border-color:#2e9e5b;color:#2e9e5b}
 .conf-btn.guess{border-color:#e65c00;color:#e65c00}
 .conf-btn:active{transform:scale(0.96)}
+
+/* Profile Setup */
+.form-group{margin-bottom:15px;text-align:left;}
+.form-group label{display:block;font-size:14px;font-weight:700;margin-bottom:5px;color:#16263a;}
+.form-group select{width:100%;padding:14px;border-radius:12px;border:2px solid rgba(26,115,232,.2);background:rgba(255,255,255,.9);font-size:16px;font-family:inherit;color:#16263a;appearance:none;outline:none;}
+.form-group select:focus{border-color:#1a73e8;}
+
+/* Menu & Modals */
+#menuBtn{width:42px;height:42px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);color:#1a73e8;font-size:22px;font-weight:bold;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);z-index:50;opacity:0;pointer-events:none;transition:opacity .3s;}
+.overlay.show{opacity:1;pointer-events:auto;}
+.modal{position:fixed;left:0;right:0;bottom:0;max-width:430px;margin:0 auto;background:#eef3fb;border-radius:24px 24px 0 0;z-index:60;padding:24px;box-sizing:border-box;transform:translateY(100%);transition:transform .3s cubic-bezier(.22,1,.36,1);box-shadow:0 -10px 40px rgba(0,0,0,.2);}
+.modal.show{transform:translateY(0);}
+.drag-handle{width:40px;height:5px;background:rgba(22,38,58,.2);border-radius:5px;margin:0 auto 15px auto;}
+.modal h2{margin-top:0;font-size:22px;text-align:center;}
+.modal p{text-align:center;color:#667;font-size:15px;margin-bottom:20px;}
+.modal-btns{display:flex;gap:10px;}
+.modal-btns .btn{margin:0;}
+
+/* Calendar */
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:15px;}
+.cal-d{aspect-ratio:1;background:rgba(26,115,232,.1);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#667;}
+.cal-d.active{background:#1a73e8;color:#fff;box-shadow:0 2px 6px rgba(26,115,232,.4);}
+.cal-d.today{border:2px solid #1a73e8;}
+
+/* Dark Mode */
+body.dark{color:#e8eefc;background:radial-gradient(circle at 18% 0%,rgba(0,112,209,.38) 0,transparent 45%),radial-gradient(circle at 92% 28%,rgba(96,64,220,.30) 0,transparent 42%),radial-gradient(circle at 28% 100%,rgba(0,168,225,.22) 0,transparent 50%),#070b16;background-attachment:fixed;background-size:150% 150%;animation:ambient 26s ease-in-out infinite alternate}
+@keyframes ambient{0%{background-position:0% 0%}100%{background-position:100% 100%}}
+body.dark #top{background:rgba(8,13,28,.62);border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 4px 24px rgba(0,0,0,.4)}
+body.dark #top b,body.dark h2,body.dark .big{color:#fff}
+body.dark #back,body.dark #mode,body.dark #menuBtn{background:rgba(255,255,255,.10);color:#fff}
+body.dark .muted{color:#9fb0d0}
+body.dark .card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#e8eefc;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .18s,box-shadow .18s,border-color .18s}
+body.dark .card small{color:#9fb0d0}
+body.dark .card:active,body.dark .card:focus-visible{transform:scale(1.02);border-color:rgba(255,255,255,.9);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 12px 40px rgba(0,112,209,.5);outline:none}
+@media (hover:hover){body.dark .card:hover{transform:scale(1.02);border-color:rgba(255,255,255,.9);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 12px 40px rgba(0,112,209,.5)}}
+body.dark .hero{background:linear-gradient(135deg,#0070d1,#3a1fa8);border-color:rgba(255,255,255,.25);color:#fff}
+body.dark .hero small{color:#cfe0ff}
+body.dark .btn{background:linear-gradient(135deg,#0070d1,#2f9bff);box-shadow:0 6px 22px rgba(0,112,209,.5)}
+body.dark .opt{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#e8eefc}
+body.dark .opt.sel{border-color:#fff;background:rgba(0,112,209,.38)}
+body.dark .bar{background:rgba(255,255,255,.12)}
+body.dark .bar i{background:linear-gradient(90deg,#0070d1,#5cc0ff)}
+body.dark .conf-btn{background:rgba(255,255,255,.1);color:#fff}
+body.dark .streak-badge{background:rgba(255,140,0,.2);color:#ff9f43}
+body.dark .ach-badge{background:rgba(0,112,209,.2);color:#5cc0ff}
+body.dark .form-group label{color:#e8eefc;}
+body.dark .form-group select{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff;}
+body.dark .modal{background:#0c1324;box-shadow:0 -10px 40px rgba(0,0,0,.6);}
+body.dark .drag-handle{background:rgba(255,255,255,.2);}
+body.dark .modal p{color:#9fb0d0;}
+body.dark .cal-d{background:rgba(255,255,255,.05);color:#667;}
+body.dark .cal-d.active{background:#0070d1;color:#fff;border-color:transparent;}
+body.dark .cal-d.today{border-color:#5cc0ff;}
+@media (prefers-reduced-motion:reduce){body.dark{animation:none}}
 </style></head>
 <body>
+
 <div id="top">
   <button id="back" class="hidden">&#8249;</button>
   <b id="title">Past Questions</b>
   <span id="timer" class="muted"></span>
+  <button id="menuBtn" class="hidden">&#8942;</button>
 </div>
+
 <div class="wrap" id="app"></div>
+
+<!-- MENU DRAWER -->
+<div id="menuOverlay" class="overlay"></div>
+<div id="menuDrawer" class="modal">
+  <div class="drag-handle"></div>
+  <div id="menuContent"></div>
+  <button class="btn" style="background:rgba(22,38,58,.1);color:#16263a;box-shadow:none;margin-top:20px;" onclick="closeMenu()">Close Menu</button>
+</div>
+
+<!-- DAILY 10 MODAL -->
+<div id="dailyOverlay" class="overlay"></div>
+<div id="dailyModal" class="modal">
+  <div class="drag-handle"></div>
+  <h2>🔥 Daily 10 Challenge</h2>
+  <p>Answer 10 questions from your department to keep your streak alive!</p>
+  <div class="modal-btns">
+    <button class="btn" style="background:rgba(22,38,58,.1);color:#16263a;box-shadow:none;" onclick="closeDaily()">Not now</button>
+    <button class="btn" id="dailyStartBtn">Start</button>
+  </div>
+</div>
 
 <!-- APP LOGIC -->
 <script>
@@ -54,13 +133,99 @@ function key(c){return c.toLowerCase().replace(/[^a-z0-9]/g,"");}
 function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
 function stopTimer(){if(tm){clearInterval(tm);tm=null;}$("timer").textContent="";}
 function go(view,title){stack.push({view:view,title:title});draw();}
-function draw(){stopTimer();var s=stack[stack.length-1];$("title").textContent=s.title;$("back").classList.toggle("hidden",stack.length<2);var a=$("app");a.innerHTML="";s.view(a);window.scrollTo(0,0);}
+function draw(){stopTimer();var s=stack[stack.length-1];$("title").textContent=s.title;$("back").classList.toggle("hidden",stack.length<2);$("menuBtn").classList.toggle("hidden",stack.length>1);var a=$("app");a.innerHTML="";s.view(a);window.scrollTo(0,0);}
 $("back").onclick=function(){if(stack.length>1){stack.pop();draw();}};
 function card(a,t,sub,fn,cls){var b=h("button","card"+(cls?" "+cls:""),t);if(sub)b.appendChild(h("small",null,sub));b.onclick=fn;a.appendChild(b);}
+
+/* --- MENU & MODAL LOGIC --- */
+$("menuBtn").onclick = function() {
+  var profile = store("user_profile");
+  var ach = store("ach") || [];
+  var acts = store("activity_log") || [];
+  
+  var c = $("menuContent");
+  c.innerHTML = "";
+  
+  // Profile Section
+  if (profile) {
+    c.appendChild(h("h2", null, "👤 My Profile"));
+    var pText = h("p", null, profile.deptName + " • " + profile.level + " Level");
+    pText.style.marginBottom = "10px";
+    c.appendChild(pText);
+    var editBtn = h("button", "btn", "Edit Profile");
+    editBtn.style.background = "rgba(22,38,58,.1)"; editBtn.style.color = "#16263a"; editBtn.style.boxShadow = "none";
+    editBtn.onclick = function() { closeMenu(); setupProfile($("app")); };
+    c.appendChild(editBtn);
+  }
+
+  // Calendar Section
+  c.appendChild(h("h2", null, "📅 Study Activity"));
+  var calWrap = h("div", "cal-grid");
+  // Get last 28 days
+  for (var i=27; i>=0; i--) {
+    var d = new Date(Date.now() - i * 86400000);
+    var dStr = d.toDateString();
+    var isActive = acts.indexOf(dStr) !== -1;
+    var isToday = dStr === new Date().toDateString();
+    
+    var box = h("div", "cal-d" + (isActive?" active":"") + (isToday?" today":""));
+    box.textContent = d.getDate();
+    calWrap.appendChild(box);
+  }
+  c.appendChild(calWrap);
+  
+  // Achievements Section
+  c.appendChild(h("h2", null, "🏆 Achievements"));
+  if (ach.length === 0) {
+    c.appendChild(h("p", null, "No badges yet. Keep practising!"));
+  } else {
+    var aWrap = h("div");
+    ach.forEach(function(a) {
+      if (a === "first") aWrap.innerHTML += '<span class="ach-badge">🏆 First Quiz</span>';
+      if (a === "streak3") aWrap.innerHTML += '<span class="ach-badge">🔥 3-Day Streak</span>';
+      if (a === "perfect") aWrap.innerHTML += '<span class="ach-badge">🎯 Perfect Score</span>';
+    });
+    c.appendChild(aWrap);
+  }
+
+  $("menuDrawer").classList.add("show");
+  $("menuOverlay").classList.add("show");
+};
+
+function closeMenu() {
+  $("menuDrawer").classList.remove("show");
+  $("menuOverlay").classList.remove("show");
+}
+$("menuOverlay").onclick = closeMenu;
+
+function showDailyPopup() {
+  $("dailyModal").classList.add("show");
+  $("dailyOverlay").classList.add("show");
+}
+function closeDaily() {
+  $("dailyModal").classList.remove("show");
+  $("dailyOverlay").classList.remove("show");
+}
+$("dailyOverlay").onclick = closeDaily;
+$("dailyStartBtn").onclick = function() {
+  closeDaily();
+  var p = store("user_profile");
+  startDaily10(p);
+};
 
 /* --- PROGRESS & STREAK LOGIC --- */
 function updateStreak() {
   var today = new Date().toDateString();
+  
+  // Log activity for calendar
+  var acts = store("activity_log") || [];
+  if (acts.indexOf(today) === -1) {
+    acts.push(today);
+    // Keep only last 60 days to save space
+    if (acts.length > 60) acts = acts.slice(acts.length - 60);
+    store("activity_log", acts);
+  }
+
   var s = store("streak") || { last: null, count: 0 };
   if (s.last === today) return s.count;
   
@@ -70,7 +235,7 @@ function updateStreak() {
   
   s.last = today;
   store("streak", s);
-  checkAchievements(); // Check if streak unlocks a badge
+  checkAchievements();
   return s.count;
 }
 
@@ -78,21 +243,97 @@ function checkAchievements() {
   var ach = store("ach") || [];
   var unlocked = false;
   
-  // 1. First Quiz
   if (store("total_quizzes") >= 1 && ach.indexOf("first") === -1) { ach.push("first"); unlocked = true; }
-  
-  // 2. Streak 3
   var s = store("streak");
   if (s && s.count >= 3 && ach.indexOf("streak3") === -1) { ach.push("streak3"); unlocked = true; }
-  
-  // 3. Perfect Score
   if (store("perfect_score") && ach.indexOf("perfect") === -1) { ach.push("perfect"); unlocked = true; }
   
   if (unlocked) store("ach", ach);
 }
 
+/* --- PROFILE SETUP --- */
+function setupProfile(a) {
+  a.innerHTML = "";
+  a.appendChild(h("h2", null, "Welcome! 👋"));
+  a.appendChild(h("p", "muted", "Tell us about yourself so we can personalize your Daily 10 Challenge. This stays on your phone."));
+
+  var fGroup = h("div", "form-group"); fGroup.appendChild(h("label", null, "Faculty"));
+  var fSel = h("select"); fSel.id = "selFac";
+  fSel.innerHTML = '<option value="">-- Select Faculty --</option>';
+  DATA.faculties.forEach(function(f, i) { fSel.innerHTML += '<option value="'+i+'">'+f.name+'</option>'; });
+  fGroup.appendChild(fSel); a.appendChild(fGroup);
+
+  var dGroup = h("div", "form-group"); dGroup.appendChild(h("label", null, "Department"));
+  var dSel = h("select"); dSel.id = "selDept"; dSel.disabled = true;
+  dSel.innerHTML = '<option value="">-- Select Faculty First --</option>';
+  dGroup.appendChild(dSel); a.appendChild(dGroup);
+
+  var lGroup = h("div", "form-group"); lGroup.appendChild(h("label", null, "Level"));
+  var lSel = h("select"); lSel.id = "selLvl"; lSel.disabled = true;
+  lSel.innerHTML = '<option value="">-- Select Department First --</option>';
+  lGroup.appendChild(lSel); a.appendChild(lGroup);
+
+  var saveBtn = h("button", "btn", "Save Profile");
+  saveBtn.disabled = true;
+  saveBtn.style.opacity = "0.5";
+  saveBtn.onclick = function() {
+    var fIdx = fSel.value, dIdx = dSel.value, lvl = lSel.value;
+    if(fIdx===""||dIdx===""||lvl==="") return;
+    var p = { 
+      facName: DATA.faculties[fIdx].name, 
+      deptName: DATA.faculties[fIdx].departments[dIdx].name, 
+      level: lvl,
+      facIdx: fIdx, deptIdx: dIdx
+    };
+    store("user_profile", p);
+    stack = [{view: home, title: "Past Questions"}];
+    draw();
+  };
+  a.appendChild(saveBtn);
+
+  fSel.onchange = function() {
+    dSel.innerHTML = '<option value="">-- Select Department --</option>';
+    lSel.innerHTML = '<option value="">-- Select Department First --</option>';
+    lSel.disabled = true; saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
+    if(fSel.value === "") { dSel.disabled = true; return; }
+    dSel.disabled = false;
+    var fac = DATA.faculties[fSel.value];
+    fac.departments.forEach(function(d, i) { dSel.innerHTML += '<option value="'+i+'">'+d.name+'</option>'; });
+  };
+
+  dSel.onchange = function() {
+    lSel.innerHTML = '<option value="">-- Select Level --</option>';
+    saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
+    if(dSel.value === "") { lSel.disabled = true; return; }
+    lSel.disabled = false;
+    var fac = DATA.faculties[fSel.value];
+    var dept = fac.departments[dSel.value];
+    var levels = dept.levels;
+    if (!levels) {
+      levels = [];
+      for(var i=1; i<=(fac.levelCount||4); i++) levels.push({level: i*100});
+    }
+    levels.forEach(function(l) { lSel.innerHTML += '<option value="'+l.level+'">'+l.level+' Level</option>'; });
+  };
+
+  lSel.onchange = function() {
+    if(lSel.value === "") { saveBtn.disabled = true; saveBtn.style.opacity = "0.5"; return; }
+    saveBtn.disabled = false; saveBtn.style.opacity = "1";
+  };
+}
+
 /* --- HOME SCREEN --- */
 function home(a){
+ var profile = store("user_profile");
+ if (!profile) { setupProfile(a); return; }
+
+ // Show Daily 10 popup once per day
+ var todayStr = new Date().toDateString();
+ var dailyDone = store("daily_10_date") === todayStr;
+ if (!dailyDone) {
+   setTimeout(showDailyPopup, 500);
+ }
+
  var streakCount = updateStreak();
  if (streakCount > 0) {
    var sb = h("div", "streak-badge");
@@ -101,14 +342,6 @@ function home(a){
  }
 
  a.appendChild(h("p","muted","Pick where you want to practise. No sign-up needed."));
- 
- // Daily 10 Challenge
- var todayStr = new Date().toDateString();
- var dailyDone = store("daily_10_date") === todayStr;
- card(a, "Daily 10 Challenge", dailyDone ? "Completed for today! Come back tomorrow." : "10 random questions from any course", function(){
-   if(dailyDone) return alert("You already completed today's challenge. Keep your streak alive tomorrow!");
-   startDaily10();
- }, "hero");
 
  card(a,"General Studies (GST & ENT)",DATA.gst.courses.length+" courses for every student",function(){go(function(x){list(x,DATA.gst.courses);},"GST & ENT");});
  
@@ -142,7 +375,6 @@ function coursePage(a,c){
  var b2=h("button","btn","Exam mode (timed)");b2.onclick=function(){start(c,"exam");};
  a.appendChild(b1);a.appendChild(b2);
  
- // Weak Spots Tracker
  var ws = store("weak_"+key(c.code)) || [];
  if (ws.length > 0) {
    var b3 = h("button","btn","Review Weak Spots (" + ws.length + ")");
@@ -156,7 +388,7 @@ function coursePage(a,c){
  a.appendChild(h("p","muted","Reading materials: coming soon."));
 }
 
-/* --- START LOGIC (Spaced Rep & Weak Spots) --- */
+/* --- START LOGIC --- */
 async function start(c,mode){
  var a=$("app");a.innerHTML="";a.appendChild(h("p","muted","Loading questions..."));
  var bank=null;
@@ -169,12 +401,10 @@ async function start(c,mode){
  var qs = [];
  
  if (mode === "weak") {
-   // Load ONLY weak questions
    qs = weak.map(function(i){ return bank[i]; }).filter(Boolean);
-   if(qs.length === 0) return coursePage(a, c); // fallback if empty
+   if(qs.length === 0) return coursePage(a, c);
    qs = shuffle(qs);
  } else {
-   // Normal logic (mixed spaced repetition)
    var idx=bank.map(function(_,i){return i;});
    var fresh=shuffle(idx.filter(function(i){return seen.indexOf(i)<0;}));
    var old=shuffle(idx.filter(function(i){return seen.indexOf(i)>=0;}));
@@ -183,7 +413,6 @@ async function start(c,mode){
    qs = pick.map(function(i){return bank[i];});
  }
  
- // Attach original bank indices for tracking
  qs = qs.map(function(q){
    var realIdx = bank.indexOf(q);
    return { q: q.q, e: q.e||"", o: shuffle(q.o.map(function(t,j){return{t:t,ok:j===q.a};})), idx: realIdx, course: c.code };
@@ -192,25 +421,33 @@ async function start(c,mode){
  quiz(c, mode, qs);
 }
 
-/* --- DAILY 10 LOGIC --- */
-async function startDaily10() {
-  var a = $("app"); a.innerHTML=""; a.appendChild(h("p","muted","Fetching today's challenge..."));
-  var allQs = [];
+/* --- SMART DAILY 10 LOGIC --- */
+async function startDaily10(profile) {
+  var a = $("app"); a.innerHTML=""; a.appendChild(h("p","muted","Building your personalized challenge..."));
+  var myCourses = [];
   
-  // Gather all courses from all departments
-  var allCourses = DATA.gst.courses.slice();
-  DATA.faculties.forEach(function(f) {
-    if(f.common) allCourses = allCourses.concat(f.common.courses);
-    f.departments.forEach(function(d) {
-      if(d.levels) d.levels.forEach(function(l){ allCourses = allCourses.concat(l.courses); });
-    });
-  });
+  var fac = DATA.faculties[profile.facIdx];
+  var dept = fac.departments[profile.deptIdx];
+  
+  if (dept && dept.levels) {
+    var lvlObj = dept.levels.find(function(l){ return l.level == profile.level; });
+    if (lvlObj && lvlObj.courses) {
+      myCourses = lvlObj.courses;
+    }
+  }
+  
+  if (myCourses.length === 0 && fac.common && fac.common.courses) {
+    myCourses = fac.common.courses;
+  }
+  if (myCourses.length === 0) {
+    myCourses = DATA.gst.courses;
+  }
 
-  // Fetch 2 random questions from 5 random courses
-  allCourses = shuffle(allCourses).slice(0, 5);
+  var allQs = [];
+  var selectedCourses = shuffle(myCourses).slice(0, 5);
   
-  for (var i=0; i<allCourses.length; i++) {
-    var c = allCourses[i];
+  for (var i=0; i<selectedCourses.length; i++) {
+    var c = selectedCourses[i];
     try {
       var r = await fetch("data/q/"+key(c.code)+".json");
       if(r.ok) {
@@ -227,7 +464,9 @@ async function startDaily10() {
   }
   
   if (allQs.length === 0) {
-    a.innerHTML = "Could not load questions for today.";
+    a.innerHTML = "";
+    a.appendChild(h("h2", null, "No Questions Yet"));
+    a.appendChild(h("p", "muted", "We don't have questions for your courses yet. Try selecting a different level or check back later!"));
     return;
   }
   
@@ -271,7 +510,6 @@ function quiz(c, mode, qs){
         ans[i]=j;
         [].forEach.call(box.children,function(x,k){x.classList.toggle("sel",k===j);});
       } else {
-        // Practice / Weak / Daily mode: Instant feedback
         if(ans[i]!=null) return; 
         ans[i]=j;
         [].forEach.call(box.children,function(x,k){
@@ -280,7 +518,6 @@ function quiz(c, mode, qs){
         });
         if(q.e) box.appendChild(h("p","muted",q.e));
         
-        // Confidence UI
         var cRow = h("div","conf-row");
         cRow.innerHTML = '<div style="width:100%;text-align:center;font-size:13px;color:#667;margin-bottom:5px;">Did you know this?</div>';
         
@@ -301,7 +538,6 @@ function quiz(c, mode, qs){
   var nxt=h("button","btn",last?"Finish":"Next");
   nxt.onclick=function(){
    if(!last){
-     // If practice mode, require an answer before moving
      if(mode!=="exam" && ans[i]==null) return alert("Please select an answer.");
      i++; show();
    } else {
@@ -324,7 +560,6 @@ function quiz(c, mode, qs){
 function result(c, mode, qs, ans, conf){
  var a=$("app");a.innerHTML="";var s=0;
  
- // Increment total quizzes taken
  store("total_quizzes", (store("total_quizzes")||0) + 1);
 
  qs.forEach(function(q,i){ if(ans[i]!=null && q.o[ans[i]].ok) s++; });
@@ -332,13 +567,11 @@ function result(c, mode, qs, ans, conf){
  
  if (p === 100) store("perfect_score", true);
  
- // Save Best Score (only for standard courses, not Daily 10)
  if (mode !== "daily") {
    var k="best_"+key(c.code)+"_"+mode, b=store(k);
    if(b==null||p>b) store(k,p);
  }
  
- // Update Weak Spots Logic
  if (mode !== "exam") {
    var wsKey = "weak_" + key(c.code);
    var ws = store(wsKey) || [];
@@ -347,10 +580,8 @@ function result(c, mode, qs, ans, conf){
      var wasGuessed = conf[i] === "guess";
      
      if (isCorrect && !wasGuessed) {
-       // Mastered it! Remove from weak spots
        ws = ws.filter(function(idx){ return idx !== q.idx; });
      } else {
-       // Missed it or Guessed it! Add to weak spots
        if (ws.indexOf(q.idx) === -1) ws.push(q.idx);
      }
    });
@@ -362,27 +593,12 @@ function result(c, mode, qs, ans, conf){
  a.appendChild(h("div","big",s+" / "+qs.length));
  a.appendChild(h("p","muted",p+"% - "+(p>=70?"Great work!":p>=50?"Good effort. Keep practising.":"Keep practising, you will improve.")));
  
- // Show Achievements unlocked
- var ach = store("ach") || [];
- if (ach.length > 0) {
-   var achWrap = h("div", "ach-wrap");
-   achWrap.style.textAlign = "center";
-   achWrap.style.marginBottom = "15px";
-   ach.forEach(function(a) {
-     if (a === "first") achWrap.innerHTML += '<span class="ach-badge">🏆 First Quiz</span>';
-     if (a === "streak3") achWrap.innerHTML += '<span class="ach-badge">🔥 3-Day Streak</span>';
-     if (a === "perfect") achWrap.innerHTML += '<span class="ach-badge">🎯 Perfect Score</span>';
-   });
-   a.appendChild(achWrap);
- }
- 
  if (mode === "daily") {
    a.appendChild(h("p","muted","Come back tomorrow to keep your streak going!"));
  } else {
    var again=h("button","btn","Try again");again.onclick=function(){ if(mode==="weak") coursePage(a,c); else start(c,mode); };a.appendChild(again);
  }
  
- // Review
  a.appendChild(h("h2",null,"Review your answers"));
  qs.forEach(function(q,i){
    var ok=ans[i]!=null&&q.o[ans[i]].ok,d=h("div","card");
@@ -397,7 +613,13 @@ function result(c, mode, qs, ans, conf){
 
 /* --- INIT --- */
 fetch("data/courses.json").then(function(r){return r.json();}).then(function(d){
-  DATA=d;stack=[{view:home,title:"Past Questions"}];draw();
+  DATA=d;
+  if (store("user_profile")) {
+    stack=[{view:home,title:"Past Questions"}];
+  } else {
+    stack=[{view:setupProfile,title:"Welcome"}];
+  }
+  draw();
 })
 .catch(function(){$("app").textContent="Could not load. Check your internet and reload.";});
 </script>
@@ -432,27 +654,6 @@ fetch("data/courses.json").then(function(r){return r.json();}).then(function(d){
  var st=document.createElement("style");
  st.textContent=`
 #mode{width:42px;height:42px;padding:0;margin:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);font-size:20px;cursor:pointer}
-body.dark{color:#e8eefc;background:radial-gradient(circle at 18% 0%,rgba(0,112,209,.38) 0,transparent 45%),radial-gradient(circle at 92% 28%,rgba(96,64,220,.30) 0,transparent 42%),radial-gradient(circle at 28% 100%,rgba(0,168,225,.22) 0,transparent 50%),#070b16;background-attachment:fixed;background-size:150% 150%;animation:ambient 26s ease-in-out infinite alternate}
-@keyframes ambient{0%{background-position:0% 0%}100%{background-position:100% 100%}}
-body.dark #top{background:rgba(8,13,28,.62);border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 4px 24px rgba(0,0,0,.4)}
-body.dark #top b,body.dark h2,body.dark .big{color:#fff}
-body.dark #back,body.dark #mode{background:rgba(255,255,255,.10);color:#fff}
-body.dark .muted{color:#9fb0d0}
-body.dark .card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#e8eefc;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .18s,box-shadow .18s,border-color .18s}
-body.dark .card small{color:#9fb0d0}
-body.dark .card:active,body.dark .card:focus-visible{transform:scale(1.02);border-color:rgba(255,255,255,.9);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 12px 40px rgba(0,112,209,.5);outline:none}
-@media (hover:hover){body.dark .card:hover{transform:scale(1.02);border-color:rgba(255,255,255,.9);box-shadow:0 0 0 2px rgba(255,255,255,.9),0 12px 40px rgba(0,112,209,.5)}}
-body.dark .hero{background:linear-gradient(135deg,#0070d1,#3a1fa8);border-color:rgba(255,255,255,.25);color:#fff}
-body.dark .hero small{color:#cfe0ff}
-body.dark .btn{background:linear-gradient(135deg,#0070d1,#2f9bff);box-shadow:0 6px 22px rgba(0,112,209,.5)}
-body.dark .opt{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#e8eefc}
-body.dark .opt.sel{border-color:#fff;background:rgba(0,112,209,.38)}
-body.dark .bar{background:rgba(255,255,255,.12)}
-body.dark .bar i{background:linear-gradient(90deg,#0070d1,#5cc0ff)}
-body.dark .conf-btn{background:rgba(255,255,255,.1);color:#fff}
-body.dark .streak-badge{background:rgba(255,140,0,.2);color:#ff9f43}
-body.dark .ach-badge{background:rgba(0,112,209,.2);color:#5cc0ff}
-@media (prefers-reduced-motion:reduce){body.dark{animation:none}}
 `;
  document.head.appendChild(st);
  var b=document.createElement("button");b.id="mode";b.setAttribute("aria-label","Switch between dark and light mode");

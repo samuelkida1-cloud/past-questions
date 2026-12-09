@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "What is the primary focus of 'human anatomy and physiology of the performing arts' for actors, dancers, musicians, and vocalists?",
+    "o": [
+      "Understanding how body structures—muscles, bones, joints, breath, voice, and nervous control—function and adapt during physical, vocal, and expressive performance",
+      "Memorizing hospital billing codes while ignoring movement, voice, or breath",
+      "Treating the performer's body as an unchangeable machine with zero need for care or recovery",
+      "Replacing all vocal, physical, and movement rehearsal with silent reading"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'anatomy' and 'physiology' complement each other in studying the performing body?",
+    "o": [
+      "Anatomy examines physical structures and arrangement (such as bones, joints, lungs, and vocal folds), while physiology examines how those structures work, move, and respond in action",
+      "Anatomy only studies outer stage curtains, while physiology studies ticket prices",
+      "Anatomy and physiology are identical words with zero distinction between structure and function",
+      "Physiology only applies to car engines and never to human muscles, breath, or joints"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'diaphragmatic and ribcage breath support' vital for stage projection, vocal stamina, and sustained movement?",
+    "o": [
+      "Coordinated breath intake and controlled airflow steady vocal fold vibration, support phrasing, and supply oxygen without straining the throat or neck",
+      "Holding breath rigidly in the throat and clenching the neck makes vocal projection effortless and tireless",
+      "Breathing has zero connection to vocal projection, endurance, or physical control",
+      "Performers only breathe once every twenty minutes during long stage scenes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of 'muscles and joints' in producing controlled movement and posture?",
+    "o": [
+      "Muscles generate force by contracting and releasing while joints provide articulation, mobility, or stability across bones to shape posture, travel, and gesture",
+      "Bones move completely on their own without any muscle pull or joint articulation",
+      "Joints are rigid welded metal rods that never bend, rotate, or absorb load",
+      "Muscles only exist inside the tongue and never connect to limbs or posture"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should vocalists and actors avoid 'throat tension and vocal forcing' when projecting speech or singing?",
+    "o": [
+      "Excessive throat squeezing and hard glottal slamming strain laryngeal tissues, tire the voice quickly, and risk hoarseness or injury—whereas breath and resonance carry sound cleanly",
+      "Squeezing the throat as tightly as possible with dry vocal cords always creates rich, effortless projection",
+      "Vocal folds never vibrate or experience fatigue during loud speaking or singing",
+      "Breath support and resonance have zero effect on vocal clarity or endurance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'the spine' contribute to posture, shock absorption, and expressive range in performance?",
+    "o": [
+      "The curved, segmented spine supports upright balance, absorbs impact, protects neural pathways, and allows bending, twisting, and articulation when aligned well",
+      "The spine is a single unbending broomstick with zero curves or segmented vertebrae",
+      "Spinal posture never affects balance, shock absorption, or upper-body freedom",
+      "Performers have no spine during seated, kneeling, or standing scenes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'hydration and rest' important for both vocal folds and working muscles?",
+    "o": [
+      "Hydration keeps mucosal tissues moist and supports cellular/metabolic function, while rest allows tissue repair and recovery after physical or vocal load",
+      "Dehydrating the throat and skipping sleep completely always speeds up muscle and vocal recovery",
+      "Water and rest never affect vocal comfort, elasticity, or muscle fatigue",
+      "Muscles and vocal folds never experience wear, dryness, or fatigue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'neuromuscular coordination' in acting, dance, or musical performance?",
+    "o": [
+      "Communication between the nervous system and muscles that times, grades, and coordinates movement, balance, and precision smoothly",
+      "Random muscle twitches disconnected from attention, timing, or sensory feedback",
+      "A process that happens only inside television remote controls",
+      "Neuromuscular control never improves with focused practice or awareness"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'gradual warm-up of voice and body' safer and more effective than jumping straight into peak exertion?",
+    "o": [
+      "Gradual warm-up increases circulation, tissue pliability, and coordinated readiness—lowering strain risk and improving responsiveness during high-demand work",
+      "Jumping cold into maximum strain, high belts, and deep leaps always prevents injury",
+      "Warm-ups have zero physiological effect on blood flow, tissue readiness, or injury risk",
+      "Performers only warm up by drinking boiling soup in silence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **10 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** establish for your question bank?",
+    "o": [
+      "An opening batch covering structure vs. function, breath support, joints/muscles, vocal care, spine, hydration/rest, coordination, and warm-up in JSON format",
+      "Zero questions about anatomy, physiology, breath, or vocal/physical performance",
+      "A closing bracket ] that ends the course permanently at question ten",
+      "An unrelated list of carpentry tools with no connection to human anatomy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In phonation and vocal production, what happens when 'vocal folds' (vocal cords) vibrate in a balanced airflow?",
+    "o": [
+      "Controlled subglottic air pressure sets the vocal folds into regular vibration, producing clear pitched/voiced sound that resonators shape into speech or song",
+      "The vocal folds turn into solid brass trumpets that never vibrate or use airflow",
+      "Airflow never passes between or near the vocal folds during speaking or singing",
+      "Vocal pitch only comes from blinking the eyes rapidly"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'pelvic and core stability' helpful for balance, posture, and physical control in performance?",
+    "o": [
+      "A steady pelvic and trunk center transfers force smoothly between lower and upper body while protecting the lower back during twists, lifts, and shifts",
+      "Collapsing the pelvis and lower back loosely with zero trunk support prevents every back strain",
+      "The pelvis and torso never transfer force or affect balance during movement",
+      "Core stability only matters when lying completely motionless in a submarine"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'articulation structures'—such as the tongue, lips, jaw, soft palate, and teeth—shape raw vocal sound?",
+    "o": [
+      "They sculpt resonant sound into distinct consonants and vowels for clear, intelligible speech and expressive singing",
+      "Articulation structures only exist to hold chewing gum inside a pocket",
+      "Tongue, lips, and jaw never affect clarity of consonants, vowels, or speech intelligibility",
+      "Speech clarity comes exclusively from squinting at the stage lights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'joint range balanced with muscular control' essential around shoulders, hips, knees, and ankles?",
+    "o": [
+      "Active muscle control guides joints cleanly through available range and absorbs load safely, reducing instability or strain compared to passive looseness alone",
+      "Floppy, uncontrolled joints without muscle support always prevent sprains and instability",
+      "Shoulders, hips, knees, and ankles never experience load or movement stress",
+      "Muscular control has zero connection to joint stability or movement safety"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'proprioception' (kinesthetic awareness) in performing arts anatomy and physiology?",
+    "o": [
+      "The body's sensory awareness of limb position, muscle tension, joint angle, and balance in space—often without needing to stare directly at every body part",
+      "The ability to read minds across three galaxies using only your elbows",
+      "Proprioception only exists inside digital cameras and never in human nerves or muscles",
+      "Dancers and actors have zero sensory awareness of balance, posture, or limb position"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should performers avoid 'locking knees or hyperextending joints under load' during standing or movement?",
+    "o": [
+      "Locking joints stresses joint capsules and ligaments while reducing shock absorption and nimble weight responsiveness",
+      "Locking every joint rigidly under heavy impact absorbs shock and protects ligaments best",
+      "Joint posture and knee alignment never affect impact forces or joint comfort",
+      "Human joints are incapable of locking or hyperextending"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'aerobic and muscular endurance' support long rehearsals, stage runs, or energetic choreography?",
+    "o": [
+      "Sustained cardiovascular and muscular conditioning delays fatigue so movement precision, breath control, and focus hold up across longer performances",
+      "Having zero stamina or endurance makes hour-long performances feel effortless and fresh",
+      "Fatigue never affects posture, balance, breath support, or precision during long runs",
+      "Endurance only matters when watching television from a sofa"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'vocal recovery after heavy projection, cheering, or long rehearsals' (such as vocal rest, steam/humidity, hydration, and avoiding throat-clearing slams) important?",
+    "o": [
+      "Overworked vocal folds can become swollen or fatigued; gentle recovery helps tissues calm and heal rather than compounding irritation",
+      "Screaming at maximum volume for three hours straight right after vocal strain heals vocal folds fastest",
+      "Vocal folds never swell, tire, or need recovery after heavy use",
+      "Hard throat-clearing slams always soothe irritated vocal tissues"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'nervous system readiness, focus, and stress regulation' interact with physical and vocal performance?",
+    "o": [
+      "Excessive panic or tension can tighten breath, jaw, shoulders, and voice, whereas grounded focus and steady breathing support clearer coordination and presence",
+      "Emotional stress and tension never affect breathing, muscle tightness, or vocal ease",
+      "Clenching your jaw and holding your breath always calms nerves and frees the voice",
+      "The nervous system has zero connection to movement, breath, or attention"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **20 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide for your study bank?",
+    "o": [
+      "Twenty structured JSON questions covering vocal fold vibration, pelvic/core stability, articulation, joint control, proprioception, endurance, vocal recovery, and stress/breath links",
+      "Zero questions about anatomy, physiology, voice, or physical movement",
+      "A closing bracket ] that ends the course permanently at question twenty",
+      "An unrelated list of car spare parts with no connection to human anatomy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'vocal resonance' in speech and singing physiology?",
+    "o": [
+      "The amplification and shaping of vocal fold sound waves within spaces like the pharynx, oral cavity, and nasal/sinus cavities—enriching tone quality and projection without extra throat force",
+      "The volume knob printed on a plastic megaphone",
+      "Sound produced exclusively by clicking fingernails against a glass table",
+      "Resonance never changes tone quality, richness, or carrying power of the voice"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'shoulder girdle mobility and stability' important for dancers, actors, and musicians?",
+    "o": [
+      "Balanced shoulder blade glide and rotator/scapular support allow smooth arm reach, lifting, and instrumental or expressive work while protecting the shoulder joint from impingement",
+      "Locking shoulder blades stiffly in extreme pain with zero mobility protects shoulder joints best",
+      "Shoulder blades never move or stabilize arms during reaching, lifting, or gesturing",
+      "Arm movement happens without any connection to the shoulder joint or upper back"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'smoking, vaping, or inhaling harsh irritants' affect vocal and respiratory physiology?",
+    "o": [
+      "Smoke and irritants dry and inflame airway and vocal fold mucosa, increasing swelling, phlegm/throat irritation, fatigue, and vocal vulnerability",
+      "Inhaling hot smoke keeps vocal cords silky smooth, moist, and completely inflammation-free",
+      "Airway and vocal fold tissues never react to smoke, heat, or chemical irritants",
+      "Smoking improves lung capacity and vocal clarity immediately in every singer"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the difference between 'concentric, eccentric, and isometric muscle action' in simple terms?",
+    "o": [
+      "Concentric action shortens muscle while generating force (like lifting), eccentric action lengthens under control while resisting load (like lowering or landing), and isometric holds length steady against resistance (like a held balance or plank)",
+      "Eccentric means teleporting across a room, while isometric means painting a ceiling",
+      "Muscles only ever move in one single identical way with zero difference between lifting, lowering, and holding",
+      "Muscle actions never occur during standing, stepping, jumping, or holding poses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'jaw and tongue release' important for clear articulation and free vocal production?",
+    "o": [
+      "A clenched jaw or bunched tongue root restricts oral space, distorts vowels/consonants, and transmits tension down toward the larynx",
+      "Clenching your teeth together at maximum force makes vowels rounder and speech clearer",
+      "Jaw and tongue tension never affect speech clarity, vowel shape, or vocal ease",
+      "The tongue never moves during speech or singing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'circulation and blood flow' support muscles during warm-up and active movement?",
+    "o": [
+      "Increased blood flow delivers oxygen and nutrients to working muscles and helps clear metabolic byproducts as demand rises",
+      "Cutting off blood flow to muscles makes them stronger, warmer, and faster during jumps",
+      "Blood circulation has zero connection to oxygen delivery or muscle function",
+      "Muscles work entirely without oxygen or blood flow during physical exercise"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'gradual return to activity after a physical strain or vocal injury' essential rather than rushing back full-throttle?",
+    "o": [
+      "Healing tissues need progressive load tolerance and medical/professional guidance when needed so a partial strain does not re-tear or become chronic",
+      "Rushing straight into maximum sprints or shouting while injured heals torn tissue in five seconds",
+      "Injured tissues heal instantaneously without time, care, or progressive load",
+      "Re-injuring a healing muscle or vocal fold always makes it stronger than before"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'intercostal muscles and the diaphragm' work together during quiet and active breathing?",
+    "o": [
+      "Contraction of the diaphragm and external intercostals expands thoracic volume to draw air in, while controlled release/recoil and abdominal support help regulate airflow out",
+      "The lungs pull air in on their own while the diaphragm and ribcage remain completely frozen stone",
+      "Breathing happens without any change in chest volume or airflow pressure",
+      "The diaphragm is a bone inside the big toe"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'ergonomic and aligned posture during seated or standing practice' important for musicians, actors, and dancers?",
+    "o": [
+      "Balanced alignment reduces uneven spinal, neck, and wrist/shoulder strain during repetitive or sustained practice and performance",
+      "Slouching crookedly with twisted neck and wrists for hours prevents every strain or ache",
+      "Posture during practice never affects neck, back, shoulder, or wrist comfort",
+      "Ergonomics only matters when designing rocket ships to Mars"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **30 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide as you move into Batch 4?",
+    "o": [
+      "Thirty structured JSON questions covering resonance, shoulder mechanics, airway irritants, muscle actions, jaw/tongue release, circulation, injury return, breathing mechanics, and ergonomics",
+      "Zero questions about anatomy, physiology, breath, voice, or physical performance",
+      "A closing bracket ] that ends the course permanently at question thirty",
+      "An unrelated list of cooking spices with no connection to human anatomy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'pitch' in vocal physiology, and how does vocal fold tension and length relate to it?",
+    "o": [
+      "Pitch reflects how fast vocal folds vibrate (frequency); increasing controlled tension, lengthening/thinning the folds, or adjusting subglottic pressure/registration can raise pitch, while releasing tension or lengthening/thickening differently can lower it",
+      "Pitch is determined strictly by the color of ink on sheet music and never by vocal fold vibration",
+      "Vocal folds never change vibration speed, length, or tension when pitch changes",
+      "High pitch requires screaming through a closed fist while holding your breath"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'ankle mobility and foot stability' important for dancers, actors, and movers on uneven or sloped surfaces?",
+    "o": [
+      "Flexible ankle motion with intrinsic foot and calf/shin control helps adapt to floor angles, absorb landing forces, and maintain steady balance without rolling or straining",
+      "Stiff, immobile ankles with weak foot muscles prevent every ankle sprain or slip on uneven ground",
+      "Feet and ankles never absorb ground impact or adapt to balance shifts",
+      "Ankles only exist inside winter socks and never move"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'sleep and circadian recovery' affect a performing artist's body, voice, and memory?",
+    "o": [
+      "Adequate sleep supports tissue repair, immune and vocal fold recovery, motor learning/memory consolidation, and alert focus—whereas chronic sleep loss increases fatigue and mistakes",
+      "Staying awake for four days straight without sleep makes muscles, voice, and memory sharper every hour",
+      "Sleep has zero effect on tissue healing, vocal recovery, attention, or learning",
+      "Performers only need sleep once every leap year"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'glottal attack' versus 'aspirate onset' versus 'balanced (simultaneous) onset' in voice production?",
+    "o": [
+      "Glottal onset presses folds firmly before airflow builds, aspirate onset lets excess breath rush through before closure, and balanced onset coordinates gentle closure with airflow start cleanly",
+      "All three terms mean whistling silently through your ears without using air or vocal folds",
+      "There is zero difference between slamming vocal folds shut, leaking excess air, and starting gently with coordinated airflow",
+      "Vocal onsets never happen when speaking or singing a word"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'balanced development of agonist and antagonist muscles' (such as front and back of thigh, or chest and upper back) important for movement health?",
+    "o": [
+      "Balanced strength and flexibility across opposing muscle groups stabilize joints smoothly and prevent one tight or overworked group from pulling alignment off-center",
+      "Training only one tiny muscle while letting opposing muscles weaken completely prevents every posture issue",
+      "Opposing muscles never work together or affect joint alignment and posture",
+      "Muscles only exist in pairs on the tip of the nose"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'dry air, dust, or shouting over loud background noise' challenge the voice during rehearsal or performance?",
+    "o": [
+      "Dry or dusty air dehydrates mucosal surfaces while loud background noise tempts speakers to push harder and yell—increasing vocal strain, scratchiness, and fatigue",
+      "Shouting over jet engines in dry dust keeps vocal folds hydrated and completely effortless",
+      "Background noise volume and air moisture never affect how hard a speaker pushes or how dry the throat feels",
+      "Vocal cords are made of waterproof rubber that never dries out or tires"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'kinesthetic feedback' during rehearsal or performance?",
+    "o": [
+      "Internal sensory signals from muscles, tendons, joints, and balance organs telling you how you are moving, aligning, or exerting force in real time",
+      "A loud microphone howl caused by pointing a speaker into a microphone",
+      "Watching a movie on a phone while eating popcorn in bed",
+      "Kinesthetic signals never occur when moving, balancing, or adjusting posture"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'pacing effort across rehearsals and multi-show schedules' important in performing arts training?",
+    "o": [
+      "Distributing physical and vocal workload wisely—with breaks, hydration, and rest—sustains quality over weeks and prevents burnout or cumulative injury",
+      "Going at one hundred percent maximum strain with zero breaks for sixteen hours every single day guarantees peak health",
+      "Workload pacing and breaks never affect stamina, vocal health, or injury risk",
+      "Performers never get tired across long rehearsal weeks or multi-day runs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'the vestibular system (inner ear balance organs) alongside vision and proprioception' support steadiness and turns?",
+    "o": [
+      "Inner ear balance sensors work with eye focus and body position feedback to detect head motion, gravity, and rotation and keep balance steady",
+      "Inner ear balance organs only exist to play MP3 songs inside the skull",
+      "Head rotation and balance never involve inner ear sensors, vision, or body feedback",
+      "Humans balance solely by magnetic levitation without sensory systems"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **40 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide as you head into Batch 5?",
+    "o": [
+      "Forty structured JSON questions covering pitch mechanics, ankle/foot stability, sleep recovery, vocal onsets, opposing muscle balance, vocal hazards, kinesthetic feedback, pacing, and balance systems",
+      "Zero questions about human anatomy, physiology, voice, or physical movement",
+      "A closing bracket ] that ends the course permanently at question forty",
+      "An unrelated list of electrical wiring diagrams with no connection to anatomy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'vocal fatigue' in actors, singers, and speakers, and what early signs warn of it?",
+    "o": [
+      "Tiredness of the laryngeal and respiratory/articulatory systems after sustained or strained use—often signaled by hoarseness, breathiness, reduced range, neck/throat ache, or needing extra effort for normal volume",
+      "A brand of running shoes worn only during morning walks",
+      "Vocal folds becoming permanently made of solid diamond after singing one note",
+      "Vocal fatigue never exists, and voices always sound fresher after four hours of screaming"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'spinal neutrality and gentle cervical (neck) alignment' important when projecting speech or singing?",
+    "o": [
+      "Jutting the chin forward or craning the neck back strains neck muscles, alters airway/laryngeal alignment, and makes high or loud notes feel tighter—whereas balanced head-on-spine poise keeps airflow and resonance freer",
+      "Jutting your chin out as far forward as possible while tilting your head back makes every vowel clearer and easier",
+      "Neck and chin alignment never affect laryngeal tension, airflow, or vocal resonance",
+      "The neck has zero bones, muscles, or connection to the head and chest"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'tendons and ligaments' differ in their main anatomical role around joints?",
+    "o": [
+      "Tendons connect muscle to bone to transmit pull and produce or resist movement, whereas ligaments connect bone to bone to stabilize joints and limit excessive motion",
+      "Ligaments are vocal folds inside the throat, while tendons are wooden stage planks",
+      "There is zero structural difference between connecting muscle to bone and connecting bone to bone",
+      "Tendons and ligaments never exist around knees, ankles, shoulders, or elbows"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why can 'emotional tension or stage fright' cause shallow chest breathing or shoulder hiking in performers?",
+    "o": [
+      "Stress/fight-or-flight arousal naturally raises muscle tone and breathing rate, often pulling breath high into the chest and tensing shoulders, jaw, or stomach unless grounded with calm breath and release",
+      "Emotional arousal never affects breathing depth, shoulder posture, or muscle tone",
+      "Holding your breath while clenching your fists immediately lowers heart rate and calms stage nerves",
+      "Stage fright only happens inside electric ovens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'loudness / vocal intensity' from a physiological perspective?",
+    "o": [
+      "Greater vocal fold vibration amplitude driven by coordinated subglottic airflow and resonant shaping—ideally achieved through breath and resonance rather than throat squeezing",
+      "Changing the font size on a printed script page",
+      "Vocal loudness comes exclusively from stomping one heel on a concrete floor",
+      "Airflow and vocal fold amplitude have zero connection to vocal loudness"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'gradual cool-down after intense physical or vocal work' beneficial for the performer?",
+    "o": [
+      "Gentle movement, light stretching, calm breathing, or easy vocal glides/hum-down helps shift the body from high exertion back toward baseline recovery and ease",
+      "Stopping every movement and breath abruptly with full muscle clenching after maximum exertion speeds recovery best",
+      "Cool-downs never help heart rate, muscle ease, or vocal wind-down after heavy work",
+      "Performers never exert physical or vocal energy during rehearsal or performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'hip mobility and hip stability' support dancers and movers during lunges, turns, kicks, and floor transitions?",
+    "o": [
+      "Healthy hip rotation/flexion/extension paired with pelvic and gluteal/deep hip stability allows wide, controlled leg movement while protecting the lower back and knee from compensating",
+      "Stiff, locked hips with weak stabilizing muscles allow effortless high extensions with zero knee or back strain",
+      "Hip joints never move or bear weight during standing, walking, turning, or kicking",
+      "The lower back and knee never compensate when hips are stiff or unstable"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should performers avoid 'whispering loudly (stage whisper or forceful whisper) when the voice is tired or hoarse'?",
+    "o": [
+      "Forceful whispering pushes high-velocity air through partially narrowed vocal folds without normal vibration, which can dry and irritate vocal tissues even more than gentle speaking",
+      "Forceful whispering heals swollen vocal cords in three seconds better than silence or gentle voice use",
+      "Whispering uses zero air and has no contact with the vocal folds or throat",
+      "A tired, hoarse voice should always be pushed through harsh, forceful whispering"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'motor learning' (or muscle memory) in performing arts physiology?",
+    "o": [
+      "Refining neural pathways and coordinated movement patterns through focused repetition, sensory feedback, and rest so actions become smoother and more reliable over time",
+      "Memorizing a single phone number by staring at a blank wall for ten seconds",
+      "Motor learning never occurs in dance, acting, voice, or instrument practice",
+      "Repetition and rest never improve coordination or movement reliability"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What milestone does reaching **50 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** mark?",
+    "o": [
+      "It completes the first half (50 of 100 questions) for THA 115, covering vocal fatigue, neck/spine alignment, tendons vs. ligaments, stress/breath, intensity, cool-down, hip control, whispering caution, and motor learning in JSON format",
+      "It finishes all one hundred questions for THA 115 with zero remaining batches",
+      "It closes the JSON array permanently with a final bracket at question fifty",
+      "It switches the course to an unrelated subject with zero anatomy or physiology content"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'the soft palate (velum) and nasal/oral cavities' contribute to resonance and oral vs. nasal sounds?",
+    "o": [
+      "Raising the soft palate seals off the nasal passage for oral sounds and directs resonance through the mouth/pharynx, whereas lowering it lets airflow/resonance enter the nasal cavity for nasal sounds like 'm', 'n', and 'ng'",
+      "The soft palate is a solid bone inside the kneecap that never moves during speech",
+      "Oral and nasal sounds never involve the soft palate or vocal tract cavities",
+      "All speech sounds come exclusively from clicking the heels together"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'gradual conditioning rather than sudden weekend or performance overload' important for injury prevention?",
+    "o": [
+      "Muscles, tendons, bones, and connective tissues adapt progressively to gradual load increases—whereas sudden spikes in intensity or volume exceed tissue tolerance and raise strain or stress injury risk",
+      "Sudden spikes from zero activity to maximum jumping and lifting for twelve hours straight always strengthen tissues safely",
+      "Connective tissues and bones never adapt to training load or experience overload injury",
+      "Conditioning only matters for washing windows"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'nutrition and steady energy intake' support a performing artist's stamina and focus?",
+    "o": [
+      "Balanced meals and steady energy supply fuel working muscles, brain concentration, and tissue recovery—whereas skipping meals or running on empty can cause lightheadedness, shakiness, and early fatigue",
+      "Starving yourself before heavy physical or stage work always maximizes strength and alertness",
+      "Food and energy intake have zero connection to stamina, focus, or lightheadedness",
+      "Performers run on solar panels like garden lights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'knowing when to seek medical or vocal/physical specialist help' important for performers?",
+    "o": [
+      "Persistent hoarseness lasting beyond a couple of weeks, sharp joint/back pain, swelling, numbness, or recurring injury deserves proper evaluation rather than guesswork or pushing through harm",
+      "Ignoring persistent hoarseness or sharp joint pain for months always cures every condition automatically",
+      "Medical and specialist care never exists for vocalists, actors, or dancers",
+      "Every sharp pain means you should lift heavier weights immediately"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'breath phrasing' in speech, acting, and singing physiology?",
+    "o": [
+      "Planning quiet, timely breaths at natural sense or musical breaks so airflow stays steady across thoughts without running completely out of air mid-clause or gasping in panic",
+      "Holding one single breath from the beginning of a three-hour play until the curtain closes",
+      "Breath phrasing has zero connection to sentence meaning, vocal ease, or airflow control",
+      "Actors only breathe between scenes in a separate building"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'knee tracking over the foot (aligned toward the direction of the toes/foot rather than collapsing inward)' protect the knee joint?",
+    "o": [
+      "Tracking knees cleanly in line with the foot distributes forces evenly across the knee joint and hip/ankle stabilizers, whereas collapsing inward ('valgus collapse') stresses ligaments and kneecap tracking",
+      "Forcing knees to cave inward sharply during every deep squat and landing protects knee ligaments best",
+      "Knee direction never affects joint stress or kneecap alignment during bending or landing",
+      "Knees do not bend when squatting, lunging, jumping, or landing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'environment awareness (temperature, humidity, floor hardness, and acoustics)' relevant to performing arts physiology?",
+    "o": [
+      "Cold or dry air affects muscle pliability and vocal moisture, hard unyielding floors increase impact load on joints, and loud/boomy spaces tempt vocal over-pushing",
+      "Floor hardness, air dryness, and room acoustics never affect muscles, joints, or vocal strain",
+      "Every stage floor is made of soft memory-foam mattresses",
+      "Environmental factors only exist outside planet Earth"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'mind-body awareness (noticing tension before it locks up)' improve both acting and physical movement?",
+    "o": [
+      "Catching unnecessary tension early in shoulders, jaw, neck, or hands lets a performer release and reset before stiffness restricts movement, breath, or expressive range",
+      "Ignoring all tension until every muscle locks solid always produces freer, more expressive work",
+      "Performers cannot notice tension in shoulders, jaw, neck, or hands during rehearsal",
+      "Mind-body awareness only matters when solving crossword puzzles in bed"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'cartilage' in joints and airways, and why does it matter in performing arts anatomy?",
+    "o": [
+      "Smooth, resilient connective tissue that cushions joint surfaces for low-friction glide and forms supporting structures (such as in the larynx and trachea) that keep airways open and shaped",
+      "Cartilage is a metal bolt used to fasten stage lights to a ceiling pipe",
+      "Joints and airways have zero cartilage or cushioning tissue",
+      "Cartilage only exists inside automobile tires"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **60 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide for your ongoing question bank?",
+    "o": [
+      "Sixty structured JSON questions covering soft palate/resonance, gradual conditioning, nutrition/energy, specialist care, breath phrasing, knee alignment, environment awareness, tension release, and cartilage",
+      "Zero questions about anatomy, physiology, voice, or physical movement",
+      "A closing bracket ] that ends the course permanently at question sixty",
+      "An unrelated list of agricultural tools with no connection to human anatomy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'gradual vocal warm-up using gentle glides, lip/tongue trills, or hums' helpful before speaking or singing loudly?",
+    "o": [
+      "Gentle semi-occluded or easy vocal exercises help coordinate airflow and vocal fold vibration, lubricate tissues, and ease range transitions without slamming the folds together",
+      "Screaming harsh consonants at maximum volume with a dry throat right out of bed warms up the larynx safely",
+      "Vocal folds do not vibrate or adjust during glides, hums, or pitch transitions",
+      "Warm-ups only change the color of a performer's costume"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'the ribcage (thoracic cage)' protect and assist both breathing and posture?",
+    "o": [
+      "The ribs and sternum shield heart and lungs while providing attachment points for respiratory and postural muscles that expand and stabilize the upper trunk",
+      "The ribcage is a single solid bowl with zero joints or muscle attachments",
+      "Ribs never move or expand during inhalation or exhalation",
+      "Heart and lungs sit outside the body in a cloth bag"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'avoiding sudden heavy lifting or awkward twisting without core and leg support' important for performers moving sets, props, or partners?",
+    "o": [
+      "Rounding or twisting the spine under sudden load places high shear and compressive stress on lumbar discs and back muscles—whereas hip/leg drive and braced core support share the load more safely",
+      "Twisting the spine violently while bending straight-legged to lift heavy scenery protects the lower back best",
+      "Lifting heavy props or partners never stresses the lower back or spine",
+      "Back muscles never strain when twisting under load"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'muscle soreness (such as delayed onset muscle soreness after unfamiliar exertion)' versus 'acute sharp joint or tendon pain'?",
+    "o": [
+      "Mild, gradual muscle ache/stiffness after new or heavier exercise differs from sudden sharp pain, catching, swelling, or joint instability—which signals a potential sprain, strain, or tissue injury needing care",
+      "Sudden sharp joint pain with swelling is identical to normal post-workout muscle ache and should always be ignored",
+      "Muscles never feel sore after unfamiliar physical exertion",
+      "All pain in the body means you should run faster immediately"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'hydration' support vocal folds when drinking water does not pour directly onto the vocal cords themselves?",
+    "o": [
+      "Systemic hydration supports overall body fluid balance and mucosal tissue health, while steam or humidified air helps moisten upper airway and laryngeal surfaces directly",
+      "Swallowing water pours a waterfall directly over the vocal folds inside the windpipe",
+      "Vocal folds have no mucosal lining and never benefit from fluid balance or humidity",
+      "Drinking zero water all day keeps every tissue in the body moist"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'balanced posture with a buoyant, aligned center rather than rigid military stiffness' more effective for performing arts?",
+    "o": [
+      "Rigidly locking muscles wastes energy, restricts breath and natural sway, and creates fatigue—whereas poised, adaptable alignment supports ease, responsiveness, and endurance",
+      "Freezing every muscle in rigid military stiffness makes breathing deeper and movement smoother",
+      "Muscle tension has zero effect on breathing freedom or stamina",
+      "Performers can only stand upright by leaning against a brick wall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'the cardiovascular (heart and blood vessel) system' support active performance?",
+    "o": [
+      "It pumps oxygenated blood to working muscles and organs and returns deoxygenated blood to the lungs to sustain endurance and recovery during active work",
+      "The heart only pumps air into the fingernails and never circulates blood",
+      "Cardiovascular function has zero connection to stamina, breathing, or recovery",
+      "Muscles receive oxygen without blood circulation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should actors and singers be cautious about 'clearing the throat harshly every few seconds'?",
+    "o": [
+      "Hard throat-clearing slams vocal folds together forcefully and can increase irritation and mucus cycle—whereas a gentle sip of water, soft cough/huff, or swallow is often gentler",
+      "Slamming vocal folds together hard every three seconds heals laryngeal irritation immediately",
+      "Throat-clearing has zero physical contact with the vocal folds",
+      "Vocal folds are made of hard steel that cannot be irritated"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'consistent daily practice paired with rest days' benefit performing arts anatomy and physiology?",
+    "o": [
+      "Steady practice builds skill and conditioning while rest days allow tissues and nervous pathways to recover and adapt—preventing overtraining and breakdown",
+      "Training every single muscle and vocal cord to exhaustion seven days a week with zero rest always prevents burnout",
+      "Rest days never help muscles, tendons, or neural pathways recover",
+      "Skill and conditioning happen without any repetition or recovery"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **70 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide as you enter the final three batches?",
+    "o": [
+      "Seventy structured JSON questions covering gentle vocal warm-ups, ribcage mechanics, safe lifting/twisting, soreness vs. acute pain, systemic/surface hydration, poised alignment, circulation, throat-clearing, and practice-rest balance",
+      "Zero questions about anatomy, physiology, voice, or physical movement",
+      "A closing bracket ] that ends the course permanently at question seventy",
+      "An unrelated list of computer parts with no connection to human anatomy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'the tongue' affect both speech clarity and vocal tract tension in acting and singing?",
+    "o": [
+      "A flexible, forward-balanced tongue shapes clear vowels and consonants cleanly, whereas pulling or bunching the tongue root back narrows the pharynx and strains the larynx",
+      "Pulling the tongue root as far back into the throat as possible makes every vowel clearer and easier",
+      "The tongue never shapes vowels, consonants, or throat resonance during speaking or singing",
+      "Human tongues are rigid wooden sticks that cannot curve or lift"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'wearing appropriate, supportive footwear and/or rehearsing on a safe floor surface' important for physical performance?",
+    "o": [
+      "Proper grip, cushioning, and floor suitability reduce slip/trip hazards and lessen joint stress—whereas overly slick, worn-out, or overly hard surfaces increase strain and injury risk",
+      "Dancing fast turns on ice-slicked glass in worn-out flip-flops with zero ankle support prevents every sprain",
+      "Floor grip, cushioning, and footwear never affect balance, joint stress, or slip risk",
+      "Shoes and floors have zero contact during standing, walking, turning, or jumping"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'respiratory economy' in speech, acting, and singing?",
+    "o": [
+      "Using just enough breath pressure and controlled airflow to sustain clear phrasing and projection without wasting air through breathiness or over-pushing with excess strain",
+      "Panting like a dog at maximum speed between every single syllable of a sentence",
+      "Breathing has zero connection to vocal efficiency, phrasing, or projection",
+      "Respiratory economy only applies to counting coins inside a wallet"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'core endurance (abdominal, oblique, and deep trunk muscles)' differ from just doing a few quick sit-ups?",
+    "o": [
+      "Functional trunk endurance supports posture, pelvic alignment, and breath/force transfer steadily across longer periods of standing, moving, and projecting—not just brief isolated crunches",
+      "Doing three quick crunches once a year guarantees effortless trunk stability during hours of movement",
+      "Trunk muscles never support posture, pelvis alignment, or movement control",
+      "Core endurance only matters when sitting inside a car"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why should performers avoid 'sudden cold-water shock or extreme temperature swings on an overheated or strained voice'?",
+    "o": [
+      "Extreme temperature shocks and harsh irritants can shock or tighten tissues during recovery—whereas room-temperature water, steady hydration, and gentle recovery are kinder to the body and voice",
+      "Drinking ice-cold acid after screaming for four hours heals swollen vocal folds in two seconds",
+      "Temperature and hydration never affect muscle comfort, throat sensation, or recovery",
+      "Vocal cords are made of cast iron and never react to heat or cold"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'visual focus and head alignment during balance or turns' help prevent dizziness or loss of equilibrium?",
+    "o": [
+      "Steady visual orientation and controlled head movement give the brain clear spatial reference alongside inner-ear and joint feedback—helping maintain steadiness and clean finish",
+      "Spinning with eyes squeezed shut and head flopping wildly in random circles improves balance best",
+      "Vision and head control never interact with balance or equilibrium during turns",
+      "Dancers never turn or balance on one leg"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'understanding personal limits and avoiding comparison-driven overexertion' important in class or rehearsal?",
+    "o": [
+      "Pushing past your current strength, mobility, or vocal readiness just to match someone else's extreme range or speed risks strains and injuries—whereas steady personal progress builds lasting capacity",
+      "Copying an extreme stretch or heavy lift beyond your limit on day one always builds instant strength safely",
+      "Personal readiness, mobility limits, and pacing never affect injury risk",
+      "Every student in a class has identical strength, flexibility, and vocal stamina on day one"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'articulation precision' in speech and dramatic performance?",
+    "o": [
+      "Clear, distinct shaping of consonants and vowels through responsive lips, tongue, jaw, and soft palate so words remain intelligible across a room or stage without slurring or mashing sounds",
+      "Mumbling every word with a closed mouth and glued lips so nobody can understand a syllable",
+      "Articulation precision has zero effect on speech clarity or audience understanding",
+      "Consonants and vowels are produced solely by blinking the eyes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'long-term care of the performing body and voice' benefit a student's artistic career?",
+    "o": [
+      "Consistent alignment, breath/vocal care, conditioning, rest, and smart recovery protect health, sustain expressive range, and keep the artist active and capable over years",
+      "Abusing voice and joints every day with zero rest or care guarantees a longer, healthier performance career",
+      "Long-term physical and vocal care never affects longevity or performance quality",
+      "Artists never use their body, breath, or voice after first-year exams"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **80 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** set up for your final two batches?",
+    "o": [
+      "Twenty questions remaining across Batch 9 (81–90) and Batch 10 (91–100, closing with ]) to complete all 100 questions for THA 115",
+      "Zero questions remaining in the course because question eighty finishes the entire bank",
+      "A requirement to restart from question one with no JSON formatting",
+      "An unrelated list of sports scores with no connection to human anatomy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'the diaphragm's descent during inhalation' be understood in straightforward functional terms?",
+    "o": [
+      "As the dome-shaped diaphragm contracts and flattens downward, it increases vertical space in the chest cavity so air can draw into the lungs more easily",
+      "The diaphragm is a bone in the wrist that bends backward whenever you blink",
+      "Breathing in shrinks the chest cavity to zero volume before air enters",
+      "The diaphragm never moves or contracts during breathing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'gradual progression from slow, controlled movement to fast, explosive movement' important in physical training?",
+    "o": [
+      "Building control, alignment, and tissue readiness at slower speeds first prepares muscles and joints to handle high velocity and force safely",
+      "Starting full-speed explosive jumps with zero control or alignment on day one prevents every strain",
+      "Movement speed never changes force or joint stress during training",
+      "Muscles and joints do not react differently to slow control versus fast impact"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'vocal hygiene' in performing arts training?",
+    "o": [
+      "Everyday habits and care practices—such as hydration, avoiding vocal forcing/screaming, managing irritants, pacing voice use, and resting—that protect vocal health and stamina",
+      "Washing the vocal folds with soap and water using a toothbrush inside the throat",
+      "Vocal hygiene only applies to brushing teeth before sleeping",
+      "Daily habits have zero effect on vocal health, comfort, or endurance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'the pelvis and spine' interact during upright standing and movement?",
+    "o": [
+      "Pelvic tilt and stability help set the natural curves of the lumbar spine above it, so balanced pelvic alignment supports smoother spinal posture and leg movement",
+      "The pelvis is detached from the spine by ten feet of empty air",
+      "Pelvic position never affects lower-back alignment, posture, or movement",
+      "The spine has no connection to the pelvis or lower body"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'noticing early tightness in the neck, shoulders, jaw, or chest during rehearsals' helpful for performers?",
+    "o": [
+      "Spotting tension early lets you release excess effort, reset breath, and restore ease before stiffness restricts voice, movement, or emotional range",
+      "Ignoring neck, jaw, and shoulder tension until every muscle locks solid always improves ease",
+      "Tension never builds up in the jaw, neck, shoulders, or chest during rehearsal",
+      "Early tension release has zero effect on breathing or movement"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'muscular endurance' versus 'maximal single-effort strength' for a performer?",
+    "o": [
+      "Muscular endurance is the ability to sustain repeated or prolonged contractions without tiring quickly, whereas maximal strength is peak force exerted in a single heavy effort",
+      "Maximal strength means sleeping for twelve hours, while muscular endurance means sneezing once",
+      "There is zero difference between sustaining effort over time and peak single-effort force",
+      "Performers never need either endurance or strength during rehearsals or shows"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'adequate sleep after heavy physical or vocal days' especially helpful for learning and recovery?",
+    "o": [
+      "Sleep supports tissue repair, nervous system restoration, and consolidation of newly practiced movement, text, or musical patterns",
+      "Skipping sleep completely after hard rehearsals builds muscle and memory fastest",
+      "Sleep never affects tissue repair, learning, or recovery",
+      "Brains and muscles only recover while sprinting at full speed"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'supporting vocal projection with breath and resonance rather than throat constriction' help during large or outdoor spaces?",
+    "o": [
+      "Coordinating breath flow with open pharyngeal/oral resonance carries sound more efficiently with less laryngeal strain than squeezing the throat or yelling",
+      "Squeezing the throat tightly with zero breath support carries sound effortlessly across stadiums forever",
+      "Resonance and breath support never help voice carry in larger spaces",
+      "Vocal cords never feel strain when yelling without support"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'respecting rest and recovery when feeling run-down, sick, or injured' wise for a performing arts student?",
+    "o": [
+      "Pushing through illness, severe fatigue, or acute injury risks worsening tissue damage, prolonging recovery, and spreading illness to classmates",
+      "Forcing yourself through severe illness and acute injury always heals everything overnight",
+      "Rest and recovery never help when tired, sick, or injured",
+      "Students never get tired, sick, or injured during a semester"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does reaching **90 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** set up for your final batch?",
+    "o": [
+      "It leaves one final 10-question batch (Questions 91–100) closing with ] to complete all 100 questions for THA 115",
+      "It finishes the entire course with zero remaining questions left to generate",
+      "It requires deleting the first ninety questions before starting again",
+      "It switches the course to an unrelated subject with no JSON formatting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'smooth landings (absorbing impact through toes, ball, arch, heel, ankle, knee, and hip flexion)' protect joints after jumps or leaps?",
+    "o": [
+      "Allowing joints and muscles to yield and absorb impact gradually reduces peak shock forces on ankles, knees, hips, and spine—whereas stiff, locked landings jar joints harshly",
+      "Landing stiff-legged with locked knees and zero ankle or hip flexion absorbs impact most gently",
+      "Landing posture and joint yielding never affect impact forces on legs or spine",
+      "Dancers never land after jumping or leaping"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'clear lip and jaw mobility during speech' important for projection and intelligibility without yelling?",
+    "o": [
+      "Responsive lips and an unforced jaw shape crisp, distinct speech sounds so words carry clearly even at moderate volume, reducing the urge to shout",
+      "Keeping the lips glued shut and jaw frozen in cement makes every word crystal clear",
+      "Lip and jaw movement never affect speech clarity or intelligibility",
+      "Speech clarity only comes from standing three inches from a wall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How does 'consistent hydration throughout the day' differ from chugging a huge amount of water only in the final five minutes before stage time?",
+    "o": [
+      "Steady hydration across the day supports gradual tissue fluid balance and comfort, whereas gulping excessive liquid right before going on can cause fullness, sloshing discomfort, or bathroom urgency",
+      "Chugging two gallons of water ten seconds before curtain call improves comfort and prevents every bathroom break",
+      "Timing and amount of water intake never affect comfort or fluid balance",
+      "Human bodies absorb two gallons of water instantaneously in one second"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'balancing focus between internal body awareness and external stage/ensemble cues' helpful in live performance?",
+    "o": [
+      "Checking in with your own breath, alignment, and ease while staying tuned to fellow performers, cues, and space keeps performance grounded, responsive, and connected",
+      "Ignoring every fellow performer, cue, and spatial mark while staring at your fingernails always improves ensemble work",
+      "Internal body awareness and external performance cues never interact during live work",
+      "Live theatre happens in total isolation with zero interaction or cues"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'joint stability' in practical performing arts movement?",
+    "o": [
+      "The ability of muscles, tendons, ligaments, and joint geometry to keep articulating bones well-aligned and controlled under load, balance shifts, or momentum",
+      "Welding a joint permanently in one position with zero movement allowed",
+      "Joint stability has no connection to control, alignment, or injury protection",
+      "Unstable, wobbly joints under load always protect ligaments better than controlled joints"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'avoiding over-stretching cold muscles or bouncing forcefully at end range' wise in warm-up and conditioning?",
+    "o": [
+      "Cold tissues have less pliability, and forceful bouncing ('ballistic' yanking) can trigger protective muscle guarding or micro-tears rather than safe, controlled mobility",
+      "Violently bouncing cold muscles at extreme end range every morning heals every tendon automatically",
+      "Tissue warmth and stretch speed never affect muscle resistance or strain risk",
+      "Muscles cannot tear or strain regardless of how forcefully they are yanked cold"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How can 'breath awareness during emotional or high-stakes scenes' help an actor maintain vocal and physical freedom?",
+    "o": [
+      "Noticing when emotion makes breath catch or lock—and allowing breath to release and flow—helps keep voice, posture, and expressive choices alive rather than choked off",
+      "Holding breath completely locked for ten minutes makes dramatic scenes sound freer and more natural",
+      "Emotion and dramatic tension never affect breathing or vocal freedom",
+      "Actors never experience emotion or tension during scenes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'reviewing anatomy and physiology concepts alongside practical rehearsal habits' valuable for Theatre Arts students?",
+    "o": [
+      "Connecting anatomical structures and physiological principles to real voice, breath, posture, and movement habits makes study practical, memorable, and directly useful on stage",
+      "Anatomy and physiology concepts have zero connection to voice, breath, movement, or stage work",
+      "Practical habits never benefit from understanding how muscles, joints, lungs, or vocal folds work",
+      "Exam questions only ask about car engines and airplane wings"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do 'anatomical awareness, smart training habits, and respect for recovery' work together across a performing artist's journey?",
+    "o": [
+      "Together they support safe skill growth, vocal and physical stamina, injury reduction, and sustainable artistic expression over time",
+      "Smart habits and recovery work against skill growth and harm artistic expression",
+      "None of these elements relate to stamina, safety, or long-term performance",
+      "Artists never need safe training habits or recovery at any stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What does completing all **100 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** accomplish for your question bank?",
+    "o": [
+      "It delivers a complete, standardized 100-question JSON bank covering breath, vocal mechanics, joints/muscles, alignment, proprioception, fatigue/recovery, and safe performance habits",
+      "It leaves the course unfinished with zero questions about anatomy or physiology",
+      "It produces unformatted plain text with no JSON objects or closing bracket",
+      "It deletes all previously generated questions from your bank"
+    ],
+    "a": 0
+  }
+]

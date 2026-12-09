@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "What is 'scenography' in contemporary theatre design and technology?",
+    "o": [
+      "The holistic visual, spatial, and sensory design of a theatrical production—integrating scenery, lighting, costume, sound, and projection into a unified dramatic environment",
+      "The act of memorizing lines during the first table read of a play",
+      "The financial accounting of box-office ticket sales at the end of a run",
+      "The vocal warm-up routine actors perform before entering the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical set construction, what is a 'flat'?",
+    "o": [
+      "A lightweight timber or metal frame covered with canvas, muslin, or plywood used to create walls, facades, and architectural surfaces on stage",
+      "A horizontal rubber mat placed beneath the orchestra pit to absorb sound",
+      "A printed seating chart distributed to ushers before a performance",
+      "A type of low-voltage spotlight mounted directly on the stage floor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which standard stage direction refers to the area of the stage closest to the audience, derived historically from sloped stages?",
+    "o": [
+      "Downstage",
+      "Upstage",
+      "Stage Left",
+      "Offstage Right"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How are 'Stage Left' and 'Stage Right' defined in standard theatre practice?",
+    "o": [
+      "From the perspective of an actor standing on stage and facing the audience",
+      "From the perspective of a spectator sitting in the center of the auditorium",
+      "From the compass direction of the theatre building's main entrance",
+      "From the location of the lighting control booth at the rear of the hall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary function of the 'fly system' (or counterweight rigging system) in a proscenium theatre?",
+    "o": [
+      "To raise, suspend, and lower scenery, drops, curtains, and lighting battens smoothly above the stage out of audience view",
+      "To circulate cool air conditioning through underground floor vents",
+      "To project subtitles onto the back wall of the auditorium",
+      "To amplify actors' voices using wireless ceiling microphones"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre lighting design, what are the four primary controllable properties (or qualities) of light?",
+    "o": [
+      "Intensity, color, distribution (direction/form), and movement",
+      "Weight, texture, temperature, and acoustic echo",
+      "Script length, ticket price, cast size, and rehearsal hours",
+      "Fabric weave, seam allowance, hem depth, and button count"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'gobo' (or template) in theatrical lighting technology?",
+    "o": [
+      "A thin metal or glass stencil inserted into the gate of an ellipsoidal spotlight to project patterns such as leaves, windows, or textures onto the stage",
+      "A heavy sandbag used to anchor freestanding scenery flats from behind",
+      "A wireless headset worn by the stage manager during technical rehearsals",
+      "A padded wooden crate used for transporting fragile hand props"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume design and construction, what is a 'costume plot'?",
+    "o": [
+      "A detailed scene-by-scene chart tracking every character's appearances, costume pieces, accessories, and quick changes throughout a production",
+      "The tragic storyline of a play centered on royal court fashion",
+      "A wooden rack on wheels used to store wigs in the dressing room",
+      "A chemical dye bath used to age new fabrics for historical plays"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How are 'stage properties' (props) traditionally categorized in theatre production?",
+    "o": [
+      "Set props (furniture and large functional items), hand props (items handled or carried by actors), and decorative/set dressing props",
+      "Opening props, intermission props, and closing curtain props",
+      "Acoustic props, hydraulic props, and box-office props",
+      "Scripted props, improvised props, and audience-owned props"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'ground plan' (floor plan) in scenic design drafting?",
+    "o": [
+      "A scaled top-down architectural drawing showing the placement of scenic elements, walls, doors, furniture, and masking within the stage space",
+      "A side-view cross-section showing the height of the lighting grid",
+      "A full-color watercolor rendering of an actor's period costume",
+      "A list of sound cues arranged chronologically by act and scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre architecture and masking, what are 'legs' and 'borders'?",
+    "o": [
+      "Legs are tall, narrow vertical curtains framing the sides of the stage to mask the wings, while borders are short horizontal curtains hung overhead to mask the fly loft and lighting battens",
+      "Legs are wooden stilts worn by festival dancers, while borders are painted chalk lines on the stage floor",
+      "Legs are steel cables supporting the auditorium roof, while borders are velvet ropes in the lobby",
+      "Legs are portable chairs for musicians, while borders are decorative frames around lobby posters"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'cyclorama' (or 'cyc') in theatrical stage technology?",
+    "o": [
+      "A large, taut, seamless vertical backdrop—often curved or flat at the rear of the stage—specially lit to suggest sky, infinity, or shifting atmospheric color washes",
+      "A circular revolving turntable built into the center of the auditorium seating",
+      "A mechanical wind machine turned by a wooden crank backstage",
+      "A portable dressing tent erected outside outdoor festival grounds"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting instruments, how does an 'Ellipsoidal Reflector Spotlight' (ERS, such as a Source Four) differ from a 'Fresnel' spotlight?",
+    "o": [
+      "An ERS produces a hard-edged, focusable beam capable of shaping with shutters and projecting gobos, whereas a Fresnel produces a soft-edged, diffused beam ideal for smooth color washes and blending",
+      "An ERS runs exclusively on batteries, whereas a Fresnel uses burning oil lamps",
+      "An ERS cannot hold color gels, whereas a Fresnel projects sharp photographic slides",
+      "An ERS is mounted only under stage trapdoors, whereas a Fresnel is carried by actors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'gel' (or color media) in stage lighting practice?",
+    "o": [
+      "A heat-resistant colored polycarbonate or polyester sheet placed in a frame in front of a lighting fixture to tint the beam",
+      "A liquid adhesive brushed onto wooden flats before painting",
+      "A silicone earplug worn by sound engineers during loud rehearsals",
+      "A flexible rubber sole attached to dance shoes to prevent slipping"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound design, what is the difference between 'reinforcement' and 'sound effects/underscoring'?",
+    "o": [
+      "Reinforcement amplifies live voices and instruments so the audience hears them clearly, while sound effects and underscoring supply environmental cues, dramatic transitions, and emotional atmosphere",
+      "Reinforcement refers to building wooden speaker boxes, while underscoring means underlining lines in a script",
+      "Reinforcement is used only in outdoor stadiums, while sound effects are restricted to silent films",
+      "There is no functional difference between reinforcement and underscoring"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which standard theatrical stage configuration places the audience on all four sides surrounding a central performance area?",
+    "o": [
+      "Arena stage (theatre-in-the-round)",
+      "Proscenium arch stage",
+      "End stage",
+      "Traverse stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What characterizes a 'thrust stage' configuration in theatre architecture?",
+    "o": [
+      "The acting area projects forward into the auditorium so that the audience sits on three sides, while the rear connects to a scenic wall or backstage area",
+      "The audience sits entirely behind a glass soundproof partition",
+      "The stage moves continuously on railroad tracks down a city street",
+      "Spectators sit on two opposite sides facing each other across a central corridor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage makeup design, why is 'straight makeup' distinguished from 'character makeup'?",
+    "o": [
+      "Straight makeup enhances an actor's natural facial features so they do not wash out under bright stage lights, whereas character makeup alters age, anatomy, or appearance to fit a specific role",
+      "Straight makeup uses only black-and-white pigments, whereas character makeup uses liquid metal",
+      "Straight makeup is applied exclusively to chorus members, whereas character makeup is worn by stagehands",
+      "Straight makeup is applied after the performance ends, whereas character makeup is worn only at auditions"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic painting and design, what is 'trompe-l'œil'?",
+    "o": [
+      "A realistic painting technique that creates the optical illusion of three-dimensional depth, molding, or texture on a flat two-dimensional surface",
+      "A rapid quick-change costume fastener hidden inside military uniforms",
+      "A digital wireless protocol used to link lighting consoles to dimmers",
+      "A safety harness worn by technicians climbing the catwalk grid"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary role of a 'scale model' (white model or painted maquette) in the scenic design process?",
+    "o": [
+      "To provide the director, production team, and builders with a three-dimensional miniature representation of the set to test sightlines, spatial proportions, and scene shifts before full construction",
+      "To serve as a souvenir sold to VIP audience members after opening night",
+      "To replace all architectural blueprints and carpenter measurements",
+      "To test the acoustic volume of microphones inside the rehearsal room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting control systems, what is 'DMX512'?",
+    "o": [
+      "A standard digital communication protocol used to link lighting consoles to dimmers, intelligent moving lights, and atmospheric effects",
+      "A fireproof chemical spray applied to wooden stage platforms",
+      "A heavy-duty steel pulley used in counterweight fly systems",
+      "A wireless microphone frequency reserved exclusively for outdoor festivals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the function of a 'dimmer' in stage lighting technology?",
+    "o": [
+      "To regulate the electrical power sent to lighting instruments, allowing smooth control over brightness levels and crossfades",
+      "To cool overheated spotlights using pressurized water hoses",
+      "To stitch together heavy velvet front curtains mechanically",
+      "To amplify low-frequency bass notes from the orchestra pit"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic construction, what is a 'platform' (or riser) and what are its main structural components?",
+    "o": [
+      "A weight-bearing horizontal stage structure built from a framed lid (such as plywood on timber or steel framing) supported by removable or fixed legs",
+      "A vertical canvas backdrop painted with clouds and distant mountains",
+      "A suspended aluminum pipe used solely for hanging spotlights",
+      "A rolling wardrobe rack used to store period hats and shoes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why are theatrical curtains, scenery fabrics, and wooden flats treated with 'flame-retardant' chemicals?",
+    "o": [
+      "To prevent rapid ignition and slow the spread of fire caused by hot lighting fixtures, electrical faults, or stage pyrotechnics",
+      "To make canvas surfaces glossy and waterproof during outdoor rainstorms",
+      "To increase the acoustic echo of spoken dialogue inside small halls",
+      "To prevent costume dyes from fading under ultraviolet stage lamps"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre architecture, what is a 'black box' theatre?",
+    "o": [
+      "A flexible, unadorned performance room—typically painted black with an overhead lighting grid and movable seating—that can be reconfigured into proscenium, thrust, arena, or environmental layouts",
+      "An outdoor stone amphitheatre carved into a natural hillside",
+      "A locked fireproof safe used to store the playwright's original manuscript",
+      "A permanent opera house with gilded balconies and a sunken orchestra pit"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'sightline' analysis in scenic and auditorium design?",
+    "o": [
+      "Checking unobstructed lines of vision from every seat in the auditorium to ensure all spectators can clearly see key stage action and remain shielded from backstage masking",
+      "Measuring the electrical resistance of stage dimming cables",
+      "Calculating the exact yardage of fabric required for a royal cloak",
+      "Testing the decibel output of backstage monitor speakers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume design, what are 'swatches' and why are they attached to costume renderings?",
+    "o": [
+      "Small physical fabric samples attached to a costume sketch to demonstrate the exact texture, weight, weave, drape, and color of materials to be used",
+      "Spare metal buttons sewn inside an actor's collar for emergencies",
+      "Miniature cardboard cutouts of stage furniture glued to a ground plan",
+      "Colored plastic filters clipped onto overhead lighting instruments"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the 'McCandless Method' in stage lighting design?",
+    "o": [
+      "A foundational lighting technique that illuminates an acting area with two fixtures placed roughly 45 degrees above and 45 degrees to either side of the actor, typically contrasting warm and cool tints",
+      "A method of painting wooden stage floors using only circular brushstrokes",
+      "A rigging technique for flying heavy chandeliers across a proscenium arch",
+      "A sound-mixing formula for balancing live drums with recorded dialogue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound technology, what is the difference between a 'shotgun microphone' and a 'lavalier microphone'?",
+    "o": [
+      "A shotgun microphone is highly directional and mounted at a distance (on a stand or boom) to pick up sound from a narrow zone, whereas a lavalier is a tiny clip-on mic worn directly on the performer's body or costume",
+      "A shotgun microphone is used only for low bass instruments, whereas a lavalier is used exclusively for stage thunder effects",
+      "A shotgun microphone requires no cables or batteries, whereas a lavalier weighs over ten kilograms",
+      "There is no structural or placement difference between the two microphone types"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'technical rehearsal' (tech rehearsal) in the theatre production timeline?",
+    "o": [
+      "A dedicated rehearsal integrating all technical elements—lighting cues, sound cues, scenic shifts, projections, and props—with the actors' blocking before dress rehearsals begin",
+      "The initial audition session where actors read monologues for the director",
+      "The post-closing strike session when all sets and lights are dismantled",
+      "A publicity photoshoot held weeks before the set is constructed"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting design, what is the difference between 'key light' and 'fill light'?",
+    "o": [
+      "Key light is the primary directional light source establishing the main illumination and shadow modeling on a subject, whereas fill light is softer, lower-intensity light used to soften harsh shadows without erasing depth",
+      "Key light is mounted beneath the auditorium seats, whereas fill light is carried by backstage stagehands",
+      "Key light uses only blue gels, whereas fill light uses only green gels",
+      "Key light illuminates only the front curtain, whereas fill light illuminates the lobby"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'backlighting' (or rim lighting) used to achieve in stage lighting design?",
+    "o": [
+      "To separate performers and scenic objects visually from the background by creating a subtle halo or edge highlight, adding three-dimensional depth to the stage picture",
+      "To blind the front-row audience so they cannot see scene changes",
+      "To illuminate printed programs in spectators' laps during dark scenes",
+      "To replace all front and side lighting instruments completely"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic drafting and technical theatre, what is an 'elevation' (front elevation or rear elevation)?",
+    "o": [
+      "A scaled orthographic two-dimensional drawing showing the vertical height, architectural details, molding, and construction structure of a scenic unit as viewed straight-on from the front or back",
+      "A top-down map of the theatre parking lot and loading dock",
+      "A chronological schedule of actor costume fittings",
+      "A statistical chart of ticket prices across different seating sections"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'revolving stage' (or turntable) in stage machinery technology?",
+    "o": [
+      "A large circular platform built into or mounted atop the stage floor that rotates mechanically or manually to transition rapidly between pre-set scenic locations",
+      "A rotating mirror ball suspended above a dance floor",
+      "A wheeled ladder used by electricians to focus overhead spotlights",
+      "A circular rack used to dry freshly dyed costume fabrics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In counterweight rigging safety, why must a fly system be kept 'in balance' (arbor weight matching batten load) before unlocking the rope lock?",
+    "o": [
+      "An out-of-balance batten can plummet or shoot upward uncontrollably when unlocked, posing a severe crushing or impact hazard to crew and performers",
+      "An out-of-balance batten causes stage microphones to emit high-pitched feedback",
+      "An out-of-balance batten automatically triggers the auditorium fire sprinklers",
+      "An out-of-balance batten fades the color of painted canvas drops"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume technology, what is 'distressing' (or aging) a costume?",
+    "o": [
+      "Deliberately treating new garments with dyes, paints, sandpaper, frayed seams, or dirt textures so they appear worn, weathered, stained, or historically lived-in under stage lights",
+      "Locking costumes inside damp trunks until they shrink two sizes",
+      "Ironing every historical peasant garment with heavy starch until crisp",
+      "Cutting off all sleeves and collars five minutes before curtain rise"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage makeup and prosthetics, what is 'spirit gum' primarily used for?",
+    "o": [
+      "A resin-based adhesive used to attach false beards, mustaches, wigs, and small latex or silicone prosthetic appliances to the skin",
+      "A chemical solvent used to strip paint off wooden stage flats",
+      "A lubricating oil applied to squeaky stage trapdoor hinges",
+      "A throat lozenge chewed by singers before high vocal passages"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound design, what is a 'cue-to-cue' rehearsal?",
+    "o": [
+      "A streamlined technical rehearsal that skips long stretches of uninterrupted dialogue to jump directly from one technical cue sequence (lighting, sound, or scenic shift) to the next",
+      "A vocal rehearsal where actors recite only the first and last words of the entire play",
+      "A costume parade held without lighting, sound, or scenery",
+      "A box-office drill practicing emergency auditorium evacuation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the function of a 'stage manager's prompt book' during technical rehearsals and performances?",
+    "o": [
+      "It serves as the master production script containing all blocking notation, Prop/Scenic presets, and exact 'Warning', 'Standby', and 'Go' call points for every lighting, sound, fly, and deck cue",
+      "It contains only the financial receipts for lumber and paint purchases",
+      "It is a guestbook signed by audience members in the lobby",
+      "It lists alternate ending speeches for actors who forget their lines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'strike' at the conclusion of a theatrical production's final performance?",
+    "o": [
+      "The organized dismantling, removal, sorting, and storage of all scenery, lighting instruments, sound gear, props, and costumes to restore the stage space to neutral condition",
+      "A sudden power outage intentionally triggered during the curtain call",
+      "The opening hammer blow driven into the first flat during set construction",
+      "A dramatic sword-fight choreography rehearsal held on the bare stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting design, what is a 'light plot'?",
+    "o": [
+      "A scaled composite drawing showing the exact hanging position, instrument type, wattage, color gel, gobo, focus area, and channel/dimmer assignment for every lighting fixture in a production",
+      "A dramatic subplot involving a lighthouse keeper",
+      "A list of backstage electrical safety fines issued by the fire marshal",
+      "A timetable showing when audience members enter and exit the lobby"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary purpose of a 'cattle call' or 'costume parade' during the technical production week?",
+    "o": [
+      "To view actors in full costumes and makeup on stage under actual production lighting so the director and designers can evaluate color harmony, silhouette, and movement before dress rehearsals",
+      "To auction off old costumes to audience members in the lobby",
+      "To test the load capacity of stage platforms by marching stagehands across them",
+      "To train actors in horseback riding for historical battle scenes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stagecraft and scenic construction, what is a 'stage brace' and 'stage weight' (or sandbag) used for?",
+    "o": [
+      "To support and stabilize freestanding scenery flats from behind without permanently nailing them into the stage floor",
+      "To measure the exact height of the proscenium arch during drafting",
+      "To counterweight heavy electric curtains in the fly loft",
+      "To anchor wireless microphone transmitters onto actors' belts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'scrim' (sharkstooth scrim) in theatrical scenic and lighting design?",
+    "o": [
+      "A specially woven open-mesh fabric drop that appears opaque when lit exclusively from the front, but becomes semi-transparent when light is brought up behind it",
+      "A heavy fireproof asbestos curtain separating the stage from the auditorium",
+      "A rubberized non-slip floor covering laid down for contemporary dance",
+      "A perforated metal screen placed in front of subwoofer speakers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting instruments, what is a 'PAR Can' (Parabolic Aluminized Reflector) primarily known for?",
+    "o": [
+      "Producing an intense, oval-shaped punchy beam of light ideal for strong color washes, concert-style backlighting, and architectural accents",
+      "Projecting razor-sharp architectural blueprints onto the front curtain",
+      "Operating completely silently without generating any heat",
+      "Providing dim, battery-powered reading light for the stage manager's desk"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage sound technology, what is 'acoustic feedback' (howlround) and what typically causes it?",
+    "o": [
+      "A piercing squeal or hum created when sound from a loudspeaker is picked up by an open microphone, re-amplified, and sent back through the speaker in a continuous loop",
+      "The polite applause given by an audience at the end of a monologue",
+      "A deliberate stereo panning effect used for thunder and rain cues",
+      "The natural echo heard inside an empty outdoor stone amphitheatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume design and construction, what is a 'muslin mock-up' (or toile)?",
+    "o": [
+      "A test garment sewn from inexpensive unbleached cotton muslin to check fit, drape, and pattern adjustments before cutting into expensive final costume fabric",
+      "A painted canvas backdrop used in outdoor festival performances",
+      "A padded carrying bag used for delicate glass hand props",
+      "A fireproof blanket kept backstage near pyrotechnic cues"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'projection mapping' (or video scenography) in modern theatre technology?",
+    "o": [
+      "Using calibrated video projectors and software to warp and align dynamic imagery onto three-dimensional scenic surfaces, architecture, or moving set pieces",
+      "Drawing a compass map of the theatre district on lobby walls",
+      "Printing actor headshots onto canvas flats using oil paint",
+      "Using hand-held flashlights to trace shadows behind a white bedsheet"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre safety and rigging, what is the 'fire curtain' (or safety curtain) in a proscenium theatre?",
+    "o": [
+      "A heavy fire-resistant barrier located immediately behind the proscenium arch that can be dropped rapidly to seal off the stage house from the auditorium in the event of a backstage fire",
+      "A decorative red velvet drape drawn between scenes for comedic effect",
+      "A mesh net hung below the catwalk to catch falling wrenches",
+      "A blackout curtain covering lobby windows during matinee performances"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the role of 'additive color mixing' in stage lighting design?",
+    "o": [
+      "Combining beams of different colored light (such as red, green, and blue primary light) on the same surface to create brighter secondary tints or white light",
+      "Stirring liquid acrylic paints together in a bucket before priming wooden flats",
+      "Layering multiple dark wool coats on an actor to deepen fabric shade",
+      "Stacking two opaque black gels in front of a spotlight to block all light"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting technology, how does 'subtractive color mixing' work when using color gels?",
+    "o": [
+      "A color filter absorbs (subtracts) unwanted wavelengths from white light and transmits only the desired color wavelengths through to the stage",
+      "Two separate spotlights blend red and green beams on a white cyclorama to form yellow",
+      "An electrician removes bulbs from a lighting batten to lower stage brightness",
+      "A scenic painter mixes black pigment into white primer to create gray"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'sectional drawing' (or hanging section) in scenic and lighting design drafting?",
+    "o": [
+      "A scaled side-view slice through the center line of the theatre showing vertical heights, trim heights of battens, masking borders, lighting throw angles, and overhead sightlines",
+      "A top-down seating chart showing VIP rows in the auditorium",
+      "A detailed close-up sketch of an actor's shoe buckle and embroidery",
+      "A list of sound cues divided into Act One and Act Two"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stagecraft and scenic construction, what is a 'wagon' (or rolling platform)?",
+    "o": [
+      "A low platform mounted on heavy-duty casters (wheels) so large pre-dressed scenic units or furniture arrangements can be rolled rapidly on and off stage during scene changes",
+      "A horse-drawn wooden cart parked outside the theatre lobby for publicity",
+      "A wheeled ladder used exclusively by box-office staff to hang lobby banners",
+      "A padded laundry bin used to transport dirty towels from dressing rooms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the purpose of 'base-coating' (sizing and priming) a raw canvas or muslin flat before scenic painting?",
+    "o": [
+      "To shrink and tighten the fabric onto the wooden frame while sealing its pores so expensive scenic paints adhere evenly without soaking through",
+      "To make the flat completely transparent like a sharkstooth scrim",
+      "To lubricate the wooden frame so it slides noiselessly across concrete",
+      "To dissolve old oil paint off metal lighting instruments"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound reinforcement, what is a 'monitor speaker' (foldback) used for on stage?",
+    "o": [
+      "To let performers and live musicians on stage hear their own voices, instruments, and playback cues clearly without relying on main auditorium speakers aimed away from them",
+      "To broadcast emergency weather alerts to spectators in the parking lot",
+      "To amplify the stage manager's cue calls throughout the public auditorium",
+      "To record audience laughter for post-production radio broadcasts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume design, what is 'silhouette' and why is it critical in establishing historical period and character?",
+    "o": [
+      "The overall outer outline or shape of a garment on the actor's body, which instantly signals historical era, social status, and character posture even from the back of the auditorium",
+      "The invisible stitching used inside the lining of a modern suit jacket",
+      "A black shadow projected onto the cyclorama during a dream sequence",
+      "The exact weight in kilograms of an actor's stage armor"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage makeup design, what is 'stippling' used to achieve?",
+    "o": [
+      "Applying makeup with a coarse sponge (stipple sponge) to create realistic skin textures such as beard stubble, pores, freckles, age spots, or weathered bruising",
+      "Drawing sharp black eyeliner wings for stylized classical dance",
+      "Gluing heavy prosthetic horns onto an actor's forehead",
+      "Removing waterproof spirit gum with mineral oil after a show"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'dry tech' rehearsal in theatre production?",
+    "o": [
+      "A technical rehearsal conducted without the actors present, allowing the stage manager, lighting, sound, fly, and deck crews to practice complex cue sequences and scene shifts safely",
+      "A dress rehearsal performed without any water, drinks, or snacks backstage",
+      "A lighting rehearsal conducted using only ungelled white work lights",
+      "An outdoor rehearsal held under clear skies without rain protection"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting instruments, what is a 'followspot'?",
+    "o": [
+      "A high-intensity, manually operated spotlight mounted on a swivel stand—usually at the rear or high balcony of the auditorium—used to track a moving performer with an adjustable beam",
+      "An automated floor lamp controlled by foot pedals in the orchestra pit",
+      "A tiny clip-on light attached to an actor's costume belt",
+      "A strip of LED lights hidden beneath the front edge of the stage apron"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'collaborative unity' (the production concept) essential among the director and the scenic, costume, lighting, and sound designers?",
+    "o": [
+      "It ensures every visual and auditory choice reinforces a shared dramatic interpretation, mood, and world rather than competing as disconnected decorative elements",
+      "It forces all designers to use identical colors and materials in every scene",
+      "It eliminates the need for technical rehearsals or construction budgets",
+      "It allows each designer to work in isolation without reading the script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic construction, what is a 'key-stone' and 'corner block' used for on a traditional wooden Hollywood or Broadway flat?",
+    "o": [
+      "Plywood gussets—rectangular corner blocks and rectangular/tapered keystones—glued and stapled across joints to reinforce corners and rail-to-stile intersections so the frame stays square and rigid",
+      "Heavy iron padlocks used to chain dressing room doors shut between acts",
+      "Decorative stone carvings mounted along the top of a proscenium arch",
+      "Rubber pads glued under stage chairs to prevent floor scratches"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'trapdoor' (or stage trap) in stage floor technology?",
+    "o": [
+      "A removable hinged or lift-out section of the stage floor providing access to a basement or under-stage space for entrances, exits, revelations, or special effects",
+      "A small latched hatch inside a lighting console used to store spare fuses",
+      "A hinged flap at the bottom of a front curtain used for sweeping dust",
+      "A locking cabinet backstage where actors deposit mobile phones before rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting design, what does 'color temperature' (measured in Kelvin, K) describe?",
+    "o": [
+      "The warm-to-cool chromatic appearance of a light source—lower Kelvin values (around 2700K–3200K) appearing warm/amber and higher values (5000K+) appearing cooler/bluish-white",
+      "How hot a metal spotlight housing becomes after four hours of continuous operation",
+      "The physical melting point of a polycarbonate color gel inside a lamp",
+      "The number of colored spotlights hung on a single electric batten"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why do theatre lighting designers often use 'warm' and 'cool' front light angles on stage?",
+    "o": [
+      "Warm light (such as amber or straw tints) and cool light (such as steel blue or lavender tints) model facial contours, add dimensionality, and suggest shifts in mood or time of day without flattening actors",
+      "Warm light is used only for winter scenes, while cool light is used only for summer scenes",
+      "Warm light is aimed strictly at the ceiling, while cool light is aimed strictly at the floor",
+      "Warm light powers electric motors, while cool light cools down dimming racks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound playback and engineering, what is a 'sound cue sheet' (or audio cue list)?",
+    "o": [
+      "An organized production document listing every sound effect, musical underscore, or announcement by cue number, script location, trigger point, source file, and level/fade behavior",
+      "A sheet of lyrics printed for audience sing-alongs during the finale",
+      "A medical log recording hearing checks for backstage stagehands",
+      "A diagram showing how to coil XLR microphone cables on a hook"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume design and construction, what is the 'grainline' of woven fabric and why does cutting along it matter?",
+    "o": [
+      "The direction of warp or weft threads woven into the cloth; cutting parallel to the grainline ensures garments hang straight, resist twisting, and drape predictably without warping",
+      "A decorative striped pattern printed diagonally across velvet curtains",
+      "A metal wire sewn into a hat brim to hold its curved shape",
+      "A seam allowance left unhemmed at the bottom of a cloak"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage makeup and character transformation, what is 'highlighting' and 'shadowing' (contouring) used to do?",
+    "o": [
+      "Applying lighter tones to raised planes (such as cheekbones, brow ridge, or bridge of the nose) and darker tones to recessed hollows to sculpt facial structure against strong stage lights",
+      "Painting bright neon arrows on an actor's forehead to show where to stand",
+      "Applying waterproof foundation only to an actor's hands and elbows",
+      "Using theatrical blood capsules inside every comic monologue"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'dress rehearsal' in the theatrical production process?",
+    "o": [
+      "A full run-through of the production incorporating costumes, makeup, props, scenery, lighting, and sound under performance-like conditions to test readiness before opening to a paying or invited audience",
+      "A casual table read where actors wear everyday street clothes and hold scripts",
+      "A publicity session where designers pose beside unbuilt scenic models",
+      "The final cleaning and inventory sweep conducted after closing night"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage rigging and theatre technology, what is a 'safety cable' (or safety bond) required on overhead hung lighting fixtures and equipment?",
+    "o": [
+      "A secondary steel wire rope and clamp securing a hung fixture or device to the pipe or structure so it cannot fall to the stage or audience if the primary mounting clamp loosens or fails",
+      "A thick insulated extension cord used to supply 240V mains power to spotlights",
+      "A nylon rope used by actors to climb onto elevated scenic platforms",
+      "A decorative chain hung across the front of the orchestra pit"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical set construction and scenic design, what is a 'practical' (or practical prop/set piece)?",
+    "o": [
+      "A scenic element or prop that actually works or functions on stage as part of the action—such as a working lamp that switches on, a real door that opens and latches, or a faucet that flows",
+      "A lightweight cardboard cutout glued to a wooden stick for quick entrances",
+      "A cheap backup costume kept in a backstage locker in case of spills",
+      "A preliminary sketch drawn with a ballpoint pen on scrap paper"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting fixtures, what is the 'beam angle' versus the 'field angle'?",
+    "o": [
+      "The beam angle is the inner cone where light intensity is at least 50% of maximum center brightness, while the wider field angle extends out to where intensity drops to 10% of maximum",
+      "The beam angle is measured in kilograms, while the field angle is measured in volts",
+      "The beam angle applies only to floor lamps, while the field angle applies only to ceiling fans",
+      "There is no optical difference between beam angle and field angle"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'batten' (or lighting pipe / scenic bar) in stage rigging and theatre technology?",
+    "o": [
+      "A horizontal metal pipe or timber bar suspended above the stage from which lighting fixtures, curtains, drops, or scenic units are hung and rigged",
+      "A heavy wooden mallet used by stage carpenters to drive nails into oak beams",
+      "A backstage intercom headset worn by the wardrobe mistress",
+      "A padded seat cushion placed on hard wooden auditorium benches"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic painting and design, what is 'spattering' or 'scumbling' used to accomplish?",
+    "o": [
+      "Creating subtle visual texture, depth, and surface variation—such as stone grain, weathered plaster, foliage, or aged wood—by flicking paint droplets or brushing a semi-opaque glaze over a base coat",
+      "Stripping wet paint off a wooden flat with a metal scraper",
+      "Gluing heavy velvet fringes along the bottom hem of a stage curtain",
+      "Adjusting the focus knob of an ellipsoidal spotlight from the control booth"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre architecture and stage layout, what is the 'apron'?",
+    "o": [
+      "The section of the stage floor extending forward from the proscenium arch or front curtain line toward the audience",
+      "A canvas garment worn by scenic painters and costume technicians to protect their clothes",
+      "A backstage storage closet located behind the cyclorama",
+      "The sloping aisle between rows of seats in a balcony"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the 'pit' (or orchestra pit) in a traditional proscenium or thrust theatre?",
+    "o": [
+      "A recessed area—often lowered or below stage level near the front of the stage—housing live musicians, conductors, or acoustic instruments without blocking sightlines to the actors",
+      "A deep waste trench dug beneath the auditorium floor for rainwater runoff",
+      "A standing-room-only section at the very back wall of a balcony",
+      "A locked vault used to store theatrical scripts between seasons"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound engineering, what does 'EQ' (equalization) do to an audio signal?",
+    "o": [
+      "Adjusts the balance of specific frequency bands—such as low bass, midrange, and high treble—to clarify speech, shape tonal character, or reduce resonance and feedback",
+      "Converts analog audio cables into physical steel rigging chains",
+      "Measures the physical height of stage speakers above the floor",
+      "Automatically turns stage lights off whenever a microphone is muted"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume technology, what is 'interfacing' (or interlining) used for in garment construction?",
+    "o": [
+      "A hidden or structural layer of fabric or fusible material sewn between outer cloth and lining to add body, crispness, shape, or reinforcement to collars, cuffs, lapels, and waistbands",
+      "A spoken dialogue cue given by a prompt actor offstage",
+      "A wireless radio link connecting two sound mixers in different buildings",
+      "A decorative gold braid stitched along the outside of a royal cape"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage makeup and character work, what is 'crepe hair' (or wool crepe)?",
+    "o": [
+      "Braided synthetic or natural wool hair sold in plaits that is unbraided, combed, and applied in small overlapping layers with spirit gum or adhesive to build realistic beards, mustaches, or sideburns",
+      "A stiff paper ribbon wrapped around theatrical bouquets before curtain calls",
+      "A curling iron heated over a gas flame in nineteenth-century dressing rooms",
+      "A type of translucent powder used to set liquid foundation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why do theatre safety rules prohibit running electrical power cables across open walkways or stage traffic lanes without protection or overhead routing?",
+    "o": [
+      "Exposed cables create tripping hazards, risk insulation damage and electric shock, and can be severed by rolling wagons or heavy stage boots",
+      "Electrical cables lose their color tint when stepped on by performers",
+      "Running cables across walkways causes audience members to lose signal on mobile phones",
+      "Cable insulation melts instantly whenever exposed to cool air conditioning"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the primary responsibility of the 'Technical Director' (TD) in a theatre production?",
+    "o": [
+      "Translating the scenic and technical designs into safe, buildable, budget-conscious construction plans while supervising shop fabrication, rigging, stage machinery, and technical execution",
+      "Writing the dramatic script and casting the principal actors during auditions",
+      "Selling tickets at the box office and auditing daily cash receipts",
+      "Choreographing dances and coaching vocal diction for the chorus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting design, what is a 'special' (or special light)?",
+    "o": [
+      "A dedicated spotlight aimed and focused on a specific actor, scenic area, doorway, or prop to highlight a key dramatic moment or action independently of general area washes",
+      "A colored gel that automatically changes hue every five seconds",
+      "A spare spotlight kept locked in a basement cabinet for emergencies",
+      "A lighting fixture that operates only during intermission house announcements"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'drop' (or scenic drop) in theatrical stagecraft?",
+    "o": [
+      "A large sheet of painted canvas, muslin, or scenic fabric suspended vertically from a batten to form a background wall, landscape, or architectural facade",
+      "A sudden drop in stage temperature caused by opening backstage loading doors",
+      "A spring-loaded floor hatch used to drop props out of sight during blackouts",
+      "A steep staircase leading from the dressing rooms to the street"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic construction and stage technology, what is a 'jack' (or scenic jack / triangular brace)?",
+    "o": [
+      "A triangular wooden or metal frame hinged or attached to the back of a flat and weighted down at its base to hold the flat upright and plumb on stage",
+      "A hydraulic car jack used to lift heavy trucks onto the stage floor",
+      "A metal connector plug used to patch audio speakers into an amplifier",
+      "A stagehand who operates the grand curtain rope during curtain calls"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound design and acoustics, what is 'reverb' (reverberation)?",
+    "o": [
+      "The persistence or gradual decay of sound after the original sound source stops, caused by rapid overlapping reflections off walls, floors, ceiling, and scenery",
+      "A digital mute button that silences all stage microphones instantly",
+      "The physical distance between the front row of seats and the stage edge",
+      "A loud chime rung backstage to call actors to the green room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the function of a 'green room' in theatre facilities and production operations?",
+    "o": [
+      "A comfortable backstage lounge or waiting area where performers relax, prepare mentally, or wait between entrances and scenes away from the public lobby and active stage",
+      "A room painted bright green where scenic painters mix chroma-key screen backdrops",
+      "A storage vault kept at freezing temperatures for perishable food props",
+      "The ticket office where patrons exchange or refund performance passes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume design and wardrobe management, what is a 'quick change' and how do designers facilitate it?",
+    "o": [
+      "A rapid costume transition between closely timed scenes, facilitated through tear-away/Velcro/zipper closures, layered garments, pre-staged clothing racks near wings, and wardrobe crew assistance",
+      "A sudden rewrite of a character's monologue five minutes before curtain",
+      "Swapping two actors' roles mid-scene because one actor feels tired",
+      "Repainting a wooden flat from blue to red during a fifteen-second blackout"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage makeup and prosthetics, what is 'liquid latex' used for?",
+    "o": [
+      "Creating flexible skin textures, fake scars, burns, wrinkles, or custom molded prosthetics that move naturally with facial expressions and can be peeled or removed cleanly",
+      "Painting crisp white lines on a black stage floor for dance choreography",
+      "Insulating high-voltage electrical cables running across the lighting grid",
+      "Gluing heavy wooden beams together on stage platforms"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In lighting control and cue programming, what is a 'crossfade' (or pile-on / fade)?",
+    "o": [
+      "A smooth transition over a set timing interval in which one lighting state or cue fades out while the next cue simultaneously fades in",
+      "Unplugging a spotlight while its lamp is still burning brightly",
+      "Switching off all stage and house lights abruptly at the start of a show",
+      "Rotating a gobo holder manually with pliers during a blackout"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is proper 'personal protective equipment' (PPE)—such as closed-toe footwear, eye protection, ear protection, and work gloves—mandatory in scene shops and during technical work?",
+    "o": [
+      "It protects technicians from falling objects, flying splinters or sparks, power-tool hazards, chemical splashes, and prolonged high noise levels during construction, rigging, and load-in",
+      "It makes crew members look more fashionable for audience members walking backstage",
+      "It increases the electrical wattage output of stage spotlights",
+      "It replaces the need to inspect rigging hardware or keep fire extinguishers accessible"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'hanging plot' (or rigging plot) in theatre technology?",
+    "o": [
+      "A technical chart or drawing specifying what is hung on each batten or line set—such as drops, legs, borders, scrims, or electrics—along with its trim height and weight",
+      "A suspenseful plot twist in a courtroom drama where a character faces execution",
+      "A schedule of when actors hang their street coats in the lobby",
+      "A diagram showing how to coil extension cords on a wall rack"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical lighting fixtures, what is a 'barn door' (or barndoor) accessory used for on a Fresnel or floodlight?",
+    "o": [
+      "Hinged metal flaps mounted on the front of the fixture that pivot inward to cut off or shape the soft edges of the beam and keep stray spill light off adjacent scenery or walls",
+      "A hinged wooden gate installed at the rear of a stage wagon for quick prop loading",
+      "A metal latch used to lock the dressing room door during costume fittings",
+      "A protective cover placed over electrical circuit breakers in the dimmer room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic construction and stage technology, what is a 'tormentor' (or tormentors)?",
+    "o": [
+      "Vertical masking flats, curtains, or towers positioned just behind or along the sides of the proscenium opening to frame the stage picture and hide offstage areas from side-seat sightlines",
+      "A group of backstage stagehands who tease lead actors between scenes",
+      "A heavy iron chain used to lock heavy wooden scenery crates in storage",
+      "A high-pitched whistle blown by the stage manager to start every rehearsal"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage lighting design, what does 'motivation' mean when placing lights on stage?",
+    "o": [
+      "Linking the angle, color, quality, or intensity of stage light to an identifiable logical or dramatic source within the world of the play—such as sunlight through a window, a table lamp, moonlight, or a fireplace",
+      "Paying actors a bonus stipend whenever a rehearsal runs past midnight",
+      "Writing motivational speeches on the wall of the green room before curtain",
+      "Using the maximum possible electrical wattage on every circuit in the theatre"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatrical sound reinforcement, what is a 'DI box' (direct injection box) used for?",
+    "o": [
+      "Converting an unbalanced, high-impedance instrument signal (such as an electric guitar or keyboard) into a balanced, low-impedance signal suitable for long cable runs to a mixing console",
+      "Storing spare color gels and gobo holders inside a padded equipment case",
+      "Measuring the exact temperature of hot spotlight lenses during dress rehearsals",
+      "Disinfecting shared hand microphones between consecutive performances"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In costume design and wardrobe care, why is a 'garment bag' and 'steamer' essential backstage during a production run?",
+    "o": [
+      "A garment bag protects costumes from dust, snagging, and offstage spills during transit or storage, while a steamer smooths wrinkles and refreshes fabrics safely without scorching delicate trims or pleats",
+      "A garment bag is used to carry heavy steel stage braces across the stage floor",
+      "A steamer is used to strip paint off wooden scenery flats during strike",
+      "A garment bag replaces the need to repair torn seams or missing buttons"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In stage makeup and character design, what is 'setting powder' (or translucent powder) applied over cream makeup for?",
+    "o": [
+      "Absorbing excess oil, eliminating shiny sweat/grease reflections under hot stage lights, and locking cream foundation or contour pigments so they smudge less during performance",
+      "Gluing artificial beards onto an actor's chin in place of spirit gum",
+      "Dyeing white wigs bright crimson for historical battle scenes",
+      "Cleaning paintbrushes dipped in scenic acrylic medium"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is a 'preset' in theatrical stage management and technical operations?",
+    "o": [
+      "The pre-arranged position and state of scenery, props, costumes, lighting levels, and sound cues set in place before a scene or before the audience enters the theatre",
+      "A sudden unplanned change made by an actor mid-scene without informing the crew",
+      "The final accounting report submitted to the producer after closing night",
+      "A permanent lock welded onto backstage emergency exit doors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In theatre safety and rigging, what is the purpose of a 'dead hang' compared to a 'counterweight line set'?",
+    "o": [
+      "A dead hang is a non-counterweighted fixed line or pipe tied off or clamped at a set height without movable arbors and weights, whereas a counterweight line set uses balanced weights and a rope lock to raise and lower loads smoothly",
+      "A dead hang is a broken spotlight cable left dangling over the stage floor",
+      "A dead hang is a costume hung upside down in the wardrobe closet",
+      "A dead hang is a silent pause taken by an actor who forgets a line"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In scenic design and drafting, what is a 'scale rule' used for when reading or drawing ground plans and elevations?",
+    "o": [
+      "Measuring and converting scaled architectural drawings accurately into real-world dimensions (or vice versa) without manual multiplication errors",
+      "Testing whether a wooden platform can support two hundred kilograms",
+      "Cutting straight lines through thick plywood sheets with a saw",
+      "Checking the voltage output of dimmer channels on a lighting console"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How do design and theatre technology serve the dramatic action of a play at their best?",
+    "o": [
+      "By supporting storytelling, character, mood, space, and rhythm transparently and purposefully rather than distracting or overwhelming the performance with empty spectacle",
+      "By replacing live acting and dramatic conflict with flashing lights and loud noises",
+      "By forcing every play to use identical realistic living-room sets regardless of style",
+      "By ignoring rehearsal blocking, sightlines, and safety rules in pursuit of novelty"
+    ],
+    "a": 0
+  }
+]

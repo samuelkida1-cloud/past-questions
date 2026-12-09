@@ -621,7 +621,52 @@
         { "name": "Biotechnology" },
         { "name": "Botany" },
         { "name": "Environmental Biology" },
-        { "name": "Microbiology" },
+        {
+          "name": "Microbiology",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "BIO101", "title": "General Biology I" },
+                { "code": "BIO107", "title": "General Biology Practical I" },
+                { "code": "CHM101", "title": "General Chemistry I" },
+                { "code": "CHM107", "title": "General Practical Chemistry I" },
+                { "code": "COS101", "title": "Introduction to Computing Sciences" },
+                { "code": "MTH101", "title": "Elementary Mathematics I" },
+                { "code": "PHY101", "title": "General Physics I" },
+                { "code": "PHY107", "title": "General Physics Practical I" },
+                { "code": "UNIMAID-MCB101", "title": "Introductory Microbiology" },
+                { "code": "UNIMAID-MCB103", "title": "Microbiology Laboratory I" },
+                { "code": "BIO102", "title": "General Biology II" },
+                { "code": "BIO108", "title": "General Biology Practical II" },
+                { "code": "CHM102", "title": "General Chemistry II" },
+                { "code": "CHM108", "title": "General Practical Chemistry II" },
+                { "code": "MTH102", "title": "Elementary Mathematics II" },
+                { "code": "PHY102", "title": "General Physics II (Electricity, Magnetism and Modern Physics)" },
+                { "code": "PHY108", "title": "General Physics Practical II" },
+                { "code": "UNIMAID-MCB104", "title": "Microbiology Laboratory II" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "MCB221", "title": "General Microbiology" },
+                { "code": "MCB231", "title": "Basic Technique in Microbiology" },
+                { "code": "BCH201", "title": "General Biochemistry" },
+                { "code": "UNIMAID-MCB209", "title": "Introductory Biotechnology" },
+                { "code": "UNIMAID-MCB207", "title": "Microbial Bioprocess" },
+                { "code": "UNIMAID-MCB211", "title": "Agricultural Microbiology" },
+                { "code": "UNIMAID-MCB213", "title": "Soil Microbiology" },
+                { "code": "UNIMAID-MCB208", "title": "Science Communication Skills in Microbiology" },
+                { "code": "UNIMAID-MCB210", "title": "Practical Microbiology 1" },
+                { "code": "UNIMAID-MCB212", "title": "Dairy Microbiology" },
+                { "code": "UNIMAID-MCB214", "title": "Mushroom Cultivation" }
+              ]
+            },
+            { "level": 300, "courses": [] },
+            { "level": 400, "courses": [] }
+          ]
+        },
         { "name": "Zoology" }
       ]
     },

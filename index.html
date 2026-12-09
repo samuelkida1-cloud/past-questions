@@ -336,7 +336,6 @@ function setupProfile(a) {
   a.appendChild(h("h2", null, "Welcome! 👋"));
   a.appendChild(h("p", "muted", "Tell us about yourself so we can personalize your experience."));
 
-  // Avatar Upload
   var avWrap = h("div", "avatar-upload-wrap");
   var avPrev = h("div", "avatar-preview"); avPrev.id = "avPrev";
   var avImg = store("user_avatar");
@@ -377,7 +376,6 @@ function setupProfile(a) {
   
   var saveBtn = h("button", "btn", "Save Profile"); saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
   
-  // Pre-fill existing profile if they clicked "Edit"
   var ep = store("user_profile");
   if (ep) {
     fSel.value = ep.facIdx; fSel.onchange();
@@ -565,8 +563,19 @@ function coursePage(a,c){
    b3.style.background = "linear-gradient(135deg,#e65c00,#ff8c00)"; b3.style.boxShadow = "0 6px 16px rgba(230,92,0,.28)";
    b3.onclick = function(){ start(c, "weak"); }; a.appendChild(b3);
  }
+ 
+ // NEW: Reading Material Button
+ if (c.mat) {
+   var b4 = h("button","btn","📖 Open Course Material");
+   b4.style.background = "linear-gradient(135deg,#2e9e5b,#43a047)";
+   b4.style.boxShadow = "0 6px 16px rgba(46,158,91,.28)";
+   b4.onclick = function(){ window.open(c.mat, "_blank"); };
+   a.appendChild(b4);
+ } else {
+   a.appendChild(h("p","muted","Reading materials: coming soon."));
+ }
+ 
  if(p!=null||e!=null)a.appendChild(h("p","muted","Best scores: practice "+(p==null?"-":p+"%")+" | exam "+(e==null?"-":e+"%")));
- a.appendChild(h("p","muted","Reading materials: coming soon."));
 }
 
 /* --- START LOGIC --- */

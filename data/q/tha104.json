@@ -1,0 +1,1002 @@
+[
+  {
+    "q": "In early theories on the origins of theatre, which ritual practice in ancient Egypt is widely cited as an early dramatized enactment of death and rebirth?",
+    "o": [
+      "The Abydos Passion Play enacting the myth of Osiris, Isis, and Horus",
+      "The Roman gladiatorial games inside the Colosseum",
+      "The Elizabethan Globe playhouse cycle",
+      "The nineteenth-century Parisian boulevard melodrama"
+    ],
+    "a": 0
+  },
+  {
+    "q": "According to Aristotle's 'Poetics', how did Greek tragedy originate?",
+    "o": [
+      "From improvisations by the leaders of the dithyramb, a choral hymn and dance honoring Dionysus",
+      "From written prose novels read aloud in Roman law courts",
+      "From medieval guild pageants performed on wheeled wagons",
+      "From silent shadow-puppet performances in Renaissance courts"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Athenian theatre architecture, what was the 'orchestra'?",
+    "o": [
+      "The circular or semi-circular dancing and performance space at the base of the hillside seating where the chorus sang and danced",
+      "The elevated royal box reserved exclusively for visiting emperors",
+      "The backstage dressing room where actors painted wooden flats",
+      "The ticket booth located outside the main festival gate"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'skene' in a classical Greek theatre?",
+    "o": [
+      "A rectangular building or structure behind the orchestra that served as a backdrop, entrance/exit facade, and dressing/storage space for actors",
+      "The sloped earthen or stone seating bowl where spectators sat",
+      "A ceremonial altar placed in the center of the audience aisles",
+      "A wooden flute played only during comic interludes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which ancient Greek tragic playwright is traditionally credited with introducing a second actor (deuteragonist) and reducing the chorus's dominance to expand dramatic dialogue?",
+    "o": [
+      "Aeschylus",
+      "Aristophanes",
+      "Plautus",
+      "Seneca"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which Greek dramatist is the principal surviving master of 'Old Comedy' in fifth-century BCE Athens, known for political satire, fantasy, and choral 'parabasis'?",
+    "o": [
+      "Aristophanes",
+      "Sophocles",
+      "Euripides",
+      "Terence"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did Roman theatre architecture and staging differ notably from classical Greek theatre?",
+    "o": [
+      "Roman theatres were frequently freestanding stone structures built on level ground rather than hillside slopes, with a unified architectural stage house ('scaenae frons') and a smaller semi-circular orchestra",
+      "Roman theatres banned all stone seats and required spectators to stand on muddy fields",
+      "Roman theatres used no stage buildings and placed all action inside deep caves",
+      "Roman theatres restricted performances exclusively to solo silent mime without music"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what were 'ludi'?",
+    "o": [
+      "Public games, festivals, and spectacles funded by the state or wealthy officials that included dramatic performances alongside chariot races and gladiatorial contests",
+      "Private philosophical letters written by Seneca to his nephew",
+      "Medieval Christian liturgical chants sung inside monastic cloisters",
+      "Wooden masks worn only by Greek tragic choruses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'liturgical drama' in early medieval European theatre history?",
+    "o": [
+      "Short sung or chanted dramatic enactments—such as the 'Quem quaeritis' Easter trope—performed inside churches or monasteries as part of religious observance",
+      "Secular courtroom debates staged in town squares during winter fairs",
+      "Acrobatic circus acts performed by traveling jugglers along trade routes",
+      "Satirical farces mocking local tax collectors in medieval taverns"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval European 'cycle plays' (mystery cycles), what was a 'pageant wagon'?",
+    "o": [
+      "A wheeled stage or mobile scenic platform moved from station to station—often built and operated by craft or trade guilds—to present episodes of biblical history",
+      "A closed wooden cart used to transport prisoners to trial",
+      "A decorative carriage carrying royal ambassadors into the cathedral",
+      "A backstage storage wagon holding velvet curtains and spotlights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre architecture, what was the 'theatron' (literally 'seeing place')?",
+    "o": [
+      "The curved, tiered seating area built into a natural hillside where the audience sat to watch performances",
+      "The backstage room where actors changed masks and robes",
+      "The circular dancing floor where the chorus sang",
+      "The wooden crane used to lower gods onto the stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which classical Greek tragic playwright wrote the surviving 'Oedipus Rex' ('Oedipus Tyrannus') and 'Antigone', famed for dramatic irony and tight plot structure?",
+    "o": [
+      "Sophocles",
+      "Plautus",
+      "Hrotsvitha",
+      "Aeschylus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman comedy, how did Plautus and Terence generally adapt earlier Greek 'New Comedy'?",
+    "o": [
+      "By emphasizing brisk physical action, mistaken identities, stock domestic types (such as clever slaves, stern fathers, and braggart soldiers), and lively Roman flavor",
+      "By eliminating all humorous plots and writing solemn philosophical sermons",
+      "By staging plays exclusively on floating barges in the Mediterranean",
+      "By restricting performances to single-actor silent dances"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who was Lucius Annaeus Seneca in Roman dramatic history, and how did his closet/tragic dramas influence later European tragedy?",
+    "o": [
+      "A Roman philosopher and tragedian whose bloody, rhetorical five-act plays—featuring ghosts, revenge themes, and heightened passion—strongly influenced Renaissance tragedy",
+      "A medieval guild carpenter who built pageant wagons in York",
+      "An ancient Egyptian priest who composed hymns to Osiris",
+      "A Greek comic poet who wrote satirical plays during the Peloponnesian War"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did early Christian church leaders often condemn Roman theatrical spectacles such as 'mimus' and gladiatorial games?",
+    "o": [
+      "Because those spectacles were tied to pagan festivals, featured perceived immorality or violence, and competed with Christian worship and discipline",
+      "Because Roman theatres charged no admission fees to citizens",
+      "Because Roman actors performed exclusively in classical Hebrew",
+      "Because Roman stages lacked wooden floors and curtains"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval European theatre history, what was a 'Morality Play' (such as 'Everyman')?",
+    "o": [
+      "An allegorical drama in which personified virtues, vices, and abstract human qualities (such as Fellowship, Good Deeds, and Death) battle for a soul's salvation",
+      "A short comic sketch performed between acts of a Roman comedy",
+      "A Greek satyr play mocking mythological heroes with goats",
+      "A secular court banquet entertainment with no moral theme"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What were 'Mansions' and 'Platea' in medieval fixed or simultaneous staging (such as Passion plays in France)?",
+    "o": [
+      "Mansions were individual scenic stations representing specific locales (like Heaven, Hellmouth, or Jerusalem), while the platea was the open neutral playing space in front of them used for general action and movement",
+      "Mansions were ticket booths outside city gates, while the platea was the backstage dressing room",
+      "Mansions were stone seats for nobles, while the platea was a deep moat around the stage",
+      "Mansions were musical instruments, while the platea was a parchment script"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who was Hrotsvitha (Roswitha) of Gandersheim in tenth-century medieval history?",
+    "o": [
+      "A Saxon canoness and writer who composed Latin dramas inspired by Terence's form to celebrate Christian faith, chastity, and martyrdom",
+      "The architect who designed the Theatre of Dionysus in Athens",
+      "A Roman emperor who banned all mime performances in Gaul",
+      "A French farce actor famous for slapstick street routines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval secular drama, what characterized a 'Farce' (such as the French 'Farce of Master Pierre Pathelin')?",
+    "o": [
+      "Fast-paced, exaggerated comic situations, trickery, physical humor, and domestic or social satire aimed primarily at laughter",
+      "Solemn biblical prophecies chanted in Latin before bishops",
+      "Tragic fate plays ending in noble royal suicides",
+      "Silent religious processions carried around a monastery garden"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What major transition marked the late medieval shift toward secular professional theatre in Europe?",
+    "o": [
+      "The rise of civic guilds, town pageants, traveling players, interludes, and amateur/professional troupes performing non-liturgical drama in vernacular languages",
+      "The complete disappearance of all spoken language from European stages",
+      "The return of all performances to silent temple rituals in Egypt",
+      "The replacement of live actors with electric projection screens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Greek festival history, what were the two major annual dramatic festivals in Athens dedicated to Dionysus?",
+    "o": [
+      "The City Dionysia (Dionysia in the City) and the Lenaea",
+      "The Saturnalia and the Lupercalia",
+      "The Corpus Christi and Whitsuntide",
+      "The Panathenaic Games and the Eleusinian Mysteries"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'satyr play' in fifth-century BCE Athenian dramatic competitions?",
+    "o": [
+      "A short, bawdy, mythological burlesque featuring a chorus of satyrs (half-human, half-horse/goat attendants of Dionysus) performed after a tragic trilogy for comic relief",
+      "A somber political speech delivered by an Athenian general before war",
+      "A medieval biblical play enacted on a two-story wagon",
+      "A silent acrobatic dance performed in Roman circuses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre staging, what was the 'ekkyklema'?",
+    "o": [
+      "A wheeled platform rolled out through the central doorway of the skene to reveal interior scenes or the aftermath of offstage violence (such as corpses)",
+      "A leather mask worn exclusively by comic slaves",
+      "A stone bench reserved for priests of Dionysus in the front row",
+      "A wooden clapper used to signal the end of a choral ode"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'New Comedy' in late fourth- and third-century BCE Greece (associated with Menander) differ from Aristophanes' 'Old Comedy'?",
+    "o": [
+      "It shifted away from overt political satire and fantasy toward domestic situations, romantic entanglements, mistaken identities, and recognizable social types",
+      "It abolished humor completely and focused on historical battle epics",
+      "It required all actors to perform inside pitch-dark caves without masks",
+      "It introduced medieval miracle plays and morality allegories"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what was the 'scaenae frons'?",
+    "o": [
+      "The elaborate, multi-story ornate architectural facade at the rear of a Roman stage, pierced by doorways and decorated with columns, niches, and statues",
+      "The open sandy arena where chariots raced in the Circus Maximus",
+      "The underground tunnel where wild animals waited before games",
+      "The Latin translation of a Greek satyr chorus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre practice, what was 'mimus' (Roman mime)?",
+    "o": [
+      "A popular, earthy theatrical form featuring spoken dialogue, music, dance, farce, and satire—often performed without masks and, unlike tragedy and comedy, by women as well as men",
+      "A strictly silent solo dance performed in ancient Greek temples",
+      "A medieval religious procession celebrating saints' relics",
+      "A five-act verse tragedy written by Seneca on Greek myths"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why was 'Corpus Christi' (celebrated in late spring/early summer) especially significant in medieval English theatre history?",
+    "o": [
+      "Its festive calendar and processional tradition became the primary occasion for civic mystery cycle plays staged by craft guilds in cities such as York, Chester, and Wakefield",
+      "It marked the opening of permanent indoor electric theatres in London",
+      "It ended all religious drama in Europe and replaced it with silent film",
+      "It established the Athenian prize competition for tragic trilogies"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval theatre history, what were 'Interludes' (such as Henry Medwall's 'Fulgens and Lucres')?",
+    "o": [
+      "Shorter dramatic entertainments—often transitional between morality plays and secular Renaissance drama—performed at royal courts, noble households, or banquets between courses or events",
+      "Stone seats arranged in a semicircle on a Greek hillside",
+      "Roman naval battles staged inside flooded basins",
+      "Choral hymns sung solely by monks during midnight mass"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval staging, why did actors sometimes enter from or exit through 'Hellmouth' on a mansion set?",
+    "o": [
+      "To provide a vivid, theatrical, often smoky or monster-jawed visual representation of Hell in biblical and morality plays that captured medieval audiences' imaginations",
+      "Because Hellmouth was the only warm room with a fireplace backstage",
+      "To collect admission coins from spectators leaving the yard",
+      "Because medieval actors could not walk through ordinary rectangular doors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is the transition from early ritual/classical theatre through the medieval period central to understanding dramatic history?",
+    "o": [
+      "It traces how performance moved from sacred ritual and civic festivals through classical literary forms and medieval religious/guild spectacle toward secular, professional stagecraft",
+      "It shows that theatre remained completely unchanged from prehistoric ritual to modern times",
+      "It proves that acting and stage design only began after the sixteenth century",
+      "It demonstrates that audiences never influenced how plays were staged"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre architecture, what was the 'parodos' (or eisodos)?",
+    "o": [
+      "The side entrance aisle or ramp between the seating bowl and the skene through which the chorus and actors entered and exited the orchestra",
+      "The highest stone terrace at the top of the hillside seating",
+      "A small altar placed in front of the main city gate",
+      "The wooden mask worn by the leader of the chorus"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which classical Greek tragic playwright is noted for psychological depth, sympathy for marginalized figures and women (such as in 'Medea' and 'The Trojan Women'), and more complex, questioning treatments of gods and fate?",
+    "o": [
+      "Euripides",
+      "Plautus",
+      "Terence",
+      "Hrotsvitha"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what were 'ludi Romani' and 'ludi Megalenses'?",
+    "o": [
+      "Major annual Roman public festivals at which dramas by playwrights such as Plautus and Terence were presented alongside athletic and religious events",
+      "Medieval French mystery cycles performed by weavers and goldsmiths",
+      "Ancient Egyptian temple dances honoring the Nile flood",
+      "Secret monastic meetings held inside medieval bell towers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did Roman theatre rely heavily on stock characters—such as the 'miles gloriosus' (braggart soldier), 'senex iratus' (angry old father), and 'servus callidus' (clever slave)?",
+    "o": [
+      "Stock types allowed masked performers and audiences to recognize character traits, social roles, and comic relationships quickly amid fast-paced plots and large crowds",
+      "Because Roman writers lacked paper to write character descriptions",
+      "Because Roman law forbade actors from speaking more than three sentences",
+      "Because stock characters were required to wear stone armor on stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the 'Quem quaeritis' trope in early medieval church history?",
+    "o": [
+      "A short Easter dialogue ('Whom do you seek?') sung between clerics or choir members representing the angels and the women at Christ's tomb, widely recognized as a foundational seed of medieval liturgical drama",
+      "A Roman comic play performed during winter carnival parades",
+      "A Greek choral ode chanted before a tragic prologue",
+      "A fifteenth-century English morality play about wealth and greed"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval English mystery cycles (such as the York or Wakefield cycles), how were individual biblical episodes assigned to craft guilds?",
+    "o": [
+      "Guilds often took episodes fitting their trade or craft—for example, shipwrights staging Noah's Ark or bakers staging the Last Supper—combining civic pride with religious storytelling",
+      "Guilds drew lots to decide which plays to burn in the town square",
+      "Only royal court jesters were allowed to perform biblical stories",
+      "Episodes were assigned purely by alphabetical order of the actors' heights"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval morality drama, what is the 'Psychomachia' motif?",
+    "o": [
+      "The internal or allegorical battle within the human soul between vices and virtues for control over a person's moral destiny",
+      "A chariot race held in the Circus Maximus in Rome",
+      "A stage combat choreography using wooden broadswords",
+      "A musical duet sung by two angels above a cathedral altar"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Who was the 'Vice' figure in late medieval morality plays and early Tudor interludes?",
+    "o": [
+      "A lively, witty, mischievous tempter character who led the human protagonist astray through comic persuasion, disguise, and wordplay, anticipating later theatrical tricksters and villains",
+      "The town magistrate who collected taxes outside the performance space",
+      "A silent stagehand who pushed scenery wagons between scenes",
+      "The bishop who delivered the opening Latin blessing in church"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In early medieval theatre history, what role did traveling performers—such as 'scops', 'minstrels', 'jongleurs', and 'gleemen'—play during periods when permanent stone playhouses did not exist?",
+    "o": [
+      "They kept secular storytelling, song, acrobatics, mimicry, and popular entertainment alive across courts, castles, fairs, and roadsides",
+      "They worked exclusively as full-time lighting electricians in indoor theatres",
+      "They translated classical Greek tragedies into silent picture books",
+      "They managed permanent box-office ticket windows in major capitals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'processional staging' differ from 'stationary staging' in medieval vernacular drama?",
+    "o": [
+      "In processional staging, mobile pageant wagons moved past stationary audiences at different stops, whereas in stationary staging, audiences remained in one area while mansions/scenic stations were arranged across a fixed playing space",
+      "Processional staging took place underground, whereas stationary staging took place on boats",
+      "Processional staging used no dialogue, whereas stationary staging banned music",
+      "There was no difference between processional and stationary staging"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatrical conventions, what was the 'mechane' (deus ex machina crane)?",
+    "o": [
+      "A mechanical crane or hoist positioned near or behind the skene used to lift or lower actors—especially gods or supernatural figures—above the stage, giving rise to the term 'deus ex machina'",
+      "A hand-held bronze gong struck whenever a messenger entered from the harbor",
+      "A stone bench carved into the first row of the theatron for visiting judges",
+      "A woolen robe worn exclusively by comic poets during festival awards"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did all speaking actors in classical Athenian tragedy and comedy wear masks ('prosopa')?",
+    "o": [
+      "Masks helped distinguish characters, genders, ages, and emotional states clearly across large outdoor theatres while allowing a small number of actors to play multiple roles",
+      "Masks were worn only to hide actors' identities from tax collectors in the audience",
+      "Masks contained built-in electric lamps to illuminate night performances",
+      "Masks were required because actors were forbidden to speak loudly in public"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is the 'chorus' in classical Greek drama, and how did its role evolve over time?",
+    "o": [
+      "A unified group of performers who sang, danced, commented on dramatic action, and represented communal perspectives—gradually becoming less central to plot dialogue as additional individual actors were added",
+      "A pair of backstage stagehands who pushed scenery flats between scenes",
+      "A private jury of citizens who counted ticket coins at the gate",
+      "A solo harpist playing background tunes in an underground chamber"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre architecture, what was the 'cavea'?",
+    "o": [
+      "The semi-circular or tiered seating area for spectators in a Roman theatre or amphitheatre, often divided by social rank",
+      "A dark dungeon beneath the stage where actors slept between shows",
+      "A wooden box used for storing parchment scripts in the forum",
+      "The curtain hung across the front of a Roman shop stall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What were 'fabula palliata' and 'fabula togata' in Roman dramatic classification?",
+    "o": [
+      "'Fabula palliata' referred to Roman comedies adapted from Greek models (named after the Greek 'pallium' cloak), while 'fabula togata' referred to comedies set in native Italian/Roman contexts (named after the Roman 'toga')",
+      "'Fabula palliata' meant silent mime plays, while 'fabula togata' meant medieval miracle cycles",
+      "'Fabula palliata' were tragic poems written in Egypt, while 'fabula togata' were liturgical hymns",
+      "Both terms referred exclusively to gladiatorial combat schedules in Pompeii"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval religious drama, how did 'Miracle Plays' typically differ in subject matter from 'Mystery Plays'?",
+    "o": [
+      "Miracle plays focused primarily on the lives, legends, and miracles of saints, whereas mystery plays dramatized biblical events from Creation through the Last Judgment",
+      "Miracle plays were performed exclusively in Greek, whereas mystery plays were performed in Sanskrit",
+      "Miracle plays had no religious themes, whereas mystery plays were detective stories",
+      "Miracle plays were staged only inside caves, whereas mystery plays were staged on submarines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What were 'Secular Plays' in the medieval period, and where were they commonly presented?",
+    "o": [
+      "Non-religious dramas—including farces, folk plays, mummings, Robin Hood plays, and court/household entertainments—staged in town squares, guild halls, inns, manors, and festive gatherings",
+      "Plays written exclusively by bishops to be sung during Good Friday services",
+      "Silent shadow plays performed only inside royal treasuries",
+      "Classical tragedies discovered and staged for the first time in ancient Babylon"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval theatre history, what was the 'Keeper of the Book' (or 'Master of Secrets' in continental staging)?",
+    "o": [
+      "A director-like organizer or stage manager figure who held the master script ('register' or 'original'), tracked scenes and cues, and coordinated actors and special effects",
+      "A librarian who locked books in chains inside a cathedral tower",
+      "A musician who played a single trumpet note at sunrise",
+      "A guard who checked spectators' passports at the city wall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did vernacular drama gradually move outside church buildings into churchyards, market squares, and public streets during the Middle Ages?",
+    "o": [
+      "Growing crowds, elaborate scenic effects, secular guild participation, and use of everyday spoken languages made public outdoor spaces more practical and accessible than church interiors",
+      "Church buildings collapsed whenever more than ten people spoke at once",
+      "Vernacular drama was written only for outdoor agricultural harvest rituals",
+      "Actors refused to perform indoors after the invention of electric lighting"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What key legacy did ancient Greek, Roman, and medieval theatre pass down to later drama?",
+    "o": [
+      "Core dramatic genres and structures, character archetypes, civic and communal performance traditions, staging/scenic conventions, and the foundation for professional secular theatre",
+      "A single rigid rule banning plot conflict, dialogue, and audience emotion",
+      "The complete elimination of chorus, spectacle, and allegory from stage history",
+      "Modern digital sound consoles and multi-camera film editing"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek theatre architecture, what was the 'proskenion' (or proscenium in Hellenistic/Roman usage)?",
+    "o": [
+      "The raised acting area or facade structure in front of the skene where individual actors performed closer to the audience than the orchestra chorus",
+      "The highest terrace on the mountain ridge behind the city walls",
+      "A backstage dressing bench shared by the tragic chorus",
+      "The narrow alley between two private houses in Athens"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Which ancient Greek tragic playwright is traditionally credited with adding a third speaking actor (tritagonist) and shifting emphasis toward human character psychology and dramatic conflict?",
+    "o": [
+      "Sophocles",
+      "Thespis",
+      "Plautus",
+      "Alcuin"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was 'Thespis' famous for in early Greek theatre tradition?",
+    "o": [
+      "Being recognized as the first recorded actor to step out of the dithyrambic chorus and engage in dialogue with the chorus leader, giving rise to the term 'thespian'",
+      "Inventing steel counterweight rigging for proscenium fly lofts",
+      "Writing medieval English mystery plays for the York weavers' guild",
+      "Building the stone Colosseum in imperial Rome"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what were 'Atellan farces' ('fabulae Atellanae')?",
+    "o": [
+      "Short, improvised or semi-improvised Italian comic sketches featuring recurring masked stock characters such as Maccus (the glutton/fool), Pappus (the foolish old man), and Bucco (the loudmouth)",
+      "Solemn Latin funerals held for Roman senators on the Capitoline Hill",
+      "Greek mythological tragedies translated word-for-word into Egyptian hieroglyphs",
+      "Medieval liturgical dramas sung inside darkened cathedrals"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did Roman dramatic performances increasingly compete with spectacles such as 'venationes' (animal hunts), 'naumachiae' (mock naval battles), and gladiatorial combats?",
+    "o": [
+      "Wealthy sponsors and emperors sought massive crowd excitement and political popularity through ever-larger, sensational visual displays in amphitheatres and arenas",
+      "Roman playwrights stopped writing dialogue and banned all actors from Rome",
+      "Spectators preferred quiet poetry readings over outdoor crowds",
+      "Wooden stages were outlawed throughout the entire Roman Empire"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval liturgical drama, what is a 'troped' chant?",
+    "o": [
+      "A textual or musical interpolation/addition attached to an existing church chant—such as the 'Quem quaeritis' dialogue added to Easter introit chants—that helped spark dramatized church performances",
+      "A comic song sung by tavern patrons during a secular farce",
+      "A metal bell rung five times before a pageant wagon rolled forward",
+      "A painted curtain pulled across a Roman stage opening"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval English drama, what was a 'Folk Play' (such as St. George / Sword / Mummers' plays)?",
+    "o": [
+      "A traditional seasonal or communal performance—often involving combat, death and resurrection/healing, mumming, and humble stock figures—passed down orally in villages and towns",
+      "A formal Latin treatise written by Aristotle on tragic plot unity",
+      "A permanent indoor theatre playbill printed in London in 1600",
+      "A private rehearsal held only for university theology professors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval religious staging, why were 'secrets' (special effects) so prized by audiences of mystery and passion plays?",
+    "o": [
+      "Effects such as flying angels, fiery Hellmouths, floods, lightning, or miracle appearances made sacred stories tangibly dramatic and wondrous for spectators",
+      "Secrets were hidden backstage to keep the audience from knowing which play was next",
+      "Secrets were secret tax codes written inside guild account ledgers",
+      "Secrets referred to silent actors who never moved on stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'Everyman' ('Elckerlijc') exemplify the structure and purpose of a medieval Morality Play?",
+    "o": [
+      "It follows Everyman summoned by Death to render his final account, testing worldly companions (Fellowship, Kindred, Goods) until Knowledge and Good Deeds guide him toward salvation",
+      "It depicts a Roman general winning a chariot race in Pompeii",
+      "It presents a humorous domestic quarrel between two Greek merchants",
+      "It celebrates a royal wedding with mythological gods on a crane"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did theatre's social function shift from ancient ritual/civic festivals through the medieval period?",
+    "o": [
+      "It moved from sacred/communal worship and civic competition through imperial Roman entertainment and medieval religious/guild instruction toward increasingly secular, popular, and professionalized drama",
+      "It shifted from indoor electric theatres to silent prehistoric cave paintings",
+      "It lost all connection to community, storytelling, and human conflict",
+      "It became exclusively a solitary reading activity with no live audience"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Greek tragedy, what did Aristotle mean by 'catharsis'?",
+    "o": [
+      "The emotional purgation, cleansing, or clarification of pity and fear experienced by the audience through witnessing a well-constructed tragic action",
+      "The physical washing of theatrical masks in river water after a festival",
+      "The payment of prize money to the winning playwright at the City Dionysia",
+      "The turning of a wooden wagon on stage to reveal an interior room"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'peripeteia' in Aristotle's analysis of tragic plot structure?",
+    "o": [
+      "A reversal of fortune or change from one state of affairs to its opposite—such as good fortune turning into ruin—driven logically by the action",
+      "An opening hymn sung by the chorus before the protagonist speaks",
+      "A comic song performed during a medieval guild procession",
+      "A curtain call taken by actors after a modern performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What is 'anagnorisis' in Greek tragic theory?",
+    "o": [
+      "A shift from ignorance to knowledge or recognition—such as discovering true identity, kinship, or the real nature of a deed—often paired closely with reversal",
+      "A wooden crane used to lower gods onto the stage floor",
+      "A Roman farce featuring masked fools in small Italian towns",
+      "A guild fee paid by bakers to stage a biblical play"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, who was Roscius ('Quintus Roscius Gallus')?",
+    "o": [
+      "A celebrated Roman comic actor whose name became synonymous with great acting skill and artistry in the ancient world",
+      "A medieval monk who wrote morality plays in Latin",
+      "A Greek philosopher who wrote 'The Republic' in Athens",
+      "An Egyptian pharaoh who built stone pyramids"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre architecture, what was the 'pulpitum'?",
+    "o": [
+      "The raised wooden or stone stage platform in front of the scaenae frons where actors performed",
+      "The underground tunnel used by gladiators to enter an arena",
+      "A cloth banner hung above a Roman marketplace stall",
+      "The circular dancing floor used exclusively by tragic choruses"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was 'pantomimus' in imperial Roman entertainment?",
+    "o": [
+      "A solo dramatic dance-mime performance in which a masked dancer enacted mythological stories through expressive gesture and movement accompanied by music and a chorus or singer",
+      "A group of craft guilds pulling wheeled wagons through English streets",
+      "A five-act verse tragedy modeled strictly on Athenian Old Comedy",
+      "A silent reading of tax laws inside a Roman senate house"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval religious drama, why were plays performed in the 'vernacular' (everyday native languages such as Middle English or Old French) rather than exclusively in Church Latin?",
+    "o": [
+      "Using everyday spoken languages made biblical stories, moral lessons, and humor understandable to wider lay audiences outside educated clergy",
+      "Latin had been completely forgotten across Europe during the Middle Ages",
+      "Vernacular languages were required by law for all church prayers",
+      "Actors could not pronounce Latin vowels while wearing wooden masks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval theatre history, what was a 'banns' proclamation?",
+    "o": [
+      "A public announcement or proclamation—often in verse—made in advance in surrounding towns or neighborhoods to advertise an upcoming cycle or mystery play, its schedule, and participating guilds",
+      "A religious ban forbidding all laughter inside medieval inns",
+      "A wooden brace used to prop up tilted pageant wagon wheels",
+      "A final curtain speech thanking audience members for buying tickets"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did medieval guild pageants benefit local towns and participating tradespeople?",
+    "o": [
+      "They boosted civic pride, attracted visitors and trade to the town, fostered guild solidarity, and offered religious and moral instruction in a festive community event",
+      "They replaced all municipal courts, markets, and tax collectors permanently",
+      "They allowed guilds to stop making bread, armor, and cloth for six months",
+      "They restricted attendance strictly to visiting foreign ambassadors"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'hamartia' function in classical Greek tragedy (such as Sophocles' 'Oedipus Rex')?",
+    "o": [
+      "It denotes a tragic error, miscalculation, blindness, or flaw in judgment—rather than merely a trivial slip—that contributes to the protagonist's downfall within fate and circumstance",
+      "It refers to a comic punchline delivered at the end of a satyr play",
+      "It names the backstage curtain raised at the start of a medieval play",
+      "It describes a musical flute solo played during a feast"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek tragedy, what was the 'parodos' ode (as distinct from the 'parodos' entrance aisle)?",
+    "o": [
+      "The first choral song and dance entry of the chorus into the orchestra after the opening prologue, establishing mood, context, or thematic concern",
+      "The final speech spoken by a victorious general at a military parade",
+      "A backstage dressing table where actors applied white lead paint",
+      "A medieval song sung while pulling a wagon up a steep hill"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What were 'stasima' (singular 'stasimon') in classical Greek tragedy?",
+    "o": [
+      "Stationary choral odes sung by the chorus in the orchestra between dramatic episodes (scenes), often reflecting on the action just completed or anticipating what comes next",
+      "Short comic jokes shouted by spectators in the top row of seats",
+      "Wooden planks laid across a muddy street for royal carriages",
+      "Written laws carved onto stone pillars outside the temple"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what was a 'vomitorium'?",
+    "o": [
+      "A passage, aisle, or entry/exit opening built into or beneath tiered seating in a Roman theatre or amphitheatre designed to let large crowds enter and exit rapidly",
+      "A backstage room where actors forced themselves to eat before banquets",
+      "A Roman statue of the god of comedy placed near the stage door",
+      "A leather mask worn exclusively by sad tragic heroines"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did Roman tragedy—especially the plays of Seneca—place heavy emphasis on rhetorical speeches, moralizing, and sensational violence or supernatural elements?",
+    "o": [
+      "Roman drama leaned toward declamatory rhetoric, moral/philosophical reflection, and heightened theatricality—often reporting extreme violence through vivid narration or staged horror—shaping later European tragedy",
+      "Roman playwrights wrote exclusively for deaf audiences using sign language",
+      "Roman tragedies were forbidden from using any emotion or dramatic conflict",
+      "Seneca wrote comedies intended only for children's birthday parties"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval theatre history, what was the 'Castle of Perseverance' (c. early fifteenth century) notable for?",
+    "o": [
+      "Being one of the earliest and longest surviving full-length English morality plays, staging Mankind's lifelong struggle between good and evil forces around a central castle",
+      "Being the first stone amphitheatre built by Julius Caesar in Athens",
+      "Being a classical Greek satyr play written by Aristophanes",
+      "Being a modern realistic play about family life in London"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval staging, what was 'Heaven' typically positioned at or represented as in simultaneous or mansion-and-platea layouts?",
+    "o": [
+      "An elevated station or upper level—often gilded or cloud-decorated—contrasting vertically with earthly action on the platea and Hell/Hellmouth below",
+      "A deep muddy trench dug beneath the audience's feet",
+      "A ticket window located outside the town gates",
+      "A locked wardrobe trunk stored in a cellar"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What role did 'parish clerks' and local lay organizations play in medieval English theatre outside major guild cycles?",
+    "o": [
+      "They organized and performed large-scale religious or saint/biblical plays—such as 'ordinale' productions in Cornwall or London parish plays—drawing communities together",
+      "They worked as full-time electric lighting operators in modern playhouses",
+      "They banned all singing, music, and costume colors in English towns",
+      "They translated Roman comedies into ancient Egyptian hieroglyphics"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval secular entertainment, what were 'mummings' or 'disguisings'?",
+    "o": [
+      "Festive masked or costumed visits, dances, or court/household entertainments—often featuring mummers or disguisers—that contributed to later pageant and masque traditions",
+      "Silent religious services held inside dark underground crypts",
+      "Legal trials conducted by judges wearing black robes and wigs",
+      "Agricultural tax audits carried out by royal clerks"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did the shift from medieval religious/allegorical drama toward Tudor and Renaissance drama change character types?",
+    "o": [
+      "Characters moved beyond purely abstract personifications (like Virtues and Vices) toward more individualized, psychologically layered human figures acting within complex social and political worlds",
+      "Characters disappeared completely and were replaced by abstract geometric shapes",
+      "All characters became silent statues placed around the edges of the stage",
+      "Drama stopped portraying human choices, conflicts, or consequences altogether"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why do theatre historians study early ritual, Greek, Roman, and medieval theatre together in a foundational course like THA 104?",
+    "o": [
+      "Together they show how drama evolved from communal ritual and civic festival through classical literary/architectural forms and medieval religious/guild staging into diverse theatrical traditions",
+      "Because all four periods used identical stages, scripts, costumes, and social rules",
+      "Because nothing significant happened in world theatre after the Middle Ages",
+      "Because modern theatre only copies medieval church Latin without adaptation"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek tragedy, what was the 'exodos'?",
+    "o": [
+      "The concluding part of a Greek tragedy after the final choral ode ('stasimon'), in which the chorus and characters exit the orchestra and stage",
+      "A side door in the back wall of a medieval guild hall",
+      "A comic monologue delivered before a Roman chariot race",
+      "A wooden lever used to raise a stone column on stage"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'choregos' (or choregus) in classical Athenian festival production?",
+    "o": [
+      "A wealthy citizen appointed by the state as a civic liturgy to finance the training, costumes, and rehearsal expenses of a chorus for a dramatic competition",
+      "The lead actor who wore a golden crown during every comedy",
+      "A carpenter who carved marble seats for the upper hillside",
+      "A messenger who announced rain delays from the city wall"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre architecture, what was the 'velarium' (or velum)?",
+    "o": [
+      "A large retractable canvas awning rigged over parts of an amphitheatre or theatre to shield spectators from harsh sun or light rain",
+      "A heavy iron gate lowered across the main entrance tunnel",
+      "A velvet robe worn exclusively by tragic poets at banquets",
+      "A wooden podium used by judges to tally festival votes"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman comedy, what is a 'recognition scene' ('cognitio') typically used to resolve?",
+    "o": [
+      "Discovering hidden parentage, lost family members, or true social status—often through birth tokens or forgotten histories—allowing marriages or reconciliations to conclude the plot",
+      "Deciding which carpenter built the sturdiest wooden stage flat",
+      "Calculating the tax owed on imported Greek wine amphorae",
+      "Choosing a new emperor during a winter military mutiny"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did dramatic activity in Western Europe decline or become largely informal/non-institutional after the fall of the Western Roman Empire?",
+    "o": [
+      "Political fragmentation, economic disruption, declining urban infrastructure, and strong opposition from early Christian authorities reduced state-funded spectacles and permanent theatres",
+      "All written languages disappeared across Europe for two thousand years",
+      "Stone theatres were legally converted into indoor swimming pools",
+      "Actors voluntarily retired to build suspension bridges across rivers"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval liturgical drama, what was a 'Visitatio Sepulchri' ('Visit to the Sepulchre')?",
+    "o": [
+      "A dramatized Easter rite reenacting the three Marys or disciples visiting Christ's tomb and finding it empty, developing from early church tropes into fuller liturgical enactments",
+      "A secular tavern song mocking greedy tax collectors in Paris",
+      "A Roman gladiator march held before an afternoon lion hunt",
+      "A comedy about a merchant losing his donkey on market day"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval English drama, what is the 'Second Shepherds' Play' ('Secunda Pastorum') from the Wakefield cycle famous for blending?",
+    "o": [
+      "A lively, earthy rural comedy about Mak the sheep-stealer hiding a stolen sheep in a cradle like a baby alongside the solemn biblical nativity announcement to the shepherds",
+      "A classical Greek tragedy written in Attic dialect about Oedipus",
+      "A Roman political speech delivered before the Senate in Latin",
+      "A silent shadow-puppet play performed inside a royal palace"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval theatre history, what was a 'scriptorium' or 'prompt copy' ('original' / 'register') used for in town cycles?",
+    "o": [
+      "Preserving the authorized text and performance record of plays—such as the York Register—so civic authorities and guilds could maintain consistency across years",
+      "Selling hot drinks and roasted chestnuts between scenes",
+      "Tuning bronze bells hung inside the cathedral belfry",
+      "Measuring the exact height of pageant wagon wheels"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'allegory' operate in medieval morality plays such as 'Mankind' or 'The Castle of Perseverance'?",
+    "o": [
+      "Abstract moral concepts, temptations, and spiritual states were embodied as dramatic characters so audiences could see inner ethical choices played out visibly on stage",
+      "Historical emperors were portrayed without speech or movement",
+      "Scientific laboratory experiments were demonstrated before kings",
+      "Actors read silent footnotes aloud from behind a curtain"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What key bridge did late medieval drama (such as morality plays, folk plays, and interludes) form into the Renaissance?",
+    "o": [
+      "It broadened drama's themes, vernacular reach, character variety, and secular performance spaces, paving the way for humanist, court, and professional Renaissance playhouses",
+      "It halted all playwriting in Europe for three centuries",
+      "It restricted theatre strictly to silent church ceremonies in Latin",
+      "It eliminated plots, conflict, and live actors from stage performance"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In classical Greek tragedy, what was the 'prologue' ('prologos')?",
+    "o": [
+      "The opening portion of a tragedy—occurring before the chorus enters in the parodos ode—that introduces background situation, context, or dramatic premise",
+      "The final curtain call taken by actors after a modern performance",
+      "A backstage dressing room where actors stored leather masks",
+      "A medieval song sung while pulling a guild wagon uphill"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In ancient Greek dramatic festivals, who were the 'archon' and the 'judges' ('kritai')?",
+    "o": [
+      "The archon was the senior city magistrate who selected plays and choregoi for the festival, while a panel of judges selected by lot cast votes to determine the prize winners",
+      "The archon sold tickets at the gate, while the judges painted wooden scenery flats",
+      "The archon played the lead tragic hero, while the judges blew trumpets before each scene",
+      "Both roles were mythical gods lowered onto the stage by a crane"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In Roman theatre history, what were 'cunei' (singular 'cuneus')?",
+    "o": [
+      "Wedge-shaped seating sections in a Roman theatre or amphitheatre divided by radial aisles ('scalae') and horizontal walkways ('praecinctiones')",
+      "Heavy iron chains used to lock gladiators inside holding cells",
+      "Painted wooden masks worn only by comic slave characters",
+      "Small flute pipes played during solemn temple sacrifices"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why did Roman dramatists such as Plautus and Terence frequently use 'metatheatrical' or 'aside' devices—such as addressing the audience directly or commenting on the play itself?",
+    "o": [
+      "Direct audience address and aside remarks built lively comic rapport, clarified plot twists or character motives, and kept large outdoor crowds engaged",
+      "Because Roman actors forgot their lines during every performance and asked the crowd for help",
+      "Because Roman law banned characters from speaking to one another on stage",
+      "Because asides were required by religious law in every tragedy"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval theatre history, what was a 'Cycle Play' (or 'Mystery Cycle')?",
+    "o": [
+      "A connected series of short biblical plays—often spanning from Creation and the Fall through Noah, the Nativity, the Passion, and the Last Judgment—staged over a festival period",
+      "A comedy about a character riding a bicycle through a medieval town",
+      "A silent dance performed inside a monastery library at midnight",
+      "A single five-act Roman tragedy written by Seneca in Greek"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What was the 'Doomsday' (Last Judgment) play in medieval mystery cycles typically known for?",
+    "o": [
+      "Serving as a dramatic, awe-inspiring climax to the biblical cycle—often featuring dramatic staging, angels, devils, saved souls, and condemned figures—that underscored moral accountability",
+      "Opening the cycle with a quiet bedtime lullaby for infant angels",
+      "Presenting a peaceful gardening tutorial for local farmers",
+      "Eliminating all costumes, sound effects, and crowds from the final scene"
+    ],
+    "a": 0
+  },
+  {
+    "q": "In medieval English drama, how did 'interludes' help prepare the ground for Elizabethan public playhouses?",
+    "o": [
+      "By blending allegory, satire, character humor, and secular themes in flexible staging formats adaptable to halls, courts, yards, and later purpose-built playhouses",
+      "By outlawing all spoken English drama in favor of silent mime",
+      "By replacing actors with motorized metal robots on railroad tracks",
+      "By restricting plays strictly to one person reading silently in a cell"
+    ],
+    "a": 0
+  },
+  {
+    "q": "Why is 'Hubris' (excessive pride or overreaching defiance) frequently discussed in connection with classical Greek tragedy?",
+    "o": [
+      "Overweening pride or presumption against gods, moral limits, or fate often blinds a character to reality and precipitates tragic reversal and ruin",
+      "Hubris refers to a wooden bench placed backstage for stagehands",
+      "Hubris was the name of the winning chorus at every comic festival",
+      "Hubris describes a medieval wagon used to carry bread to market"
+    ],
+    "a": 0
+  },
+  {
+    "q": "How did 'stage space' evolve from ancient Greek hillside theatres to Roman freestanding stages and medieval mansions/pageants?",
+    "o": [
+      "Performance space adapted from circular orchestra and hillside theatron with skene backdrop to unified Roman stage architecture and cavea, and later to simultaneous mansions/platea or mobile pageant wagons",
+      "Stage space remained an identical rectangular proscenium box with electric lights throughout all three eras",
+      "Stage space moved exclusively into underground caves in every historical period",
+      "Stage space had no relationship to audience arrangement or community customs"
+    ],
+    "a": 0
+  },
+  {
+    "q": "What core takeaway unites the study of early ritual, Greek, Roman, and medieval drama?",
+    "o": [
+      "Theatre continually reshapes myth, history, faith, humor, and human conflict to fit the cultural spaces, institutions, and audiences of its time while preserving enduring dramatic craft",
+      "Drama only ever repeats one exact plot with identical characters in every century",
+      "Audiences play no role in shaping how theatrical traditions grow or survive",
+      "Written scripts are the only element that ever existed in performance history"
+    ],
+    "a": 0
+  }
+]

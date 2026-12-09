@@ -90,16 +90,6 @@
     "a": 0
   },
   {
-    "q": "What does reaching **10 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** establish for your question bank?",
-    "o": [
-      "An opening batch covering structure vs. function, breath support, joints/muscles, vocal care, spine, hydration/rest, coordination, and warm-up in JSON format",
-      "Zero questions about anatomy, physiology, breath, or vocal/physical performance",
-      "A closing bracket ] that ends the course permanently at question ten",
-      "An unrelated list of carpentry tools with no connection to human anatomy"
-    ],
-    "a": 0
-  },
-  {
     "q": "In phonation and vocal production, what happens when 'vocal folds' (vocal cords) vibrate in a balanced airflow?",
     "o": [
       "Controlled subglottic air pressure sets the vocal folds into regular vibration, producing clear pitched/voiced sound that resonators shape into speech or song",
@@ -186,16 +176,6 @@
       "Emotional stress and tension never affect breathing, muscle tightness, or vocal ease",
       "Clenching your jaw and holding your breath always calms nerves and frees the voice",
       "The nervous system has zero connection to movement, breath, or attention"
-    ],
-    "a": 0
-  },
-  {
-    "q": "What does reaching **20 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide for your study bank?",
-    "o": [
-      "Twenty structured JSON questions covering vocal fold vibration, pelvic/core stability, articulation, joint control, proprioception, endurance, vocal recovery, and stress/breath links",
-      "Zero questions about anatomy, physiology, voice, or physical movement",
-      "A closing bracket ] that ends the course permanently at question twenty",
-      "An unrelated list of car spare parts with no connection to human anatomy"
     ],
     "a": 0
   },
@@ -290,16 +270,6 @@
     "a": 0
   },
   {
-    "q": "What does reaching **30 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide as you move into Batch 4?",
-    "o": [
-      "Thirty structured JSON questions covering resonance, shoulder mechanics, airway irritants, muscle actions, jaw/tongue release, circulation, injury return, breathing mechanics, and ergonomics",
-      "Zero questions about anatomy, physiology, breath, voice, or physical performance",
-      "A closing bracket ] that ends the course permanently at question thirty",
-      "An unrelated list of cooking spices with no connection to human anatomy"
-    ],
-    "a": 0
-  },
-  {
     "q": "What is 'pitch' in vocal physiology, and how does vocal fold tension and length relate to it?",
     "o": [
       "Pitch reflects how fast vocal folds vibrate (frequency); increasing controlled tension, lengthening/thinning the folds, or adjusting subglottic pressure/registration can raise pitch, while releasing tension or lengthening/thickening differently can lower it",
@@ -386,16 +356,6 @@
       "Inner ear balance organs only exist to play MP3 songs inside the skull",
       "Head rotation and balance never involve inner ear sensors, vision, or body feedback",
       "Humans balance solely by magnetic levitation without sensory systems"
-    ],
-    "a": 0
-  },
-  {
-    "q": "What does reaching **40 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide as you head into Batch 5?",
-    "o": [
-      "Forty structured JSON questions covering pitch mechanics, ankle/foot stability, sleep recovery, vocal onsets, opposing muscle balance, vocal hazards, kinesthetic feedback, pacing, and balance systems",
-      "Zero questions about human anatomy, physiology, voice, or physical movement",
-      "A closing bracket ] that ends the course permanently at question forty",
-      "An unrelated list of electrical wiring diagrams with no connection to anatomy"
     ],
     "a": 0
   },
@@ -490,16 +450,6 @@
     "a": 0
   },
   {
-    "q": "What milestone does reaching **50 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** mark?",
-    "o": [
-      "It completes the first half (50 of 100 questions) for THA 115, covering vocal fatigue, neck/spine alignment, tendons vs. ligaments, stress/breath, intensity, cool-down, hip control, whispering caution, and motor learning in JSON format",
-      "It finishes all one hundred questions for THA 115 with zero remaining batches",
-      "It closes the JSON array permanently with a final bracket at question fifty",
-      "It switches the course to an unrelated subject with zero anatomy or physiology content"
-    ],
-    "a": 0
-  },
-  {
     "q": "How do 'the soft palate (velum) and nasal/oral cavities' contribute to resonance and oral vs. nasal sounds?",
     "o": [
       "Raising the soft palate seals off the nasal passage for oral sounds and directs resonance through the mouth/pharynx, whereas lowering it lets airflow/resonance enter the nasal cavity for nasal sounds like 'm', 'n', and 'ng'",
@@ -586,16 +536,6 @@
       "Cartilage is a metal bolt used to fasten stage lights to a ceiling pipe",
       "Joints and airways have zero cartilage or cushioning tissue",
       "Cartilage only exists inside automobile tires"
-    ],
-    "a": 0
-  },
-  {
-    "q": "What does reaching **60 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide for your ongoing question bank?",
-    "o": [
-      "Sixty structured JSON questions covering soft palate/resonance, gradual conditioning, nutrition/energy, specialist care, breath phrasing, knee alignment, environment awareness, tension release, and cartilage",
-      "Zero questions about anatomy, physiology, voice, or physical movement",
-      "A closing bracket ] that ends the course permanently at question sixty",
-      "An unrelated list of agricultural tools with no connection to human anatomy"
     ],
     "a": 0
   },
@@ -690,16 +630,6 @@
     "a": 0
   },
   {
-    "q": "What does reaching **70 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** provide as you enter the final three batches?",
-    "o": [
-      "Seventy structured JSON questions covering gentle vocal warm-ups, ribcage mechanics, safe lifting/twisting, soreness vs. acute pain, systemic/surface hydration, poised alignment, circulation, throat-clearing, and practice-rest balance",
-      "Zero questions about anatomy, physiology, voice, or physical movement",
-      "A closing bracket ] that ends the course permanently at question seventy",
-      "An unrelated list of computer parts with no connection to human anatomy"
-    ],
-    "a": 0
-  },
-  {
     "q": "How can 'the tongue' affect both speech clarity and vocal tract tension in acting and singing?",
     "o": [
       "A flexible, forward-balanced tongue shapes clear vowels and consonants cleanly, whereas pulling or bunching the tongue root back narrows the pharynx and strains the larynx",
@@ -786,16 +716,6 @@
       "Abusing voice and joints every day with zero rest or care guarantees a longer, healthier performance career",
       "Long-term physical and vocal care never affects longevity or performance quality",
       "Artists never use their body, breath, or voice after first-year exams"
-    ],
-    "a": 0
-  },
-  {
-    "q": "What does reaching **80 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** set up for your final two batches?",
-    "o": [
-      "Twenty questions remaining across Batch 9 (81–90) and Batch 10 (91–100, closing with ]) to complete all 100 questions for THA 115",
-      "Zero questions remaining in the course because question eighty finishes the entire bank",
-      "A requirement to restart from question one with no JSON formatting",
-      "An unrelated list of sports scores with no connection to human anatomy"
     ],
     "a": 0
   },
@@ -890,16 +810,6 @@
     "a": 0
   },
   {
-    "q": "What does reaching **90 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** set up for your final batch?",
-    "o": [
-      "It leaves one final 10-question batch (Questions 91–100) closing with ] to complete all 100 questions for THA 115",
-      "It finishes the entire course with zero remaining questions left to generate",
-      "It requires deleting the first ninety questions before starting again",
-      "It switches the course to an unrelated subject with no JSON formatting"
-    ],
-    "a": 0
-  },
-  {
     "q": "How can 'smooth landings (absorbing impact through toes, ball, arch, heel, ankle, knee, and hip flexion)' protect joints after jumps or leaps?",
     "o": [
       "Allowing joints and muscles to yield and absorb impact gradually reduces peak shock forces on ankles, knees, hips, and spine—whereas stiff, locked landings jar joints harshly",
@@ -989,14 +899,4 @@
     ],
     "a": 0
   },
-  {
-    "q": "What does completing all **100 questions** in **THA 115: Human Anatomy and Physiology of the Performing Arts** accomplish for your question bank?",
-    "o": [
-      "It delivers a complete, standardized 100-question JSON bank covering breath, vocal mechanics, joints/muscles, alignment, proprioception, fatigue/recovery, and safe performance habits",
-      "It leaves the course unfinished with zero questions about anatomy or physiology",
-      "It produces unformatted plain text with no JSON objects or closing bracket",
-      "It deletes all previously generated questions from your bank"
-    ],
-    "a": 0
-  }
 ]

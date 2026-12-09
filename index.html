@@ -214,7 +214,9 @@ function draw(){
   // Show menu on home screen, search on other screens
   var isHome = s.title === "Past Questions" || s.title === "Welcome";
   $("menuBtn").classList.toggle("hidden", !isHome);
-  $("searchBtn").classList.toggle("hidden", isHome); // Hide search on home, show on others
+  
+  // FIXED: Now search is always visible
+  $("searchBtn").classList.remove("hidden"); 
   
   var a=$("app");a.innerHTML="";s.view(a);window.scrollTo(0,0);
 }

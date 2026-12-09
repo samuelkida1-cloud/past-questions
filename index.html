@@ -3,6 +3,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Past Questions</title>
+<!-- ===== PWA: added ===== -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1a73e8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Past Questions">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="icon" href="icons/icon.svg">
+<!-- ===== /PWA: added ===== -->
 <style>
 body{margin:0;font-family:system-ui,sans-serif;color:#16263a;min-height:100vh;background:radial-gradient(circle at 12% 8%,#c6dcff 0,transparent 42%),radial-gradient(circle at 92% 28%,#e0d2ff 0,transparent 40%),radial-gradient(circle at 25% 96%,#c4efff 0,transparent 46%),#eef3fb;background-attachment:fixed}
 #top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 16px;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.7)}
@@ -224,4 +233,134 @@ body.dark .bar i{background:linear-gradient(90deg,#0070d1,#5cc0ff)}
  b.onclick=function(){set(document.body.classList.contains("dark")?"light":"dark",true);};
 })();
 </script>
+<!-- ===== PWA: install prompt (added) ===== -->
+<script>
+(function(){
+  /* ---------- 1. Register the service worker ---------- */
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    });
+  }
+
+  /* ---------- 2. Styles (matches glass UI + dark mode) ---------- */
+  var css = document.createElement('style');
+  css.textContent = `
+#installCard{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:430px;margin:0 auto;box-sizing:border-box;display:flex;gap:12px;align-items:flex-start;padding:14px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));border-radius:22px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.85);box-shadow:0 12px 40px rgba(31,64,120,.22);transform:translateY(150%);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .25s}
+#installCard.show{transform:translateY(0);opacity:1}
+#installCard img{width:44px;height:44px;border-radius:12px;flex:0 0 44px;background:#e8f0fe}
+#installCard .txt{flex:1;min-width:0}
+#installCard .ttl{font-weight:700;font-size:15px;margin:0 0 2px;color:#16263a}
+#installCard .sub{font-size:12.5px;color:#667;margin:0 0 10px;line-height:1.35}
+#installCard .row{display:flex;gap:8px;align-items:center}
+#installCard .ib{border:0;border-radius:12px;font:inherit;font-weight:700;font-size:14px;padding:9px 16px;cursor:pointer;color:#fff;background:linear-gradient(135deg,#1a73e8,#5aa2ff);box-shadow:0 4px 14px rgba(26,115,232,.3)}
+#installCard .sk{background:transparent;color:#1a73e8;box-shadow:none;padding:9px 8px}
+#installCard .x{position:absolute;top:4px;right:4px;width:30px;height:30px;border:0;border-radius:50%;background:transparent;color:#667;font-size:19px;line-height:1;cursor:pointer}
+body.dark #installCard{background:rgba(18,26,46,.86);border-color:rgba(255,255,255,.16);box-shadow:0 12px 44px rgba(0,0,0,.6)}
+body.dark #installCard .ttl{color:#fff}
+body.dark #installCard .sub{color:#9fb0d0}
+body.dark #installCard .sk{color:#7fb6ff}
+body.dark #installCard .x{color:#9fb0d0}
+@media (prefers-reduced-motion:reduce){#installCard{transition:none}}
+`;
+  document.head.appendChild(css);
+
+  /* ---------- 3. Install logic ---------- */
+  var KEY = 'install_dismissed_at';
+  var SNOOZE_DAYS = 30;
+  var deferred = null;
+  var mode = null;
+  var card = null;
+
+  function el(t, c){ var e = document.createElement(t); if (c) e.className = c; return e; }
+
+  function standalone(){
+    return (window.matchMedia && matchMedia('(display-mode: standalone)').matches)
+        || window.navigator.standalone === true;
+  }
+
+  function snoozed(){
+    try {
+      var t = localStorage.getItem(KEY);
+      return !!t && (Date.now() - +t) < SNOOZE_DAYS * 864e5;
+    } catch (e) { return false; }
+  }
+
+  function snooze(){ try { localStorage.setItem(KEY, Date.now()); } catch (e) {} }
+
+  function build(){
+    if (card) return card;
+    card = el('div');
+    card.id = 'installCard';
+    card.innerHTML =
+      '<img src="icons/icon.svg" alt="">' +
+      '<div class="txt">' +
+        '<p class="ttl">Install Past Questions</p>' +
+        '<p class="sub">Add it to your home screen for one-tap, full-screen access.</p>' +
+        '<div class="row">' +
+          '<button class="ib" id="instYes">Install</button>' +
+          '<button class="ib sk" id="instNo">Not now</button>' +
+        '</div>' +
+      '</div>' +
+      '<button class="x" id="instX" aria-label="Close">&#215;</button>';
+
+    card.querySelector('#instNo').onclick = function(){ hide(); snooze(); };
+    card.querySelector('#instX').onclick  = function(){ hide(); snooze(); };
+
+    card.querySelector('#instYes').onclick = function(){
+      if (mode === 'ios') { hide(); snooze(); return; }
+      if (!deferred) return;
+      hide();
+      var p = deferred;
+      deferred = null;
+      p.prompt();
+      p.userChoice.then(function(choice){
+        if (!choice || choice.outcome !== 'accepted') snooze();
+      }).catch(function(){ snooze(); });
+    };
+    return card;
+  }
+
+  function show(m){
+    if (standalone() || snoozed()) return;
+    mode = m;
+    build();
+    if (m === 'ios') {
+      card.querySelector('.sub').innerHTML =
+        'Tap the <b>Share</b> button at the bottom of Safari, then choose <b>Add to Home Screen</b>.';
+      card.querySelector('#instYes').textContent = 'Got it';
+    }
+    if (!card.parentNode) document.body.appendChild(card);
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){ card.classList.add('show'); });
+    });
+  }
+
+  function hide(){ if (card) card.classList.remove('show'); }
+
+  /* ---------- 4. Browser events ---------- */
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault();
+    deferred = e;
+    show('install');
+  });
+
+  window.addEventListener('appinstalled', function(){
+    hide();
+    deferred = null;
+    try { localStorage.removeItem(KEY); } catch (e) {}
+  });
+
+  /* ---------- 5. iOS fallback ---------- */
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+              (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+  if (isIOS) {
+    window.addEventListener('load', function(){
+      setTimeout(function(){ show('ios'); }, 1200);
+    });
+  }
+})();
+</script>
+<!-- ===== /PWA: install prompt (added) ===== -->
 </body></html>

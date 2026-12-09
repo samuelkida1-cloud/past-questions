@@ -1,96 +1,812 @@
 {
-"gst":{"courses":[
-{"code":"GST111","title":"Communication Skills in English"},
-{"code":"GST113","title":"Nigerian Peoples and Culture"},
-{"code":"GST212","title":"Philosophy, Logic and Human Existence"},
-{"code":"GST312","title":"Peace and Conflict Resolution"},
-{"code":"ENT211","title":"Entrepreneurship and Innovation"},
-{"code":"ENT311","title":"Venture Creation"}]},
-"faculties":[
-{"name":"Faculty of Arts","levelCount":4,
-"common":{"name":"Faculty courses (FAC)","courses":[
-{"code":"FAC201","title":"Digital Humanities: Application of Computer to the Arts"},
-{"code":"FAC202","title":"The Arts and Other Disciplines"},
-{"code":"FAC301","title":"Research Methods in the Arts"},
-{"code":"FAC302","title":"Theories in the Humanities"}]},
-"departments":[
-{"name":"Arabic Studies"},{"name":"English and Literary Studies"},{"name":"French"},{"name":"Hausa"},
-{"name":"History and Strategic Studies"},{"name":"Islamic Studies"},{"name":"Kanuri"},{"name":"Language and Linguistics"},
-{"name":"Theatre Arts","levels":[
-{"level":100,"courses":[
-{"code":"THA101","title":"Theatre Arts Workshop I"},
-{"code":"THA102","title":"History of the Theatre I"},
-{"code":"THA103","title":"Introduction to Design and Theatre Technology"},
-{"code":"THA104","title":"History of Drama and Theatre from Beginning to Medieval Period"},
-{"code":"THA105","title":"African Performing Arts"},
-{"code":"THA106","title":"Basic Communication Procedures"},
-{"code":"UNIMAID-THA113","title":"Introduction to Music in Peace Building"},
-{"code":"UNIMAID-THA114","title":"Fundamentals of Dance"},
-{"code":"UNIMAID-THA115","title":"Human Anatomy & Physiology for the Performing Arts"}]},
-{"level":200,"courses":[
-{"code":"THA201","title":"African Drama and Theatre in the Colonial Era"},
-{"code":"THA202","title":"Introduction to Media Arts"},
-{"code":"THA203","title":"Introduction to Dramatic Literature and Criticism"},
-{"code":"THA204","title":"Introduction to Directing"},
-{"code":"THA205","title":"Basic Speech Arts, Music and Acting Techniques"},
-{"code":"THA206","title":"History of Drama and Theatre: The Modern Period"},
-{"code":"THA207","title":"Fundamentals of Playwriting"},
-{"code":"THA208","title":"Children's Theatre Education"},
-{"code":"THA209","title":"Practical Participation/Production Workshop"},
-{"code":"THA210","title":"Community Theatre"},
-{"code":"UNIMAID-THA215","title":"Costume Design"},
-{"code":"UNIMAID-THA216","title":"Contemporary Music Styles"},
-{"code":"UNIMAID-THA217","title":"Video Production"},
-{"code":"UNIMAID-THA218","title":"Scenography, Lighting and Sound Effects"}]},
-{"level":300,"courses":[
-{"code":"THA301","title":"Media History"},
-{"code":"THA302","title":"Research Methods and Materials for the Humanities"},
-{"code":"THA303","title":"Educational Drama and Theatre"},
-{"code":"THA304","title":"Basic Choreography and Kinaesthetics"},
-{"code":"THA305","title":"SIWES"},
-{"code":"THA306","title":"Theatre Entrepreneurship"},
-{"code":"UNIMAID-THA356","title":"Digital Musical Production"},
-{"code":"UNIMAID-THA357","title":"Design & Theatre Technology"},
-{"code":"UNIMAID-THA358","title":"Film & TV Directing"}]},
-{"level":400,"courses":[]}]}]},
-{"name":"Faculty of Agricultural Science","levelCount":5,"departments":[
-{"name":"Agricultural Economics"},{"name":"Agricultural Extension Services"},{"name":"Animal Science"},{"name":"Crop Production"},
-{"name":"Crop Protection"},{"name":"Fisheries"},{"name":"Forestry and Wildlife"},{"name":"Soil Science"}]},
-{"name":"Faculty of Communications and Media Studies","levelCount":4,"departments":[
-{"name":"Journalism"},{"name":"Broadcasting"},{"name":"Film"},{"name":"Mass Communication"}]},
-{"name":"Faculty of Education","levelCount":4,"departments":[
-{"name":"Education (subject combinations)"},{"name":"Adult Education"},{"name":"Library and Information Science"},
-{"name":"Physical and Health Education"},{"name":"Continuing Education and Extension Services"}]},
-{"name":"Faculty of Engineering","levelCount":5,"departments":[
-{"name":"Agricultural and Environmental Resources Engineering"},{"name":"Chemical Engineering"},
-{"name":"Civil and Water Resources Engineering"},{"name":"Computer Engineering"},
-{"name":"Electrical and Electronics Engineering"},{"name":"Mechanical Engineering"},
-{"name":"Petroleum and Gas Engineering"},{"name":"Food Science and Technology"}]},
-{"name":"Faculty of Environmental Studies","levelCount":5,"departments":[
-{"name":"Architecture"},{"name":"Building"},{"name":"Industrial Design"},{"name":"Surveying and Geomatics"},
-{"name":"Urban and Regional Planning"},{"name":"Fine Arts"}]},
-{"name":"Faculty of Law","levelCount":5,"departments":[
-{"name":"Private Law"},{"name":"Public Law"},{"name":"Sharia Law"}]},
-{"name":"Faculty of Life Sciences","levelCount":4,"departments":[
-{"name":"Biochemistry"},{"name":"Biology"},{"name":"Biotechnology"},{"name":"Botany"},
-{"name":"Environmental Biology"},{"name":"Microbiology"},{"name":"Zoology"}]},
-{"name":"Faculty of Management Sciences","levelCount":4,"departments":[
-{"name":"Accountancy"},{"name":"Banking and Finance"},{"name":"Business Administration"},
-{"name":"Entrepreneurship"},{"name":"Marketing"},{"name":"Public Administration"}]},
-{"name":"Faculty of Pharmacy","levelCount":5,"departments":[
-{"name":"Pharmaceutics and Pharmaceutical Microbiology"},{"name":"Pharmacology and Toxicology"},{"name":"Pharmacognosy"},
-{"name":"Pharmaceutical Chemistry"},{"name":"Clinical Pharmacy and Pharmacy Administration"}]},
-{"name":"Faculty of Physical Sciences","levelCount":4,"departments":[
-{"name":"Chemistry"},{"name":"Physics"},{"name":"Mathematics"},{"name":"Statistics"}]},
-{"name":"Faculty of Social Sciences","levelCount":4,"departments":[
-{"name":"Economics"},{"name":"Geography"},{"name":"Mass Communication"},{"name":"Political Science"},
-{"name":"Psychology"},{"name":"Sociology and Anthropology"}]},
-{"name":"Faculty of Veterinary Medicine","levelCount":6,"departments":[
-{"name":"Veterinary Anatomy"},{"name":"Veterinary Pathology"},{"name":"Veterinary Physiology, Pharmacology and Biochemistry"},
-{"name":"Veterinary Microbiology and Parasitology"},{"name":"Veterinary Public Health and Preventive Medicine"},
-{"name":"Veterinary Surgery and Theriogenology"}]},
-{"name":"College of Medical Sciences","levelCount":6,"departments":[
-{"name":"Medicine and Surgery (MBBS)"},{"name":"Dentistry (BDS)"},{"name":"Nursing Science"},{"name":"Medical Laboratory Science"},
-{"name":"Medical Radiography"},{"name":"Medical Rehabilitation (Physiotherapy)"},{"name":"Human Anatomy"},
-{"name":"Human Physiology"},{"name":"Nutrition and Dietetics"},{"name":"Ear, Nose and Throat Surgery"}]}
-]}
+  "gst": {
+    "courses": [
+      { "code": "GST111", "title": "Communication Skills in English" },
+      { "code": "GST112", "title": "Nigerian Peoples and Culture" },
+      { "code": "GST212", "title": "Philosophy, Logic and Human Existence" },
+      { "code": "GST312", "title": "Peace and Conflict Resolution" },
+      { "code": "ENT211", "title": "Entrepreneurship and Innovation" },
+      { "code": "ENT311", "title": "Venture Creation" }
+    ]
+  },
+  "faculties": [
+    {
+      "name": "Faculty of Arts",
+      "levelCount": 4,
+      "common": {
+        "name": "Faculty courses (FAC)",
+        "courses": [
+          { "code": "FAC201", "title": "Digital Humanities: Application of Computer to the Arts" },
+          { "code": "FAC202", "title": "The Arts and Other Disciplines" },
+          { "code": "FAC301", "title": "Research Methods in the Arts" },
+          { "code": "FAC302", "title": "Theories in the Humanities" }
+        ]
+      },
+      "departments": [
+        { "name": "Arabic Studies" },
+        {
+          "name": "English and Literary Studies",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "ENG101", "title": "A Survey of the English Language" },
+                { "code": "ENG102", "title": "Introduction to English Grammar and Composition" },
+                { "code": "ENG103", "title": "Spoken English (Practical)" },
+                { "code": "LIT104", "title": "Introduction to Poetry" },
+                { "code": "LIT105", "title": "Introduction to Prose Literature" },
+                { "code": "LIT106", "title": "Introduction to Drama" },
+                { "code": "LIT107", "title": "Introduction to Creative Writing I (Practical)" },
+                { "code": "UNIMAID-ENG100", "title": "Language and Culture in North Eastern Nigeria" },
+                { "code": "UNIMAID-ENG108", "title": "English in Business Communication" },
+                { "code": "UNIMAID-LIT109", "title": "Introduction to Nigerian Literature in English" },
+                { "code": "UNIMAID-LIT110", "title": "Introduction to African Literature in English" },
+                { "code": "UNIMAID-LIT111", "title": "Introduction to Oral Literature in North East Nigeria" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "ENG201", "title": "An Introduction to Morphology and Syntax" },
+                { "code": "ENG207", "title": "Varieties of English Language (Including English-based Pidgins and Creoles)" },
+                { "code": "LIT201", "title": "A Survey of English Literature from Anglo-Saxon to the Elizabethan Period" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "ENG302", "title": "Phonology of English" },
+                { "code": "LIT301", "title": "Folklore in African Literature I" },
+                { "code": "LIT302", "title": "Modern African Literature" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "ENG401", "title": "Topics in English Grammar" },
+                { "code": "ENG402", "title": "Pragmatics" },
+                { "code": "ENG403", "title": "Discourse Studies" },
+                { "code": "ENG403-LIN408", "title": "Psycholinguistics" },
+                { "code": "ENG404-LIN403", "title": "Multilingualism" }
+              ]
+            }
+          ]
+        },
+        { "name": "French" },
+        { "name": "Hausa" },
+        {
+          "name": "History and Strategic Studies",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "HIS101", "title": "Introduction to History / Africa up to 1800" },
+                { "code": "HIS102", "title": "Introduction to Archaeology of Africa" },
+                { "code": "HIS103", "title": "History of Human Evolution / Introduction to History" },
+                { "code": "HIS104", "title": "Nigeria up to 1800" },
+                { "code": "HIS105", "title": "Major World Civilizations" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "HIS201", "title": "Nigeria from 1000 – 1900" },
+                { "code": "HIS202", "title": "Economic History of Nigeria in the 19th Century" },
+                { "code": "HIS203", "title": "Global History of Slavery and the Slave Trade" },
+                { "code": "HIS204", "title": "History of Islam and Christianity in West Africa from 1500 to 1900" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "HIS302", "title": "History Research Methods, Script Writing and Digital History Workshop" },
+                { "code": "HIS314", "title": "Africa and European Imperialism up to 1960" },
+                { "code": "HIS315", "title": "African Political Thought" },
+                { "code": "HIS316", "title": "International Relations and Diplomacy of the Major Powers" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "HIS401", "title": "Philosophy of History / Nigeria from 1970 to the Present" },
+                { "code": "HIS402", "title": "Economic History of Nigeria in the 20th Century" },
+                { "code": "HIS403", "title": "Learning from the Past: Applied History, Critical Thinking and Decision Making / Nigeria Since 1960" },
+                { "code": "HIS405", "title": "Special Paper (Local History)" },
+                { "code": "HIS406", "title": "Introduction to Contemporary Strategic Studies" },
+                { "code": "HIS410", "title": "Research Project / Long Essay" }
+              ]
+            }
+          ]
+        },
+        { "name": "Islamic Studies" },
+        { "name": "Kanuri" },
+        { "name": "Language and Linguistics" },
+        {
+          "name": "Theatre Arts",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "THA101", "title": "Theatre Arts Workshop I" },
+                { "code": "THA102", "title": "History of the Theatre I" },
+                { "code": "THA103", "title": "Introduction to Design and Theatre Technology" },
+                { "code": "THA104", "title": "History of Drama and Theatre from Beginning to Medieval Period" },
+                { "code": "THA105", "title": "African Performing Arts" },
+                { "code": "THA106", "title": "Basic Communication Procedures" },
+                { "code": "UNIMAID-THA113", "title": "Introduction to Music in Peace Building" },
+                { "code": "UNIMAID-THA114", "title": "Fundamentals of Dance" },
+                { "code": "UNIMAID-THA115", "title": "Human Anatomy & Physiology for the Performing Arts" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "THA201", "title": "African Drama and Theatre in the Colonial Era" },
+                { "code": "THA202", "title": "Introduction to Media Arts" },
+                { "code": "THA203", "title": "Introduction to Dramatic Literature and Criticism" },
+                { "code": "THA204", "title": "Introduction to Directing" },
+                { "code": "THA205", "title": "Basic Speech Arts, Music and Acting Techniques" },
+                { "code": "THA206", "title": "History of Drama and Theatre: The Modern Period" },
+                { "code": "THA207", "title": "Fundamentals of Playwriting" },
+                { "code": "THA208", "title": "Children's Theatre Education" },
+                { "code": "THA209", "title": "Practical Participation/Production Workshop" },
+                { "code": "THA210", "title": "Community Theatre" },
+                { "code": "UNIMAID-THA215", "title": "Costume Design" },
+                { "code": "UNIMAID-THA216", "title": "Contemporary Music Styles" },
+                { "code": "UNIMAID-THA217", "title": "Video Production" },
+                { "code": "UNIMAID-THA218", "title": "Scenography, Lighting and Sound Effects" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "THA301", "title": "Media History" },
+                { "code": "THA302", "title": "Research Methods and Materials for the Humanities" },
+                { "code": "THA303", "title": "Educational Drama and Theatre" },
+                { "code": "THA304", "title": "Basic Choreography and Kinaesthetics" },
+                { "code": "THA305", "title": "SIWES" },
+                { "code": "THA306", "title": "Theatre Entrepreneurship" },
+                { "code": "UNIMAID-THA356", "title": "Digital Musical Production" },
+                { "code": "UNIMAID-THA357", "title": "Design & Theatre Technology" },
+                { "code": "UNIMAID-THA358", "title": "Film & TV Directing" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "THA401", "title": "Advanced Theatre Management and Administration" },
+                { "code": "THA403", "title": "Performing Arts Theories and Criticism" },
+                { "code": "THA404", "title": "Culture and Hospitality" },
+                { "code": "THA405", "title": "Black American Drama" },
+                { "code": "THA409", "title": "Form and Analysis" },
+                { "code": "THA411", "title": "Applied Music" },
+                { "code": "THA413", "title": "Orchestration" },
+                { "code": "THA415", "title": "Musicology" },
+                { "code": "THA417", "title": "Contemporary Nigerian Composers of Art Music" },
+                { "code": "THA419", "title": "Field Work" },
+                { "code": "THA421", "title": "Advanced Choreography II" },
+                { "code": "THA423", "title": "Twentieth Century Dance" },
+                { "code": "THA425", "title": "Advanced Dance Workshop" },
+                { "code": "THA431", "title": "Advanced Scene Design" },
+                { "code": "THA433", "title": "Advanced Stage and Lighting Design" },
+                { "code": "THA435", "title": "Advanced Costuming" },
+                { "code": "THA437", "title": "Property Design and Construction" },
+                { "code": "THA449", "title": "Special Workshop in Design and Theatre" },
+                { "code": "THA451", "title": "Advanced Script Writing" },
+                { "code": "THA453", "title": "Film Production Design" },
+                { "code": "THA455", "title": "Film Production Workshop" },
+                { "code": "THA457", "title": "Digital Editing I" },
+                { "code": "THA459", "title": "Advert and Image Making" },
+                { "code": "THA499", "title": "Final Year Special Project" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculty of Agricultural Science",
+      "levelCount": 5,
+      "departments": [
+        {
+          "name": "Agricultural Economics",
+          "levels": [
+            { "level": 100, "courses": [] },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "AGR202", "title": "Introduction to Agricultural Economics, Extension and Rural Sociology" },
+                { "code": "AEA251", "title": "Introduction to Agricultural Economics" },
+                { "code": "AEC205", "title": "Introduction to Agricultural Marketing I" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "AGE305", "title": "Data Science and Statistical Computing" },
+                { "code": "AGE306", "title": "Application of Computer to Agriculture" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "AGE404", "title": "Farm Records and Accounting" },
+                { "code": "AGE406", "title": "Agricultural Marketing Techniques" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agricultural Extension Services",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "AEX101", "title": "Philosophy and Principles of Agricultural Extension" },
+                { "code": "AEX102", "title": "Psychology in Extension" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "AEX201", "title": "Introduction to Agricultural Extension and Extension Teaching Methods" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "AEX301", "title": "Introduction to Rural Sociology" },
+                { "code": "AEX312", "title": "Agricultural Laws and Reforms" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "AEX482", "title": "Introduction to Research Methods in Extension" },
+                { "code": "AEX511", "title": "Agricultural Administration, Organization and Supervision" },
+                { "code": "AEX521", "title": "Communication and Diffusion of Innovations" },
+                { "code": "AEX522", "title": "Facilitation and Advocacy in Extension" },
+                { "code": "AEX552", "title": "Rural Community Development" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Animal Science",
+          "levels": [
+            { "level": 100, "courses": [] },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "AGR202", "title": "Introduction to Agricultural Economics, Extension and Rural Sociology" },
+                { "code": "ANS201", "title": "Introduction to Animal Science / Livestock Production" },
+                { "code": "APH222", "title": "Principles of Animal Health" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "ANS301", "title": "Animal Anatomy and Physiology" },
+                { "code": "ANS302", "title": "Principles of Animal Nutrition" },
+                { "code": "ANS303", "title": "Principles of Animal Genetics and Breeding" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "ANS401", "title": "Monogastric / Poultry and Swine Production" },
+                { "code": "ANS402", "title": "Ruminant / Cattle, Sheep and Goat Production" },
+                { "code": "ANS403", "title": "Pasture and Range Management" },
+                { "code": "ANS404", "title": "Animal Products Processing and Handling" },
+                { "code": "ANS499", "title": "Research Project / Seminar" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Crop Production",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "AGR102", "title": "Introduction to Agriculture I" },
+                { "code": "AGR112", "title": "Introduction to Agriculture II" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "AGR201", "title": "General Agriculture" },
+                { "code": "AGR202", "title": "Introduction to Agricultural Economics, Extension and Rural Sociology" },
+                { "code": "CSC221", "title": "Crop Anatomy, Taxonomy and Physiology" },
+                { "code": "CSC222", "title": "Principles of Crop Production" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "CSC321", "title": "Arable Crop Production" },
+                { "code": "CSC322", "title": "Crop Genetics and Breeding" },
+                { "code": "CSC331", "title": "Principles of Crop Protection" },
+                { "code": "CSC342", "title": "Permanent Crop Production" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "CSC511", "title": "Field Experimentation and Data Analysis" },
+                { "code": "CSC512", "title": "Plant Nutrition" },
+                { "code": "CSC521", "title": "Field Crops" },
+                { "code": "CSC522", "title": "Forage and Fodder Crops" },
+                { "code": "CSC541", "title": "Vegetable Crops" },
+                { "code": "CSC542", "title": "Plantation Crops" },
+                { "code": "CSC544", "title": "Post-Harvest Physiology and Product Storage" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Crop Protection",
+          "levels": [
+            { "level": 100, "courses": [] },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "AGR201", "title": "General Agriculture" },
+                { "code": "AGR202", "title": "Introduction to Agricultural Economics, Extension and Rural Sociology" },
+                { "code": "CPP201", "title": "Principles of Crop Protection / Introduction to Crop Protection" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "CPP301", "title": "Agricultural Entomology" },
+                { "code": "CPP302", "title": "Introduction to Plant Pathology" },
+                { "code": "CPP303", "title": "Weed Science and Control" },
+                { "code": "CRP311", "title": "Stored Produce Protection" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "CPP401", "title": "Integrated Pest Management (IPM)" },
+                { "code": "CPP402", "title": "Plant Nematology and Virology" },
+                { "code": "CPP403", "title": "Pesticide Toxicology, Formulation and Application" },
+                { "code": "CPP404", "title": "Field Crop Pests and Diseases" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fisheries",
+          "levels": [
+            { "level": 100, "courses": [] },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "AGR202", "title": "Introduction to Agricultural Economics, Extension and Rural Sociology" },
+                { "code": "FIS201", "title": "Introduction to Fisheries and Aquaculture" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "FIS301", "title": "Ichthyology (Morphology, Taxonomy and Biology of Fishes)" },
+                { "code": "FIS302", "title": "Limnology and Aquatic Ecology" },
+                { "code": "FIS303", "title": "Principles of Aquaculture and Pond Management" },
+                { "code": "FIS304", "title": "Fish Nutrition and Feed Technology" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "FIS401", "title": "Fish Breeding and Genetics" },
+                { "code": "FIS402", "title": "Fish Pathology and Fish Health Management" },
+                { "code": "FIS403", "title": "Capture Fisheries, Gear Technology and Artisanal Fishing" },
+                { "code": "FIS404", "title": "Fish Processing, Preservation and Quality Control" },
+                { "code": "FIS405", "title": "Fisheries Economics, Management and Extension" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Forestry and Wildlife",
+          "levels": [
+            { "level": 100, "courses": [] },
+            { "level": 200, "courses": [] },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "FWM301", "title": "Silviculture and Forest Nursery Practices" },
+                { "code": "FWM302", "title": "Forest Mensuration and Biometrics" },
+                { "code": "FWM303", "title": "Principles of Wildlife Ecology and Conservation" },
+                { "code": "FWM304", "title": "Agroforestry Systems and Arid Zone Afforestation" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "FWM401", "title": "Forest Management and Planning" },
+                { "code": "FWM402", "title": "Wildlife Management, Park Administration and Eco-Tourism" },
+                { "code": "FWM403", "title": "Forest Economics, Policy and Extension" },
+                { "code": "FWM404", "title": "Wood Science, Forest Products and Utilization" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Soil Science",
+          "levels": [
+            { "level": 100, "courses": [] },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "AGR202", "title": "Introduction to Agricultural Economics, Extension and Rural Sociology" },
+                { "code": "SOS201", "title": "Principles of Soil Science / Introduction to Soil Science" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "SOS301", "title": "Soil Physics and Soil Water Management" },
+                { "code": "SOS302", "title": "Soil Chemistry and Mineralogy" },
+                { "code": "SOS303", "title": "Soil Microbiology and Organic Matter" },
+                { "code": "SOS304", "title": "Pedology, Soil Genesis and Soil Classification" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "SOS401", "title": "Soil Fertility and Plant Nutrition" },
+                { "code": "SOS402", "title": "Soil Survey, Land Use Planning and Remote Sensing" },
+                { "code": "SOS403", "title": "Soil and Water Conservation, Erosion Control and Land Reclamation" },
+                { "code": "SOS404", "title": "Soil and Plant Analysis / Laboratory Techniques" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculty of Communications and Media Studies",
+      "levelCount": 4,
+      "departments": [
+        {
+          "name": "Journalism",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "JRN101", "title": "Introduction to Mass Communication and Journalism" },
+                { "code": "JRN102", "title": "History of Nigerian and Global Media" },
+                { "code": "JRN103", "title": "Foundations of News Writing and Reporting" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "JRN201", "title": "Principles of News Reporting and Writing" },
+                { "code": "JRN202", "title": "Editing and Copy-Editing for Print" },
+                { "code": "JRN203", "title": "Media Law, Ethics and Press Freedom" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "JRN301", "title": "Investigative and Interpretative Reporting" },
+                { "code": "JRN302", "title": "Feature, Editorial and Opinion Writing" },
+                { "code": "JRN303", "title": "Broadcast Journalism (Radio and Television Reporting)" },
+                { "code": "JRN304", "title": "Photojournalism and Visual Storytelling" },
+                { "code": "JRN305", "title": "Digital and Online Journalism" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "JRN401", "title": "Specialized Reporting (Politics, Business, Environment, Conflict/Development)" },
+                { "code": "JRN402", "title": "Newspaper and Magazine Production / Workshop" },
+                { "code": "JRN403", "title": "Media Management and Economics" },
+                { "code": "JRN404", "title": "Research Methods in Journalism and Media Studies" },
+                { "code": "JRN409", "title": "Long Essay / Capstone Media Project" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Broadcasting",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "BCJ101", "title": "Introduction to Broadcasting" },
+                { "code": "CMS101", "title": "Introduction to Human Communication" },
+                { "code": "BRC102", "title": "History and Evolution of Radio and Television Broadcasting" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "BRC201", "title": "Principles and Practice of Broadcasting" },
+                { "code": "BRC202", "title": "Broadcast Writing and Announcing / On-Air Presentation" },
+                { "code": "BRC203", "title": "Studio Operations, Sound and Camera Techniques" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "BRC301", "title": "Radio Programme Writing and Production" },
+                { "code": "BRC302", "title": "Television Programme Writing and Production" },
+                { "code": "BRC303", "title": "Broadcast Journalism and News Packaging" },
+                { "code": "BRC304", "title": "Broadcast Programming, Scheduling and Management" },
+                { "code": "BRC305", "title": "Broadcast Law, Ethics and NBC Code" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "BRC401", "title": "Advanced Radio and Television Production" },
+                { "code": "BRC402", "title": "Documentary, Podcasting and Digital/Live Streaming Production" },
+                { "code": "BRC403", "title": "Educational and Development Broadcasting" },
+                { "code": "BRC404", "title": "Research Methods in Broadcasting and Media Studies" },
+                { "code": "BRC421", "title": "Industrial Attachment (SIWES) / Research Project or Capstone Broadcast Production" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Film",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "FLM101", "title": "Introduction to Film and Cinema Studies" },
+                { "code": "FLM102", "title": "History of World and African Cinema" },
+                { "code": "THA113", "title": "Introduction to Film and Video Production" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "FLM201", "title": "Screenwriting and Narrative Structure" },
+                { "code": "FLM202", "title": "Camera Craft, Lenses and Visual Composition" },
+                { "code": "FLM203", "title": "Production Design, Lighting and Location Sound" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "FLM301", "title": "Film Directing and Working with Cast and Crew" },
+                { "code": "FLM302", "title": "Cinematography and Multi-Camera Production" },
+                { "code": "FLM303", "title": "Non-Linear Editing, Sound Design and Post-Production" },
+                { "code": "FLM304", "title": "Documentary Filmmaking and Non-Fiction Storytelling" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "FLM401", "title": "Film Production Management, Budgeting and Distribution" },
+                { "code": "FLM402", "title": "Nollywood, African Cinema and Film Theory" },
+                { "code": "FLM403", "title": "Film Law, Copyright and Media Ethics" },
+                { "code": "FLM404", "title": "Research Methods in Film and Media Studies" },
+                { "code": "FLM409", "title": "Short Film / Documentary Capstone and Research Essay" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mass Communication",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "CMS101", "title": "Introduction to Human Communication" },
+                { "code": "MCM101", "title": "Introduction to Mass Communication" },
+                { "code": "MCM102", "title": "Foundations of Broadcasting and Film" },
+                { "code": "MCM103", "title": "Introduction to Advertising" },
+                { "code": "MCM104", "title": "Introduction to News Writing" },
+                { "code": "MCM105", "title": "Introduction to Book Publishing" },
+                { "code": "MCM111", "title": "Writing for the Media" },
+                { "code": "MCM112", "title": "Principles of Public Relations" },
+                { "code": "MCM113", "title": "African Communication Systems" },
+                { "code": "MCM114", "title": "Introduction to Photojournalism" }
+              ]
+            },
+            {
+              "level": 200,
+              "courses": [
+                { "code": "CMS201", "title": "History of Nigerian Media" },
+                { "code": "MCM201", "title": "Critical and Reviewing Writing" },
+                { "code": "MCM203", "title": "Feature Writing" },
+                { "code": "MCM205", "title": "Techniques in Book Publishing" },
+                { "code": "MCM207", "title": "Radio/TV News Reporting" },
+                { "code": "MCM208", "title": "Radio/Television Programme Writing" },
+                { "code": "MCM209", "title": "Drama, Film and Documentary" },
+                { "code": "MCM211", "title": "Basics of Screenwriting and Film" },
+                { "code": "MCM213", "title": "Writing for Public Relations" },
+                { "code": "MCM214", "title": "Advert Copy Writing" }
+              ]
+            },
+            {
+              "level": 300,
+              "courses": [
+                { "code": "CMS301", "title": "Theories of Communication" },
+                { "code": "CMS302", "title": "Foundation of Communication Research" },
+                { "code": "CMS303", "title": "Data Analysis in Communication Research" },
+                { "code": "MCM301", "title": "Mass Communication and Politics" },
+                { "code": "MCM302", "title": "Online Journalism" },
+                { "code": "MCM303", "title": "Gender and Communication" },
+                { "code": "MCM305", "title": "Newspaper/Magazine Management and Production" },
+                { "code": "MCM306", "title": "Investigative Journalism" },
+                { "code": "MCM308", "title": "Broadcast Programming, Management and Operations" },
+                { "code": "MCM312", "title": "Fundamentals of Publishing" }
+              ]
+            },
+            {
+              "level": 400,
+              "courses": [
+                { "code": "CMS401", "title": "International Communication" },
+                { "code": "CMS411", "title": "Research Methodology" },
+                { "code": "MCM405", "title": "Mass Media Law" },
+                { "code": "MCM407", "title": "Message Design for Development" },
+                { "code": "MCM401", "title": "Original Research Project / Long Essay" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculty of Education",
+      "levelCount": 4,
+      "departments": [
+        { "name": "Education (subject combinations)" },
+        {
+          "name": "Adult Education",
+          "levels": [
+            {
+              "level": 100,
+              "courses": [
+                { "code": "EDUC101", "title": "Introduction to Teaching and Foundations of Education" },
+                { "code": "EAE101", "title": "Introduction to Adult Education" },
+                { "code": "EAE102", "title": "Adult Education and Development" },
+                { "code": "EAE111", "title": "Literacy and Vocational Skills for Development" },
+                { "code": "EAE112", "title": "Oracy and Linguistic Literacy in English" },
+                { "code": "EAE121", "title": "Introduction to Community Development" },
+                { "code": "EAE122", "title": "Adult Education and Community Development" },
+                { "code": "EAE131", "title": "Working with Marginal Groups" },
+                { "code": "EAE132", "title": "Critical Pedagogy" },
+                { "code": "EAE141", "title": "Historical Perspectives of Cooperatives in Nigeria" },
+                { "code": "EAE142", "title": "Introduction to Philosophy of Cooperatives and Cooperative Management" },
+                { "code": "EAE151", "title": "Introduction to Gender Studies" }
+              ]
+            }
+          ]
+        },
+        { "name": "Library and Information Science" },
+        { "name": "Physical and Health Education" },
+        { "name": "Continuing Education and Extension Services" }
+      ]
+    },
+    {
+      "name": "Faculty of Engineering",
+      "levelCount": 5,
+      "departments": [
+        { "name": "Agricultural and Environmental Resources Engineering" },
+        { "name": "Chemical Engineering" },
+        { "name": "Civil and Water Resources Engineering" },
+        { "name": "Computer Engineering" },
+        { "name": "Electrical and Electronics Engineering" },
+        { "name": "Mechanical Engineering" },
+        { "name": "Petroleum and Gas Engineering" },
+        { "name": "Food Science and Technology" }
+      ]
+    },
+    {
+      "name": "Faculty of Environmental Studies",
+      "levelCount": 5,
+      "departments": [
+        { "name": "Architecture" },
+        { "name": "Building" },
+        { "name": "Industrial Design" },
+        { "name": "Surveying and Geomatics" },
+        { "name": "Urban and Regional Planning" },
+        { "name": "Fine Arts" }
+      ]
+    },
+    {
+      "name": "Faculty of Law",
+      "levelCount": 5,
+      "departments": [
+        { "name": "Private Law" },
+        { "name": "Public Law" },
+        { "name": "Sharia Law" }
+      ]
+    },
+    {
+      "name": "Faculty of Life Sciences",
+      "levelCount": 4,
+      "departments": [
+        { "name": "Biochemistry" },
+        { "name": "Biology" },
+        { "name": "Biotechnology" },
+        { "name": "Botany" },
+        { "name": "Environmental Biology" },
+        { "name": "Microbiology" },
+        { "name": "Zoology" }
+      ]
+    },
+    {
+      "name": "Faculty of Management Sciences",
+      "levelCount": 4,
+      "departments": [
+        { "name": "Accountancy" },
+        { "name": "Banking and Finance" },
+        { "name": "Business Administration" },
+        { "name": "Entrepreneurship" },
+        { "name": "Marketing" },
+        { "name": "Public Administration" }
+      ]
+    },
+    {
+      "name": "Faculty of Pharmacy",
+      "levelCount": 5,
+      "departments": [
+        { "name": "Pharmaceutics and Pharmaceutical Microbiology" },
+        { "name": "Pharmacology and Toxicology" },
+        { "name": "Pharmacognosy" },
+        { "name": "Pharmaceutical Chemistry" },
+        { "name": "Clinical Pharmacy and Pharmacy Administration" }
+      ]
+    },
+    {
+      "name": "Faculty of Physical Sciences",
+      "levelCount": 4,
+      "departments": [
+        { "name": "Chemistry" },
+        { "name": "Physics" },
+        { "name": "Mathematics" },
+        { "name": "Statistics" }
+      ]
+    },
+    {
+      "name": "Faculty of Social Sciences",
+      "levelCount": 4,
+      "departments": [
+        { "name": "Economics" },
+        { "name": "Geography" },
+        { "name": "Mass Communication" },
+        { "name": "Political Science" },
+        { "name": "Psychology" },
+        { "name": "Sociology and Anthropology" }
+      ]
+    },
+    {
+      "name": "Faculty of Veterinary Medicine",
+      "levelCount": 6,
+      "departments": [
+        { "name": "Veterinary Anatomy" },
+        { "name": "Veterinary Pathology" },
+        { "name": "Veterinary Physiology, Pharmacology and Biochemistry" },
+        { "name": "Veterinary Microbiology and Parasitology" },
+        { "name": "Veterinary Public Health and Preventive Medicine" },
+        { "name": "Veterinary Surgery and Theriogenology" }
+      ]
+    },
+    {
+      "name": "College of Medical Sciences",
+      "levelCount": 6,
+      "departments": [
+        { "name": "Medicine and Surgery (MBBS)" },
+        { "name": "Dentistry (BDS)" },
+        { "name": "Nursing Science" },
+        { "name": "Medical Laboratory Science" },
+        { "name": "Medical Radiography" },
+        { "name": "Medical Rehabilitation (Physiotherapy)" },
+        { "name": "Human Anatomy" },
+        { "name": "Human Physiology" },
+        { "name": "Nutrition and Dietetics" },
+        { "name": "Ear, Nose and Throat Surgery" }
+      ]
+    }
+  ]
+}

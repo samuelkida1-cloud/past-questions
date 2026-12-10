@@ -674,7 +674,7 @@ function getFacEmoji(name) {
 function home(a){
  var profile = store("user_profile"); if (!profile) { setupProfile(a); return; }
  var todayStr = new Date().toDateString(); var dailyDone = store("daily_10_date") === todayStr;
- if (!dailyDone) { setTimeout(showDailyPopup, 500); }
+ if (!dailyDone && !window.__dailyShown) { window.__dailyShown = true; setTimeout(showDailyPopup, 500); }
  var streakCount = updateStreak();
  var avatar = store("user_avatar");
  
@@ -753,32 +753,9 @@ function faculty(a,f){
  a.appendChild(grid);
 }
 
-/* --- BEAUTIFUL LEVEL SCREEN (WITH SECOND PROVIDER AD) --- */
+/* --- BEAUTIFUL LEVEL SCREEN --- */
 function dept(a,d,f){
  a.appendChild(h("h2", null, d.name + " Levels"));
-
- // =========================================================
- // 🔥 AD SPACE FOR SECOND PROVIDER (Monetag Vignette)
- // =========================================================
- var adContainer = h("div", "ad-spot-levels");
- var iframe = document.createElement('iframe');
- adContainer.appendChild(iframe);
- a.appendChild(adContainer);
-
- var doc = iframe.contentWindow.document;
- doc.open();
- doc.write(`
-   <html>
-     <head>
-       <style>body { margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; height: 100vh; background: transparent; }</style>
-     </head>
-     <body>
-       <script>(function(s){s.dataset.zone='12458123',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))<\/script>
-     </body>
-   </html>
- `);
- doc.close();
- // =========================================================
 
  var ls = d.levels;
  if(!ls){ ls=[]; for(var i=1;i<=(f.levelCount||4);i++) ls.push({level:i*100,courses:[]}); }
@@ -1283,4 +1260,10 @@ function home(a){
  };
 })();
 </script>
+
+<!-- ========================================================= -->
+<!-- MONETAG MULTITAG (YOUR AD CODE IS HERE) -->
+<!-- ========================================================= -->
+<script src="https://quge5.com/88/tag.min.js" data-zone="322759" async data-cfasync="false"></script>
+
 </body></html>

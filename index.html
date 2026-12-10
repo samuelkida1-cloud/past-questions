@@ -1270,4 +1270,71 @@ function home(a){
  };
 })();
 </script>
+  <script>
+var PDFJS_SRC="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+var PDFJS_WORKER="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+function loadPdfJs(cb){
+ if(window.pdfjsLib){cb(true);return;}
+ var s=document.createElement("script");s.src=PDFJS_SRC;
+ s.onload=function(){window.pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_WORKER;cb(true);};
+ s.onerror=function(){cb(false);};
+ document.head.appendChild(s);}
+
+function findPdfs(c,cb){
+ var k=key(c.code),urls=["pdf/"+k+".pdf","pdf/"+k+"-2.pdf","pdf/"+k+"-3.pdf"],found=[],n=0;
+ urls.forEach(function(u,i){
+  fetch(u,{method:"HEAD"}).then(function(r){
+   if(r.ok&&(r.headers.get("content-type")||"").toLowerCase().indexOf("pdf")>-1)found[i]=u;
+  }).catch(function(){}).then(function(){n++;if(n===urls.length)cb(found.filter(Boolean));});});}
+
+function pdfReader(a,c,url){
+ a.appendChild(h("h2",null,c.title));
+ var info=h("p","muted","Loading handout...");a.appendChild(info);
+ var dl=h("a",null,"Download PDF");dl.href=url;dl.setAttribute("download","");
+ dl.style.cssText="display:block;text-align:center;margin:8px 0 12px;font-weight:700;color:#1a73e8";
+ a.appendChild(dl);
+ var box=h("div");a.appendChild(box);
+ loadPdfJs(function(ok){
+  if(!ok){info.textContent="Could not load the reader. Use Download PDF instead.";return;}
+  pdfjsLib.getDocument(url).promise.then(function(pdf){
+   info.textContent=pdf.numPages+" pages. Scroll to read.";
+   var W=Math.min(box.clientWidth||360,800),dpr=Math.min(window.devicePixelRatio||1,2);
+   var io=new IntersectionObserver(function(es){es.forEach(function(en){
+    if(!en.isIntersecting)return;
+    var cv=en.target;io.unobserve(cv);
+    pdf.getPage(+cv.dataset.p).then(function(pg){
+     var v1=pg.getViewport({scale:1}),sc=W/v1.width,v=pg.getViewport({scale:sc*dpr});
+     cv.width=v.width;cv.height=v.height;cv.style.width=W+"px";cv.style.height=(v.height/dpr)+"px";cv.style.minHeight="0";
+     pg.render({canvasContext:cv.getContext("2d"),viewport:v});});});},{rootMargin:"700px"});
+   for(var p=1;p<=pdf.numPages;p++){
+    var cv=document.createElement("canvas");cv.dataset.p=p;
+    cv.style.cssText="display:block;margin:8px auto;background:#fff;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.15);width:100%;min-height:320px";
+    box.appendChild(cv);io.observe(cv);}
+  }).catch(function(){info.textContent="Could not open this PDF. Use Download PDF instead.";});
+ });}
+
+function coursePage(a,c){
+ a.appendChild(h("h2",null,c.title));a.appendChild(h("p","muted",c.code));
+ var p=store("best_"+key(c.code)+"_practice"),e=store("best_"+key(c.code)+"_exam");
+ var b1=h("button","btn","Practice test (20 questions)");b1.onclick=function(){start(c,"practice");};
+ var b2=h("button","btn","Exam mode (timed)");b2.onclick=function(){start(c,"exam");};
+ a.appendChild(b1);a.appendChild(b2);
+ var pdfBox=h("div");a.appendChild(pdfBox);
+ var ws=store("weak_"+key(c.code))||[];
+ if(ws.length>0){
+  var b3=h("button","btn","Review Weak Spots ("+ws.length+")");
+  b3.style.background="linear-gradient(135deg,#e65c00,#ff8c00)";b3.style.boxShadow="0 6px 16px rgba(230,92,0,.28)";
+  b3.onclick=function(){start(c,"weak");};a.appendChild(b3);}
+ if(p!=null||e!=null)a.appendChild(h("p","muted","Best scores: practice "+(p==null?"-":p+"%")+" | exam "+(e==null?"-":e+"%")));
+ function green(b){b.style.background="linear-gradient(135deg,#2e9e5b,#43a047)";b.style.boxShadow="0 6px 16px rgba(46,158,91,.28)";}
+ if(c.mat){var bm=h("button","btn","\uD83D\uDCD6 Open course material");green(bm);bm.onclick=function(){window.open(c.mat,"_blank");};pdfBox.appendChild(bm);}
+ findPdfs(c,function(list){
+  list.forEach(function(u,i){
+   var b=h("button","btn","\uD83D\uDCD6 Read PDF"+(list.length>1?" "+(i+1):""));green(b);
+   b.onclick=function(){go(function(x){pdfReader(x,c,u);},c.code+" PDF");};
+   pdfBox.appendChild(b);});
+  if(!list.length&&!c.mat)pdfBox.appendChild(h("p","muted","Reading materials: coming soon."));});
+}
+</script>
 </body></html>

@@ -1111,4 +1111,176 @@ body.dark #installCard .x{color:#9fb0d0}
   if (isIOS) { window.addEventListener('load', function(){ setTimeout(function(){ show('ios'); }, 1200); }); }
 })();
 </script>
+  <style>
+#installCard{bottom:auto;top:12px;top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:14px;transform:translateY(-150%);z-index:200}
+#installCard.show{transform:translateY(0)}
+</style>
+<script>
+/* Fix 1: Edit Profile crash */
+function setupProfile(a) {
+  a.innerHTML = "";
+  a.appendChild(h("h2", null, "Welcome! 👋"));
+  a.appendChild(h("p", "muted", "Tell us about yourself so we can personalize your experience."));
+
+  var avWrap = h("div", "avatar-upload-wrap");
+  var avPrev = h("div", "avatar-preview"); avPrev.id = "avPrev";
+  var avImg = store("user_avatar");
+  if (avImg) { var im = h("img"); im.src = avImg; avPrev.appendChild(im); } else { avPrev.textContent = "📷"; }
+
+  var fileIn = document.createElement("input"); fileIn.type = "file"; fileIn.accept = "image/*"; fileIn.style.display = "none";
+  fileIn.onchange = function(e) {
+    if (e.target.files && e.target.files[0]) {
+      resizeImage(e.target.files[0], function(base64) {
+        avPrev.innerHTML = ""; var newImg = h("img"); newImg.src = base64; avPrev.appendChild(newImg);
+        store("user_avatar", base64);
+      });
+    }
+  };
+  avPrev.onclick = function() { fileIn.click(); };
+  var avLabel = h("div", "avatar-label", "Upload Photo");
+  avLabel.onclick = function() { fileIn.click(); };
+  avWrap.appendChild(avPrev); avWrap.appendChild(avLabel); avWrap.appendChild(fileIn);
+  a.appendChild(avWrap);
+
+  var fGroup = h("div", "form-group"); fGroup.appendChild(h("label", null, "Faculty"));
+  var fSel = h("select"); fSel.id = "selFac";
+  fSel.innerHTML = '<option value="">-- Select Faculty --</option>';
+  DATA.faculties.forEach(function(f, i) { fSel.innerHTML += '<option value="'+i+'">'+f.name+'</option>'; });
+  fGroup.appendChild(fSel); a.appendChild(fGroup);
+
+  var dGroup = h("div", "form-group"); dGroup.appendChild(h("label", null, "Department"));
+  var dSel = h("select"); dSel.id = "selDept"; dSel.disabled = true;
+  dSel.innerHTML = '<option value="">-- Select Faculty First --</option>';
+  dGroup.appendChild(dSel); a.appendChild(dGroup);
+
+  var lGroup = h("div", "form-group"); lGroup.appendChild(h("label", null, "Level"));
+  var lSel = h("select"); lSel.id = "selLvl"; lSel.disabled = true;
+  lSel.innerHTML = '<option value="">-- Select Department First --</option>';
+  lGroup.appendChild(lSel); a.appendChild(lGroup);
+
+  var saveBtn = h("button", "btn", "Save Profile"); saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
+
+  saveBtn.onclick = function() {
+    var fIdx = fSel.value, dIdx = dSel.value, lvl = lSel.value;
+    if(fIdx===""||dIdx===""||lvl==="") return;
+    var p = { facName: DATA.faculties[fIdx].name, deptName: DATA.faculties[fIdx].departments[dIdx].name, level: lvl, facIdx: fIdx, deptIdx: dIdx };
+    store("user_profile", p); stack = [{view: home, title: "Past Questions"}]; draw();
+  };
+  a.appendChild(saveBtn);
+
+  fSel.onchange = function() {
+    dSel.innerHTML = '<option value="">-- Select Department --</option>';
+    lSel.innerHTML = '<option value="">-- Select Department First --</option>';
+    lSel.disabled = true; saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
+    if(fSel.value === "") { dSel.disabled = true; return; }
+    dSel.disabled = false;
+    var fac = DATA.faculties[fSel.value];
+    fac.departments.forEach(function(d, i) { dSel.innerHTML += '<option value="'+i+'">'+d.name+'</option>'; });
+  };
+  dSel.onchange = function() {
+    lSel.innerHTML = '<option value="">-- Select Level --</option>';
+    saveBtn.disabled = true; saveBtn.style.opacity = "0.5";
+    if(dSel.value === "") { lSel.disabled = true; return; }
+    lSel.disabled = false;
+    var fac = DATA.faculties[fSel.value]; var dept = fac.departments[dSel.value];
+    var levels = dept.levels;
+    if (!levels) { levels = []; for(var i=1; i<=(fac.levelCount||4); i++) levels.push({level: i*100}); }
+    levels.forEach(function(l) { lSel.innerHTML += '<option value="'+l.level+'">'+l.level+' Level</option>'; });
+  };
+  lSel.onchange = function() {
+    if(lSel.value === "") { saveBtn.disabled = true; saveBtn.style.opacity = "0.5"; return; }
+    saveBtn.disabled = false; saveBtn.style.opacity = "1";
+  };
+
+  var ep = store("user_profile");
+  if (ep) {
+    fSel.value = ep.facIdx; fSel.onchange();
+    dSel.value = ep.deptIdx; dSel.onchange();
+    lSel.value = ep.level; lSel.onchange();
+  }
+}
+
+/* Fix 3: Daily 10 popup only once per visit */
+function home(a){
+ var profile = store("user_profile"); if (!profile) { setupProfile(a); return; }
+ var todayStr = new Date().toDateString(); var dailyDone = store("daily_10_date") === todayStr;
+ if (!dailyDone && !window.__dailyShown) { window.__dailyShown = true; setTimeout(showDailyPopup, 500); }
+ var streakCount = updateStreak();
+ var avatar = store("user_avatar");
+
+ var hero = h("div", "dash-hero");
+ var av = h("div", "dash-avatar");
+ if(avatar) { var img = h("img"); img.src = avatar; av.appendChild(img); }
+ else { av.textContent = "🎓"; }
+
+ var txt = h("div", "dash-text");
+ txt.innerHTML = '<h2>Welcome back! 👋</h2>' +
+                 '<p>' + profile.deptName + ' • ' + profile.level + ' Level</p>' +
+                 '<div class="streak-pill">🔥 ' + streakCount + ' Day Streak</div>';
+ hero.appendChild(av); hero.appendChild(txt);
+ a.appendChild(hero);
+
+ var qs = h("div", "quick-scroll");
+ var bDaily = h("button", "quick-btn" + (dailyDone?"":" primary"), "🔥 Daily 10");
+ bDaily.onclick = function() { if(dailyDone) alert("Completed for today!"); else showDailyPopup(); };
+ qs.appendChild(bDaily);
+
+ var bGst = h("button", "quick-btn", "📚 GST Courses");
+ bGst.onclick = function() { go(function(x){list(x, DATA.gst.courses);}, "GST & ENT"); };
+ qs.appendChild(bGst);
+
+ var globalWeak = 0;
+ DATA.gst.courses.forEach(function(c){ globalWeak += (store("weak_"+key(c.code))||[]).length; });
+ DATA.faculties.forEach(function(f){
+   if(f.common) f.common.courses.forEach(function(c){ globalWeak += (store("weak_"+key(c.code))||[]).length; });
+   f.departments.forEach(function(d){
+     if(d.levels) d.levels.forEach(function(l){
+       l.courses.forEach(function(c){ globalWeak += (store("weak_"+key(c.code))||[]).length; });
+     });
+   });
+ });
+ if (globalWeak > 0) {
+   var bWeak = h("button", "quick-btn warn", "🎯 Weak Spots");
+   bWeak.onclick = function() { alert("You have " + globalWeak + " questions to review across your courses. Go to a specific course to review them!"); };
+   qs.appendChild(bWeak);
+ }
+ a.appendChild(qs);
+
+ a.appendChild(h("h2", null, "My Department"));
+ var f = DATA.faculties[profile.facIdx]; var d = f.departments[profile.deptIdx];
+ var lObj = null; if(d.levels) lObj = d.levels.find(function(x){return x.level == profile.level;});
+ card(a, d.name + " (" + profile.level + "L)", "Go straight to your courses", function() {
+   if (lObj && lObj.courses.length > 0) { go(function(x){list(x, lObj.courses);}, d.name + " " + profile.level + "L"); }
+   else { go(function(x){dept(x,d,f);}, d.name); }
+ }, "hero");
+
+ a.appendChild(h("h2", null, "Browse Faculties"));
+ var grid = h("div", "grid-2");
+ DATA.faculties.forEach(function(fac){
+   var b = h("button", "grid-card");
+   b.innerHTML = '<div class="emoji">' + getFacEmoji(fac.name) + '</div>' + '<div class="fac-name">' + fac.name.replace("Faculty of ","") + '</div>';
+   b.onclick = function() { go(function(x){faculty(x,fac);}, fac.name); };
+   grid.appendChild(b);
+ });
+ a.appendChild(grid);
+}
+
+/* Fix 2: Daily 10 weak spots saved per course */
+(function(){
+ var _res = result;
+ result = function(c, mode, qs, ans, conf){
+  _res.apply(null, arguments);
+  if (mode !== "daily") return;
+  try { localStorage.removeItem("weak_daily10"); } catch(e) {}
+  qs.forEach(function(q, i){
+   if (!q.course) return;
+   var k = "weak_" + key(q.course), ws = store(k) || [];
+   var ok = ans[i] != null && q.o[ans[i]].ok, guessed = conf && conf[i] === "guess";
+   if (ok && !guessed) ws = ws.filter(function(x){ return x !== q.idx; });
+   else if (ws.indexOf(q.idx) < 0) ws.push(q.idx);
+   store(k, ws);
+  });
+ };
+})();
+</script>
 </body></html>

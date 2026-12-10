@@ -63,10 +63,6 @@ h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font
 .level-pill:active{transform:scale(0.96);}
 .level-pill small{display:block;font-size:12px;font-weight:600;color:#667;margin-top:4px;}
 
-/* Ad Space on Levels Screen */
-.ad-spot-levels { width: 100%; display: flex; justify-content: center; margin-bottom: 15px; }
-.ad-spot-levels iframe { width: 300px; height: 250px; border: none; border-radius: 16px; background: rgba(255,255,255,0.4); box-shadow: 0 4px 12px rgba(0,0,0,.05); }
-
 /* Modal & Drawer styles */
 #menuBtn{width:42px;height:42px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(26,115,232,.12);color:#1a73e8;font-size:22px;font-weight:bold;cursor:pointer;display:flex;align-items:center;justify-content:center;}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);z-index:50;opacity:0;pointer-events:none;transition:opacity .3s;}
@@ -152,7 +148,6 @@ body.dark .level-pill small{color:#9fb0d0;}
 body.dark .avatar-preview{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.2);}
 body.dark .ad-box{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1);}
 body.dark #bottomAdSpace{background:rgba(18,26,46,.95);border-top:1px solid rgba(255,255,255,.1);}
-body.dark .ad-spot-levels iframe{background:rgba(255,255,255,.05);}
 body.dark .search-box{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff;}
 @media (prefers-reduced-motion:reduce){body.dark{animation:none}}
 </style></head>
@@ -214,8 +209,6 @@ function draw(){
   // Show menu on home screen, search on other screens
   var isHome = s.title === "Past Questions" || s.title === "Welcome";
   $("menuBtn").classList.toggle("hidden", !isHome);
-  
-  // FIXED: Now search is always visible
   $("searchBtn").classList.remove("hidden"); 
   
   var a=$("app");a.innerHTML="";s.view(a);window.scrollTo(0,0);
@@ -753,11 +746,9 @@ function faculty(a,f){
  a.appendChild(grid);
 }
 
-/* --- BEAUTIFUL LEVEL SCREEN --- */
+/* --- BEAUTIFUL LEVEL SCREEN WITH NATIVE AD --- */
 function dept(a,d,f){
  a.appendChild(h("h2", null, d.name + " Levels"));
-
- /* Note: The old Vignette/MultiTag code was here. You can paste your Adsterra code here later if you want! */
 
  var ls = d.levels;
  if(!ls){ ls=[]; for(var i=1;i<=(f.levelCount||4);i++) ls.push({level:i*100,courses:[]}); }
@@ -771,6 +762,23 @@ function dept(a,d,f){
   grid.appendChild(b);
  });
  a.appendChild(grid);
+
+ /* ========================================================= */
+ /* NATIVE BANNER AD PLACED UNDER THE LEVELS                  */
+ /* ========================================================= */
+ var adContainer = document.createElement("div");
+ adContainer.id = "container-29df2fe6027fc97fa35292280e51979d";
+ adContainer.style.marginTop = "25px"; // Space above the ad
+ adContainer.style.marginBottom = "20px"; // Space below the ad
+ a.appendChild(adContainer);
+
+ var adScript = document.createElement("script");
+ adScript.src = "https://bauval.org/21/29df2fe6027fc97fa35292280e51979d";
+ adScript.async = true;
+ adScript.setAttribute("data-cfasync", "false");
+ adScript.setAttribute("fetchpriority", "high");
+ a.appendChild(adScript);
+ /* ========================================================= */
 }
 
 /* --- BEAUTIFUL COURSE LIST (GRID) --- */
@@ -1262,5 +1270,4 @@ function home(a){
  };
 })();
 </script>
-
 </body></html>

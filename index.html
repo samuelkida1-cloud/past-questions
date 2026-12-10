@@ -79,6 +79,21 @@ h2{margin:18px 0 8px 0;font-size:20px}.muted{color:#667;font-size:14px}.big{font
 .modal-btns{display:flex;gap:10px;}
 .modal-btns .btn{margin:0;}
 
+/* ===== CENTERED DAILY 10 MODAL ===== */
+#dailyModal {
+  top: 50%; bottom: auto; left: 50%; right: auto;
+  width: 90%; max-width: 350px;
+  border-radius: 24px;
+  transform: translate(-50%, -50%) scale(0.9);
+  opacity: 0;
+  transition: transform .3s cubic-bezier(.22,1,.36,1), opacity .3s;
+}
+#dailyModal.show {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+#dailyModal .drag-handle { display: none; }
+
 /* Calendar & Badges */
 .ach-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(26,115,232,.1);color:#1a73e8;padding:8px 12px;border-radius:12px;font-size:13px;font-weight:700;margin:4px 4px 0 0}
 .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:15px;}
@@ -137,6 +152,7 @@ body.dark .ach-badge{background:rgba(0,112,209,.2);color:#5cc0ff}
 body.dark .form-group label{color:#e8eefc;}
 body.dark .form-group select{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff;}
 body.dark .modal{background:#0c1324;box-shadow:0 -10px 40px rgba(0,0,0,.6);}
+body.dark #dailyModal{box-shadow:0 10px 40px rgba(0,0,0,.6);}
 body.dark .drag-handle{background:rgba(255,255,255,.2);}
 body.dark .modal p{color:#9fb0d0;}
 body.dark .cal-d{background:rgba(255,255,255,.05);color:#667;}
@@ -674,7 +690,7 @@ function getFacEmoji(name) {
 function home(a){
  var profile = store("user_profile"); if (!profile) { setupProfile(a); return; }
  var todayStr = new Date().toDateString(); var dailyDone = store("daily_10_date") === todayStr;
- if (!dailyDone) { setTimeout(showDailyPopup, 500); }
+ if (!dailyDone && !window.__dailyShown) { window.__dailyShown = true; setTimeout(showDailyPopup, 500); }
  var streakCount = updateStreak();
  var avatar = store("user_avatar");
  
